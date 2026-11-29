@@ -1,0 +1,136 @@
+{
+ "sujet": "Récap du dimanche (fiche mémo) : les 5 meilleures astuces GTA 6 de la semaine, reprises des posts déjà vérifiés (coffres des banques 28/11, furries 25/11, Growler rose 27/11, codes de coffre 26/11, codes de triche 24/11)",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · Récap de la semaine",
+   "sub": "5 astuces vérifiées",
+   "hud": {
+    "plus": "+ $220 000",
+    "amount": "$220 000",
+    "stars": 3
+   },
+   "chip": "Astuces GTA 6",
+   "title": "5 astuces<br><g>à garder</g>",
+   "title_size": 150,
+   "memo": {
+    "points": [
+     "Coffre de banque : jusqu'à <b>205 000 $</b>",
+     "Furries : la SMG <b>et</b> les <b>15 000 $</b>",
+     "Growler rose gratuite : code <b>92665</b>",
+     "Arme unique : coffre du ponton <b>0212</b>",
+     "Code argent : <b>250 000 $</b> après l'histoire"
+    ],
+    "warn": {
+     "title": "Attention",
+     "text": "Un code de triche actif bloque la sauvegarde."
+    }
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Astuce 1",
+   "step": "Fin du chapitre 4",
+   "title": "Coffre de <g>banque</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Finis la mission de Yasmani <b>« That's Where The Money Is… »</b>."
+    },
+    {
+     "icon": "car",
+     "text": "Au <b>café Orquidea</b>, suis le <b>fourgon blindé</b> : le coffre s'ouvre pour le garde."
+    },
+    {
+     "icon": "cash",
+     "text": "Lombank Downtown : <b>135 000 à 205 000 $</b> selon les joueurs."
+    }
+   ],
+   "warn": {
+    "title": "4 étoiles d'un coup",
+    "text": "Change de voiture dans un parking pour semer la police."
+   },
+   "next": "LES 15 000 $ CACHÉS EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Astuce 2",
+   "step": "La nuit · Vice City",
+   "title": "Les <g>furries</g>",
+   "points": [
+    {
+     "icon": "heli",
+     "text": "Suis <b>l'hélico de police</b> qui éclaire un homme en costume de <b>renard</b> : c'est Chase."
+    },
+    {
+     "icon": "smg",
+     "text": "Sauve-le, puis choisis <b>la SMG</b>."
+    },
+    {
+     "icon": "cash",
+     "text": "Mission finie : fouille Chase, <b>les 15 000 $</b> sont sur lui."
+    }
+   ],
+   "warn": {
+    "title": "Ne passe pas ton chemin",
+    "text": "Si la police l'abat, la rencontre ne revient jamais."
+   }
+  },
+  {
+   "type": "rows",
+   "tag": "Astuces 3 et 4",
+   "step": "Les codes",
+   "title": "Les <g>codes</g>",
+   "rows": [
+    {
+     "k": "1",
+     "v": "Portable de Boobie (chapitre 3) : <b>MuffinsQueen15</b>"
+    },
+    {
+     "k": "2",
+     "v": "Garage de La Perle, derrière Auntie's Place : <b>92665</b>, la <b>Growler</b> rose"
+    },
+    {
+     "k": "3",
+     "v": "Labo de Pelican Valley : <b>CLEAVES</b>, puis coffre <b>0072</b>"
+    },
+    {
+     "k": "4",
+     "v": "Porte du ponton : <b>0212</b>, la <b>Crabshack VF5</b>"
+    }
+   ],
+   "next": "LE CODE ARGENT EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Astuce 5",
+   "step": "Après l'histoire",
+   "title": "Code <g>250 000 $</g>",
+   "points": [
+    {
+     "icon": "phone",
+     "text": "Sors le téléphone : <b>flèche du haut</b>."
+    },
+    {
+     "icon": "key",
+     "text": "Maintiens <b>L1</b> (LB sur Xbox) et appuie sur <b>R1</b> (RB)."
+    },
+    {
+     "icon": "cash",
+     "text": "Tape <b>↑ → ↓ ← ↑ ← ↓ →</b> avec la croix."
+    }
+   ],
+   "warn": {
+    "title": "Le piège",
+    "text": "Un code actif désactive la sauvegarde et les trophées pour la session."
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Laquelle t'as <g>ratée&nbsp;?</g>",
+   "comment": "Réponds avec son numéro : 1, 2, 3, 4 ou 5.",
+   "share": "Envoie-le à ton pote qui commence GTA 6",
+   "rdv": "Une astuce GTA 6 chaque jour à 10 h"
+  }
+ ]
+}

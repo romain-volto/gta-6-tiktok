@@ -1,0 +1,30 @@
+{"sujet":"Ce qui déçoit dans GTA 6 (format 3, idée de Romain le 28/11, carrousel de secours du jour de vidéo, sans spoiler). Sources : VGTimes 25/11 (EN et FR), The Tab 25/11, Infinity Area 23/11, freeroam.fyi, OutputLag 23/11, Pix Geeks 21/11 (cite Wccftech), tbreak 27/11 et heistintel (pas de PC), post codes de triche du 24/11","slides":[
+{"type":"hook","label":"GTA VI · Sans spoiler","sub":"10 jours après la sortie","chip":"L'avis des joueurs","title":"Ce qui <g>déçoit</g><br>dans GTA 6","title_size":140,
+ "bignum":{"num":"6","text":"défauts<br>que tout le<br>monde voit"},"pill":"LE PIRE EN SLIDE 7 →"},
+{"type":"steps","tag":"Défaut n°1","step":"1/6","title":"Pas de <g>maison</g>","points":[
+ {"icon":"key","text":"Impossible d'acheter <b>une maison ou un appartement</b> : seulement des <b>garages</b>."},
+ {"icon":"lock","text":"Les logements suivent <b>l'histoire</b>, tu ne choisis pas."},
+ {"icon":"star","text":"Les joueurs le rappellent : <b>GTA Vice City</b> le permettait en 2002."}],
+ "next":"LE N°2 VA TE PARLER →"},
+{"type":"steps","tag":"Défaut n°2","step":"2/6","title":"L'argent <g>sert à quoi&nbsp;?</g>","points":[
+ {"icon":"cash","text":"Pas d'<b>entreprise</b> à gérer en solo."},
+ {"icon":"heli","text":"Pas de <b>villa</b>, d'avion ni de bateau à acheter."},
+ {"icon":"trophy","text":"Après l'histoire, <b>tes millions ne servent presque à rien</b>."}]},
+{"type":"steps","tag":"Défaut n°3","step":"3/6","title":"Les <g>bateaux</g>","points":[
+ {"icon":"map","text":"Impossible de <b>garder un bateau</b> : pas d'immatriculation, pas de place au port."},
+ {"icon":"car","text":"Pas de <b>vendeur de bateaux</b> : Moses ne reprend que les voitures."},
+ {"icon":"pin","text":"Seul le bateau de <b>Jason</b> revient à son ponton."}]},
+{"type":"steps","tag":"Défaut n°4","step":"4/6","title":"Le code <g>250 000 $</g>","points":[
+ {"icon":"lock","text":"Le code argent n'arrive qu'<b>après l'histoire</b>."},
+ {"icon":"cash","text":"Et une fois activé, <b>plus de sauvegarde</b> ni de trophées pour la session."}],
+ "warn":{"title":"Le piège","text":"Rien n'est sauvegardé tant que le code est actif."},
+ "next":"LE PIRE ARRIVE EN SLIDE 7 →"},
+{"type":"steps","tag":"Défaut n°5","step":"5/6","title":"<g>30 images</g> par seconde","points":[
+ {"icon":"eye","text":"Pas de <b>mode 60 fps</b>, même sur <b>PS5 Pro</b>."},
+ {"icon":"phone","text":"Toujours <b>pas de version PC</b> annoncée par Rockstar."}]},
+{"type":"steps","tag":"Défaut n°6","step":"6/6 · Sans spoiler","title":"Pas de <g>vraie fin</g>","points":[
+ {"icon":"moon","text":"Après le générique, le jeu te ramène <b>avant la dernière mission</b>."},
+ {"icon":"lock","text":"Impossible de <b>continuer l'histoire</b> du couple : pas d'épilogue jouable."},
+ {"icon":"map","text":"Il reste <b>les activités</b> et la balade dans Leonida."}]},
+{"type":"cta","title":"Et toi, qu'est-ce qui te <g>déçoit</g>&nbsp;?","comment":"Ajoute celui que j'ai oublié en commentaire.","share":"Envoie-le à ton pote qui dit que GTA 6 est parfait","rdv":"Une astuce GTA 6 chaque jour à 10 h"}
+]}
