@@ -7,4 +7,4 @@ IMG_4639.png : posts/2026-11-27-meme-lucia-prison (image de Romain, logo Game He
 IMG_4635.png : posts/2026-11-28-meme-pacino-boulot (remplace le mème profil criminel, jugé pas drôle par Romain le 28/11)
 IMG_4643.png : posts/2026-11-29-meme-serpent-delores (capture Reddit u/SpectacularSpidee, interface retirée au recadrage)
 IMG_4676.png, IMG_4677.png, IMG_4678.png, IMG_4679.png, IMG_4680.png, IMG_4681.png : posts/2026-11-30-meme-lucia-tendance (captures d'un carrousel TikTok d'un autre créateur, tendance « I hate / I tolerate / I respect / I'm loyal to / I love Lucia », légendes traduites ; créateur à demander à Romain pour le crédit)
-IMG_4670.jpeg : posts/2026-11-30-meme-lucia-tendance (capture de Romain : badge HOT TOGETHER (4/4), la chute de la dernière slide)
+IMG_4670.jpeg : posts/2026-11-30-meme-lucia-tendance (badge HOT TOGETHER (4/4), la chute de la dernière slide ; ce n'est PAS une capture de Romain, origine à lui demander pour le crédit)
