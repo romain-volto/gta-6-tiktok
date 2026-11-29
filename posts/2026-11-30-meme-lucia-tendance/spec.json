@@ -52,7 +52,7 @@
     "img/s6-bg.jpg",
     "img/s6-bd.jpg"
    ],
-   "badge": "img/hot-together.jpg"
+   "dots": true
   }
  ]
 }

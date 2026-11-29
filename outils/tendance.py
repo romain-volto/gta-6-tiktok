@@ -14,6 +14,8 @@ spec.json :
                                                                         haut droite, bas gauche, bas droite
      "text": "Je déteste Lucia"},                                       la légende au centre (blanc, contour noir)
     {"cells": [...], "badge": "img/badge.jpg"}                          ou une image au centre (la chute)
+    {"cells": [...], "dots": true}                                      ou les trois petits points blancs cerclés de
+                                                                        noir, comme dans la tendance d'origine
   ]
 }
 Règles : images de banque/ uniquement, sans pseudo ni texte d'origine (recadrer) ; légende courte, en français.
@@ -35,6 +37,8 @@ html,body{{width:1080px;height:1920px;background:#000;overflow:hidden}}
 .cap{{position:absolute;left:40px;right:40px;top:960px;transform:translateY(-50%);text-align:center;
   font:800 76px/1.1 Inter;color:#fff;
   text-shadow:-4px -4px 0 #000,4px -4px 0 #000,-4px 4px 0 #000,4px 4px 0 #000,0 -4px 0 #000,0 4px 0 #000,-4px 0 0 #000,4px 0 0 #000,0 0 24px rgba(0,0,0,.7)}}
+.dots{{position:absolute;left:50%;top:960px;transform:translate(-50%,-50%);display:flex;gap:14px}}
+.dots i{{display:block;width:32px;height:32px;border-radius:50%;background:#fff;box-shadow:0 0 0 11px #000}}
 .badge{{position:absolute;left:50%;top:960px;transform:translate(-50%,-50%);width:900px;border-radius:14px;
   box-shadow:0 0 0 6px #000,0 12px 50px rgba(0,0,0,.8)}}
 """
@@ -42,7 +46,9 @@ html,body{{width:1080px;height:1920px;background:#000;overflow:hidden}}
 
 def page(s, base):
     cells = "".join(f'<img src="{(base / c).resolve().as_uri()}">' for c in s["cells"])
-    if s.get("badge"):
+    if s.get("dots"):
+        mid = '<div class="dots"><i></i><i></i><i></i></div>'
+    elif s.get("badge"):
         mid = f'<img class="badge" src="{(base / s["badge"]).resolve().as_uri()}">'
     else:
         mid = f'<div class="cap">{hud.nbsp(s["text"])}</div>'
