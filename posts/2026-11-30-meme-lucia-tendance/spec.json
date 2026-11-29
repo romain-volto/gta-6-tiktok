@@ -1,0 +1,58 @@
+{
+ "slides": [
+  {
+   "cells": [
+    "img/s1-hg.jpg",
+    "img/s1-hd.jpg",
+    "img/s1-bg.jpg",
+    "img/s1-bd.jpg"
+   ],
+   "text": "Je déteste Lucia"
+  },
+  {
+   "cells": [
+    "img/s2-hg.jpg",
+    "img/s2-hd.jpg",
+    "img/s2-bg.jpg",
+    "img/s2-bd.jpg"
+   ],
+   "text": "Je tolère Lucia"
+  },
+  {
+   "cells": [
+    "img/s3-hg.jpg",
+    "img/s3-hd.jpg",
+    "img/s3-bg.jpg",
+    "img/s3-bd.jpg"
+   ],
+   "text": "Je respecte Lucia"
+  },
+  {
+   "cells": [
+    "img/s4-hg.jpg",
+    "img/s4-hd.jpg",
+    "img/s4-bg.jpg",
+    "img/s4-bd.jpg"
+   ],
+   "text": "Je suis loyal envers Lucia"
+  },
+  {
+   "cells": [
+    "img/s5-hg.jpg",
+    "img/s5-hd.jpg",
+    "img/s5-bg.jpg",
+    "img/s5-bd.jpg"
+   ],
+   "text": "J'aime Lucia"
+  },
+  {
+   "cells": [
+    "img/s6-hg.jpg",
+    "img/s6-hd.jpg",
+    "img/s6-bg.jpg",
+    "img/s6-bd.jpg"
+   ],
+   "badge": "img/hot-together.jpg"
+  }
+ ]
+}
