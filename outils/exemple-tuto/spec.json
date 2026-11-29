@@ -1,0 +1,14 @@
+{
+  "total": 7,
+  "slides": [
+    {"photo": "img/ocean-drive.jpg", "pos": "92% 50%", "sticker": "SANS SPOIL", "label": "GUIDE GTA 6",
+     "title": ["5 astuces", "à garder"], "color": "amber",
+     "body": "Argent, voiture gratuite, arme cachée, code de triche : les astuces de la semaine à enregistrer."},
+    {"photo": "img/ocean-drive.jpg", "pos": "46% 60%", "sticker": "ASTUCE 1", "label": "ARGENT RAPIDE",
+     "title": ["Coffre de banque", "205 000 $"], "color": "pink",
+     "body": "Après la mission « That's Where The Money Is… », attends le fourgon blindé au café Orquidea et suis le garde jusqu'au coffre."},
+    {"n": 6, "photo": "img/voiture.jpg", "pos": "50% 50%", "sticker": "ASTUCE 5", "label": "APRÈS L'HISTOIRE",
+     "title": ["Code argent", "250 000 $"], "color": "cyan",
+     "body": "Ouvre le téléphone, maintiens LB et appuie sur RB, puis tape <b>↑ → ↓ ← ↑ ← ↓ →</b>. Attention : plus de sauvegarde ensuite."}
+  ]
+}
