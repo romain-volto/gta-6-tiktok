@@ -50,6 +50,8 @@ Ajouter une ligne à chaque post créé : date, heure, dossier, sujet, statut.
 
 Publication : automatique depuis le 27/11 à 15 h (autoPublish true, musique ajoutée par TikTok), à la demande de Romain ; tous les posts programmés (Ocean Beach, GTA 6 contre vraie vie, série Karin = Toyota) ont été passés en automatique.
 
+Metricool Starter : oui (Romain passe à l'offre Starter le 29/11 : publication illimitée, plus de limite de 20 posts par mois)
+
 ## Idées prioritaires (mises à jour le 27/11, à traiter avant les idées du jour)
 Une idée par créneau. Mot-clé exact dans le titre et le début de la description. Barrer l'idée (~~texte~~) une fois postée.
 
