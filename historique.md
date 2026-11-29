@@ -93,11 +93,11 @@ Un clip par brief, 15 à 30 secondes, mot-clé écrit à l'écran dès la 1re se
 - Note du 29/11 : le 30/11 et le 2/12 ont déjà un post à 15 h (séries) : pas de vidéo ces jours-là, prochaine vidéo de Romain le vendredi 4/12 à 18 h (brief le 3/12).
 
 ### À faire par Romain
-- Profil (une fois, 10 min) : nom « GTA 6 Astuces & Secrets FR » ; bio « Astuces, secrets et mèmes GTA 6 en français. 3 posts par jour, abonne-toi. » ; photo profil/photo-profil.jpg ; épingler « Retourne chez Jason », la vidéo « Braquage arme silencieuse » et la partie 1 de la série en cours.
+- ~~Profil : nom, bio, photo et posts épinglés~~ (fait le 29/11). Reste : « mèmes » avec accent dans la bio, et épingler une vidéo en 3e.
 - « Valras-Plage en trailer GTA VI » (vidéo) : modèle CapCut « GTA VI TREND EDIT » (9 photos), avec ses propres photos.
 
 ## Bilans du dimanche
 | Semaine | Vues | Visites du profil | Abonnés gagnés | Vues par la recherche | Note |
 |---|---|---|---|---|---|
 | 19 au 25/11 | 45 300 | 168 (0,4 % des vues) | 27 (16 % des visiteurs) | 4,5 % | point de départ ; objectifs : 1 %, 25 %, 100 par semaine, 10 % |
-| 22 au 28/11 | 28 798 sur les 16 posts publiés du 22 au 26/11 (Metricool n'a plus de données TikTok après le 26/11) | non fournies par Metricool | +4 entre le 23 et le 25/11 (27 abonnés), puis plus de données | à demander (capture TikTok Studio) | meilleurs : Retourne chez Jason 13 969 vues (344 j'aime, 50 partages), réglages 2 008, 5 astuces Reddit 1 683 ; moins bon : mème arrêt maladie 398 ; suite Jason en idée prioritaire du 30/11 ; chiffres TikTok Studio demandés à Romain |
+| 23 au 29/11 | ≈ 32 900 sur les 21 posts de la semaine, dont 13 700 pour le mème de Delores (chiffre TikTok à 16 h 41 ; Metricool n'en voyait que 4 290) | à relever dans TikTok Studio | +21 (23 → 44) | à relever dans TikTok Studio | meilleurs : mème Delores 13 700 en moins de 5 h, 5 astuces Reddit 1 712, BF Volkswagen partie 2 1 668 (9 partages), voitures gratuites 1 149 avec 75 j'aime et 10 partages ; moins bons : Growler rose 446, Mandy 599 (2 j'aime), Ocean Beach 621 (2 j'aime), BF Volkswagen partie 3 606 (0 j'aime) ; aucune vidéo de Romain ; suites : mème Delores le 30/11, carrousel Delores, partie 2 de la maison de Jason ; à surveiller la semaine prochaine : comparaisons et personnage qui fait débat |

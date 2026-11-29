@@ -53,6 +53,7 @@ Document complet pour Romain (plan, chiffres, routine) : https://claude.ai/artif
 
 **Bilan du dimanche** (dans le message du matin du dimanche)
 - Metricool (getAnalyticsDataByMetrics, marque 8328564, 7 derniers jours) : vues (TKEV12), visites du profil (TKEV09), abonnés (TKEV07) et abonnés gagnés (TKEV08). Pour les posts : getAnalyticsAvailableMetrics (network tiktok, connector posts) puis vues, enregistrements et partages de chaque post de la semaine.
+- Metricool peut avoir plusieurs heures de retard sur les vues TikTok (le 29/11 : 4 290 vues pour un mème qui en avait 13 700) : pour les posts récents, préférer les chiffres que Romain voit dans TikTok, et le dire dans le bilan.
 - Message : les 4 chiffres face aux objectifs, les 3 meilleurs posts et pourquoi, le moins bon, et ce qu'on change. La part des vues venues de la recherche n'est pas dans Metricool : demander à Romain une capture des sources de trafic de TikTok Studio.
 - Ajouter une ligne dans « Bilans du dimanche » de historique.md, et rappeler en une ligne les tâches non barrées de « À faire par Romain ».
 - Ce qu'on ajuste :
