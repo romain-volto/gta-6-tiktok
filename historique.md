@@ -53,8 +53,12 @@ Publication : automatique depuis le 27/11 à 15 h (autoPublish true, musique ajo
 ## Idées prioritaires (mises à jour le 27/11, à traiter avant les idées du jour)
 Une idée par créneau. Mot-clé exact dans le titre et le début de la description. Barrer l'idée (~~texte~~) une fois postée.
 
+### Mème (priorité, à traiter avant les idées du jour)
+- 30/11 : suite du mème du serpent Delores (posts/2026-11-29-meme-serpent-delores, 14 000 vues en moins de 5 h le 29/11, record du compte). Un nouveau mème sur Delores, même recette : une situation que tout le monde comprend, une chute en légende, un mème qu'on envoie à un pote. Ne pas réutiliser IMG_4643. Le 30/11, un post est déjà prévu à 15 h, donc le mème part à 18 h.
+
 ### Sujet de 18 h (formats qui marchent, voir STYLE.md)
 - ~~28/11 : Mandy, tueuse en série ? (personnage qui fait débat). Indices relevés par les joueurs, à vérifier : doigt coupé dans l'évier, hachoir dans sa voiture, clin d'œil possible à Dexter. Slides avec « selon les joueurs ». Question finale : « Tueuse ou pas ? ». Captures de Mandy à demander à Romain (sinon version sans photo).~~ : fait le 28/11 à 18 h (sans photo).
+- Tout savoir sur Delores, le serpent de Jason (suite du mème du 29/11 à 14 000 vues, format 3) : où la trouver, ce qu'on peut faire avec elle, détails cachés, à vérifier dans deux sources, badge « Partie 2 » si on la relie au mème. Prochain 18 h en carrousel libre (du 1er au 3/12, la série Karin à 15 h prend la place du 18 h).
 - GTA 6 te laisse faire ça ? (découvertes inattendues)
 - Ce que tu ne savais pas sur GTA 6 (liste de détails cachés)
 - Vice City contre le vrai Miami : devine lequel est le vrai (seulement quand Romain aura mis des photos du vrai Miami dans la banque)
