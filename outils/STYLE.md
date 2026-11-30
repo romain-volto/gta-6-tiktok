@@ -68,6 +68,8 @@ Document complet pour Romain (plan, chiffres, routine) : https://claude.ai/artif
 2. **Étapes** (`steps`, `rows`, `photo`, `versus`) : « MISSION » + « ÉTAPE x/y », titre court (2-3 mots, un mot en `<g>`), 3 repères maximum avec icône, mots clés en `<b>`, alerte rouge (`warn`) si un piège existe, pastille `next` vers la suite.
 3. **Dernière slide** (`cta`) : question qui divise en titre, commentaire, partage, « Enregistre » et « Abonne-toi ».
 
+Retour de Romain le 30/11 : les astuces pour **améliorer le couple** (relation Jason et Lucia), **baisser l'état psychopathe** (profil criminel) et **gagner de l'argent** marchent bien. Ce sont les thèmes prioritaires de l'astuce de 10 h (idées dans historique.md).
+
 Format qui marche le mieux sur le compte (stats du 24/11) : **une astuce précise avec un gain chiffré** (la maison de Jason +5 000 $ : 8,6 % de j'aime, 301 enregistrements). Les listes générales (« 10 astuces ») marchent moins. Sujets porteurs : braquages, argent, secrets et easter eggs, voitures rares.
 
 ## Types de slides (spec.json)
