@@ -12,7 +12,7 @@ Types de slides (champ "type") :
 - "hook"  : accroche. Champs : label, sub (petit texte en haut à gauche), hud {plus, amount, stars} (facultatif, en haut à droite),
             chip, title, title_size, puis UN visuel au choix : wheel {left:{icon,l1,l2}, right:{icon,l1,l2}, center:[l1,l2], hint}
             | bignum {num, text} | image "img/x.jpg" (+ image_top, image_height, image_fit "cover" ou "contain",
-            badge = pastille bien visible sur la miniature, ex. « Partie 2 ») | icon "nom"
+            badge = pastille bien visible sur la miniature, ex. « Partie 2 » ; sans image, elle se met à côté du chip) | icon "nom"
             | memo {points [texte, 3 à 5], warn {title, text}} (fiche mémo : les étapes numérotées lisibles
             sur la miniature, placées juste sous le titre ; titre court conseillé, title_size 120 à 150).
             Puis pill (pastille en bas, ex. « L'ASTUCE EN 3 ÉTAPES → »).
@@ -220,6 +220,9 @@ def body(s, base, n, total):
             memo_html += "</div>" + warn_box(m.get("warn"))
         out += (f'<div class="content fitbox" style="top:{s.get("title_top", 300 if memo_html else 330)}px;text-align:center">'
                 + (f'<div class="chip"><span class="dot"></span>{s["chip"]}</div>' if s.get("chip") else "")
+                + (f'<span style="display:inline-block;margin-left:22px;vertical-align:middle;transform:rotate(-4deg);background:#FFF3E0;color:#2A0608;'
+                   f'font:900 italic 64px/1 Barlow;text-transform:uppercase;padding:12px 26px 8px;border-radius:18px;'
+                   f'box-shadow:0 8px 0 #3A0408,0 0 36px {GLOW}">{s["badge"]}</span>' if s.get("badge") and not s.get("image") else "")
                 + f'<div class="big fit" style="font-size:{s.get("title_size", 168)}px;margin-top:30px">{s.get("title", "")}</div>'
                 + memo_html + "</div>")
         if s.get("wheel"):

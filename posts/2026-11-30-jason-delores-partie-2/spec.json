@@ -1,0 +1,125 @@
+{
+ "sujet": "Retourne chez Jason, partie 2 : Delores (Dolores), le serpent de Jason (fiche mémo). Nourrir avec une souris au chapitre 1 = bonus de Focus (GameRiv, eXputer, gta6france, MetaForge ; +3 % selon Zero1 et GamingProMax, non confirmé ailleurs) ; Focus = ralenti, L3+R3 / LS+RS (GameRiv, GTABase) ; monter le Focus : stand de tir, golf, billard, pêche (GTABase, Gfinity, MetaForge) ; après l'incendie : sous l'escalier en bois à l'arrière, nid avec des oeufs (Kotaku, gta6bugs, Xboxplay, Zero1, GamingProMax) ; zone rouge de police jusqu'au milieu du chapitre 3 (Xboxplay, Zero1, gta6bugs) ; on ne peut plus la prendre ni la nourrir (gta6bugs, Xboxplay, Zero1) ; 5 000 $ toujours sous le plancher (Kotaku, Zero1, Xboxplay)",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · Key Lento",
+   "sub": "Chapitres 1 à 3",
+   "hud": {
+    "plus": "+ FOCUS",
+    "amount": "$5 000",
+    "stars": 2
+   },
+   "chip": "Le serpent de Jason",
+   "badge": "Partie 2",
+   "title": "Retourne chez<br><g>Jason</g>",
+   "title_size": 150,
+   "memo": {
+    "points": [
+     "Donne une souris à <b>Delores</b>",
+     "Bonus de <b>Focus</b> : ton ralenti dure plus",
+     "Puis cherche-la <b>sous l'escalier</b>",
+     "Elle y cache un <b>nid d'œufs</b>"
+    ],
+    "warn": {
+     "title": "Zone rouge",
+     "text": "Attends le milieu du chapitre 3."
+    }
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 1/2 · Chapitre 1",
+   "title": "Nourris <g>Delores</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Son <b>terrarium en verre</b> est dans la maison de Jason, à <b>Key Lento</b>."
+    },
+    {
+     "icon": "key",
+     "text": "Approche-toi, choisis <b>donner une souris</b> et regarde-la manger."
+    },
+    {
+     "icon": "eye",
+     "text": "Tu gagnes du <b>Focus</b> : environ <b>+3 %</b> selon les joueurs. Rockstar n'a pas donné de chiffre."
+    }
+   ],
+   "warn": {
+    "title": "Seulement au chapitre 1",
+    "text": "Après, tu ne pourras plus jamais la nourrir."
+   },
+   "next": "À QUOI SERT LE FOCUS EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Le bonus",
+   "step": "À quoi ça sert",
+   "title": "Le <g>Focus</g>",
+   "points": [
+    {
+     "icon": "moon",
+     "text": "Le Focus <b>ralentit le temps</b>, comme dans Max Payne. Plus ta jauge est grande, plus ça dure."
+    },
+    {
+     "icon": "phone",
+     "text": "Active-le avec <b>L3 + R3</b> sur PS5, ou les <b>deux sticks</b> sur Xbox."
+    },
+    {
+     "icon": "smg",
+     "text": "Monte-le aussi au <b>stand de tir</b>, au golf, au billard ou à la pêche."
+    }
+   ],
+   "next": "SA CACHETTE SECRÈTE EN SLIDE 4 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 2/2 · Spoiler chapitre 1",
+   "title": "Retrouve-<g>la</g>",
+   "points": [
+    {
+     "icon": "flame",
+     "text": "Pendant l'incendie de la fin du chapitre 1, son terrarium casse : <b>elle s'enfuit</b>."
+    },
+    {
+     "icon": "pin",
+     "text": "Retourne à la maison brûlée, à l'arrière : <b>sous l'escalier en bois</b> qui monte à la terrasse."
+    },
+    {
+     "icon": "eye",
+     "text": "Elle est là, enroulée dans un <b>nid, sur ses œufs</b>."
+    }
+   ],
+   "warn": {
+    "title": "Zone rouge",
+    "text": "Attends le milieu du chapitre 3."
+   },
+   "next": "UN DERNIER BONUS EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Bonus",
+   "step": "Pendant que tu y es",
+   "title": "Ne repars <g>pas</g> vide",
+   "points": [
+    {
+     "icon": "cash",
+     "text": "Pas encore pris les <b>5 000 $</b> de la partie 1 ? Ils sont toujours <b>sous le plancher</b>."
+    },
+    {
+     "icon": "lock",
+     "text": "Delores, elle, reste chez elle : tu ne peux <b>ni la prendre ni la nourrir</b>."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tu l'avais <g>nourrie</g> ?",
+   "comment": "Réponds oui ou non : tu as nourri Delores ?",
+   "share": "Envoie-le à ton pote qui a laissé Delores à Key Lento",
+   "rdv": "Une astuce GTA 6 chaque jour à 10 h"
+  }
+ ]
+}
