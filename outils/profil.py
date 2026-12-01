@@ -248,7 +248,124 @@ html,body{{width:1080px;height:1080px;background:#fff}}
 
 BANNER_D = BANNER_C
 
-VARIANTS = {"a": (LOGO_A, BANNER_A), "b": (LOGO_B, BANNER_B), "c": (LOGO_C, BANNER_C), "d": (LOGO_D, BANNER_D)}
+# ------------------------------------------------------------------ version E : esprit « jaquette » (cases illustrées)
+# Inspiré de la mise en page en cases des jaquettes GTA, avec des dessins à nous (aucun personnage, aucune case
+# de la vraie jaquette, pas le logo officiel) : coucher de soleil, skyline de nuit, voiture, clé des secrets, argent.
+DARK = "#120526"
+HALFTONE = "background-image:radial-gradient(rgba(255,255,255,.10) 2px,transparent 2.6px);background-size:14px 14px"
+
+
+def svg_panel(body, uid, defs="", vb="0 0 600 400"):
+    return (f'<svg viewBox="{vb}" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" style="display:block">'
+            f'<defs>{defs}</defs>{body}</svg>')
+
+
+def p_sunset_tall(u):
+    """Coucher de soleil en hauteur, pour la grande case de gauche de la bannière."""
+    defs = (f'<linearGradient id="sk{u}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{PURPLE}"/><stop offset=".4" stop-color="{PINK}"/>'
+            f'<stop offset=".7" stop-color="{CORAL}"/><stop offset="1" stop-color="{GOLD}"/></linearGradient>'
+            f'<linearGradient id="se{u}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{TEAL}"/><stop offset="1" stop-color="#0E6F8C"/></linearGradient>')
+    refl = "".join(f'<rect x="{150 - w // 2}" y="{410 + k * 18}" width="{w}" height="5" rx="2" fill="#FFE29A" opacity="{.85 - k * .12:.2f}"/>' for k, w in enumerate((160, 120, 90, 60, 34)))
+    body = (f'<rect width="300" height="400" fill="url(#sk{u})"/><circle cx="150" cy="400" r="92" fill="#FFE29A"/>'
+            f'<rect y="398" width="300" height="202" fill="url(#se{u})"/>{refl}'
+            f'{palm(70, 640, 470, 25, .85, fill="#2A0B4D")}{palm(255, 650, 360, -20, .65, fill="#2A0B4D")}')
+    return svg_panel(body, u, defs, vb="0 0 300 600")
+
+
+def p_sunset(u):
+    defs = (f'<linearGradient id="sk{u}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{PURPLE}"/><stop offset=".45" stop-color="{PINK}"/>'
+            f'<stop offset=".8" stop-color="{CORAL}"/><stop offset="1" stop-color="{GOLD}"/></linearGradient>'
+            f'<linearGradient id="se{u}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{TEAL}"/><stop offset="1" stop-color="#0E6F8C"/></linearGradient>')
+    refl = "".join(f'<rect x="{300 - w // 2}" y="{282 + k * 16}" width="{w}" height="5" rx="2" fill="#FFE29A" opacity="{.85 - k * .12:.2f}"/>' for k, w in enumerate((220, 170, 130, 90, 50)))
+    body = (f'<rect width="600" height="275" fill="url(#sk{u})"/><circle cx="300" cy="272" r="112" fill="#FFE29A"/>'
+            f'<rect y="270" width="600" height="130" fill="url(#se{u})"/>{refl}'
+            f'{palm(90, 440, 360, 35, .95, fill="#2A0B4D")}{palm(520, 450, 300, -35, .8, fill="#2A0B4D")}')
+    return svg_panel(body, u, defs)
+
+
+def p_night(u):
+    rnd = random.Random(11)
+    stars = "".join(f'<circle cx="{rnd.randint(0, 600)}" cy="{rnd.randint(0, 190)}" r="{rnd.choice([1.4, 2, 2.6])}" fill="#fff" opacity=".85"/>' for _ in range(45))
+    defs = (f'<linearGradient id="ns{u}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12051F"/><stop offset=".7" stop-color="#3B0E5E"/>'
+            f'<stop offset="1" stop-color="{PINK}"/></linearGradient>')
+    refl = "".join(f'<rect x="{rnd.randint(0, 560)}" y="{rnd.randint(318, 392)}" width="{rnd.randint(20, 70)}" height="4" fill="{rnd.choice([PINK, TEAL, GOLD])}" opacity=".7"/>' for _ in range(26))
+    body = (f'<rect width="600" height="320" fill="url(#ns{u})"/>{stars}<circle cx="480" cy="78" r="38" fill="#FFE29A"/>'
+            f'<circle cx="496" cy="68" r="34" fill="#1A0832"/>{skyline(600, 320, seed=4)}'
+            f'<rect y="318" width="600" height="82" fill="#0D0420"/>{refl}<rect y="316" width="600" height="4" fill="{PINK}" opacity=".9"/>')
+    return svg_panel(body, u, defs)
+
+
+def p_car(u):
+    defs = (f'<linearGradient id="cb{u}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{GOLD}"/><stop offset=".45" stop-color="{CORAL}"/>'
+            f'<stop offset="1" stop-color="{PINK}"/></linearGradient>')
+    lines = "".join(f'<rect x="{x}" y="{y}" width="{w}" height="6" rx="3" fill="#fff" opacity=".45"/>' for x, y, w in ((20, 80, 140), (60, 130, 90), (420, 60, 150), (470, 120, 100), (10, 190, 70)))
+    car = ('<g transform="translate(95,150) scale(1.0)">'
+           '<path d="M0,150 L0,118 Q2,98 34,92 L120,84 Q170,40 240,36 L300,36 Q336,40 372,82 L432,94 Q452,100 456,124 L456,150 Z" fill="#2A0B4D"/>'
+           f'<path d="M140,84 Q178,52 238,48 L292,48 Q318,52 344,84 Z" fill="{TEAL}" opacity=".9"/>'
+           '<rect x="236" y="48" width="8" height="38" fill="#2A0B4D"/>'
+           f'<rect x="440" y="104" width="16" height="10" rx="3" fill="{GOLD}"/><rect x="0" y="110" width="12" height="10" rx="3" fill="{PINK}"/>'
+           f'<circle cx="104" cy="150" r="38" fill="#12051F"/><circle cx="104" cy="150" r="18" fill="{TEAL}"/>'
+           f'<circle cx="360" cy="150" r="38" fill="#12051F"/><circle cx="360" cy="150" r="18" fill="{TEAL}"/></g>')
+    body = (f'<rect width="600" height="400" fill="url(#cb{u})"/>{lines}'
+            f'<rect y="330" width="600" height="70" fill="#2A0B4D"/>'
+            + "".join(f'<rect x="{x}" y="362" width="60" height="7" fill="{GOLD}"/>' for x in range(10, 600, 110)) + car)
+    return svg_panel(body, u, defs)
+
+
+def p_key(u):
+    defs = (f'<linearGradient id="kb{u}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{TEAL}"/><stop offset="1" stop-color="#0B5E7A"/></linearGradient>')
+    spark = "".join(f'<path d="M{x},{y - r} L{x + r * .28},{y - r * .28} L{x + r},{y} L{x + r * .28},{y + r * .28} L{x},{y + r} L{x - r * .28},{y + r * .28} L{x - r},{y} L{x - r * .28},{y - r * .28} Z" fill="#fff"/>'
+                    for x, y, r in ((90, 90, 26), (520, 300, 30), (500, 80, 16), (120, 320, 18)))
+    key = ('<g transform="translate(300,205) rotate(-28)">'
+           '<circle cx="-120" cy="0" r="78" fill="#2A0B4D"/><circle cx="-120" cy="0" r="66" fill="' + GOLD + '"/><circle cx="-120" cy="0" r="30" fill="#0B5E7A"/>'
+           '<rect x="-60" y="-20" width="230" height="40" rx="8" fill="#2A0B4D"/><rect x="-56" y="-14" width="222" height="28" rx="6" fill="' + GOLD + '"/>'
+           '<rect x="110" y="10" width="34" height="56" rx="6" fill="#2A0B4D"/><rect x="116" y="14" width="22" height="46" rx="4" fill="' + GOLD + '"/>'
+           '<rect x="60" y="10" width="30" height="40" rx="6" fill="#2A0B4D"/><rect x="66" y="14" width="18" height="30" rx="4" fill="' + GOLD + '"/></g>')
+    return svg_panel(f'<rect width="600" height="400" fill="url(#kb{u})"/>{spark}{key}', u, defs)
+
+
+def p_cash(u):
+    defs = (f'<linearGradient id="mb{u}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{PURPLE}"/><stop offset="1" stop-color="#3B0E5E"/></linearGradient>')
+    bills = "".join(f'<g transform="translate(300,230) rotate({a})"><rect x="-150" y="-70" width="300" height="140" rx="12" fill="#2A0B4D"/>'
+                    f'<rect x="-142" y="-62" width="284" height="124" rx="8" fill="{c}"/><circle cx="0" cy="0" r="40" fill="#2A0B4D" opacity=".25"/></g>'
+                    for a, c in ((-16, TEAL), (-4, "#7FE3C4"), (8, GOLD)))
+    dollar = (f'<text x="300" y="268" text-anchor="middle" font-family="Barlow" font-weight="900" font-style="italic" font-size="150" '
+              f'fill="#fff" stroke="#2A0B4D" stroke-width="10" paint-order="stroke">$</text>')
+    return svg_panel(f'<rect width="600" height="400" fill="url(#mb{u})"/>{bills}{dollar}', u, defs)
+
+
+def cell(x, y, w, h, svg):
+    return (f'<div style="position:absolute;left:{x}px;top:{y}px;width:{w}px;height:{h}px;overflow:hidden;border-radius:6px">{svg}'
+            f'<div style="position:absolute;inset:0;{HALFTONE}"></div></div>')
+
+
+LOGO_E = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{hud.CSS}
+html,body{{width:1080px;height:1080px;background:{DARK}}}
+.w{{font-family:Barlow;font-weight:900;font-style:italic;color:#fff;line-height:.82;letter-spacing:4px;
+  text-shadow:{",".join(f"{i}px {i}px 0 {PINK}" for i in range(1, 9))},{",".join(f"{i}px {i}px 0 #3B0E5E" for i in range(9, 17))},0 0 40px rgba(255,61,139,.6)}}
+</style></head><body>
+{cell(0, 0, 533, 332, p_sunset("a"))}{cell(547, 0, 533, 332, p_night("b"))}
+{cell(0, 748, 533, 332, p_car("c"))}{cell(547, 748, 533, 332, p_key("d"))}
+<div style="position:absolute;left:0;top:346px;width:1080px;height:388px;border-radius:6px;overflow:hidden;
+  background:radial-gradient(80% 90% at 50% 40%,#3B0E5E 0%,#1A0832 70%,#12051F 100%)">
+  <div style="position:absolute;inset:0;{HALFTONE}"></div>
+  <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:6px">
+    <div class="w" style="font-size:300px">GTA 6</div>
+    <div style="margin-top:18px;padding:10px 40px;border-radius:999px;background:linear-gradient(90deg,{PINK},{PURPLE});border:5px solid #fff;
+      font:900 70px Inter;letter-spacing:8px;color:#fff">ASTUCES <span style="color:{GOLD}">FR</span></div>
+  </div>
+</div>
+</body></html>"""
+
+BANNER_E = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{hud.CSS}
+html,body{{width:1200px;height:600px;background:{DARK}}}
+</style></head><body>
+{cell(0, 0, 300, 600, p_sunset_tall("a"))}
+{cell(314, 0, 572, 293, p_night("b"))}{cell(314, 307, 572, 293, p_car("c"))}
+{cell(900, 0, 300, 293, p_key("d"))}{cell(900, 307, 300, 293, p_cash("e"))}
+</body></html>"""
+
+VARIANTS = {"a": (LOGO_A, BANNER_A), "b": (LOGO_B, BANNER_B), "c": (LOGO_C, BANNER_C), "d": (LOGO_D, BANNER_D), "e": (LOGO_E, BANNER_E)}
 
 
 def apercu(logo, ban, out):
