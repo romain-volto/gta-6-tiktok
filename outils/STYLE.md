@@ -63,11 +63,22 @@ Document complet pour Romain (plan, chiffres, routine) : https://claude.ai/artif
   - Une vidéo marche : le même angle sur un autre lieu ou un autre personnage, ajouté à « Clips à filmer ».
   - Un son revient dans les vidéos GTA qui marchent : il passe en tête des sons conseillés (section « Musique »).
 
+## Conversion en abonnés (1/12)
+
+Constat (TikTok Studio, 23-29/11) : 81,5 K vues, 1,3 K visites du profil (1,6 %), +32 abonnés (environ 2,5 % des visiteurs). 93 % des vues viennent du « Pour toi » : des inconnus. « Abonne-toi pour d'autres astuces » ne donne aucune raison de revenir. Règles :
+
+1. **Une promesse précise à la fin de chaque post**, sur la slide `cta` (champ `rdv`) et à la fin de la description : le prochain post nommé, avec le jour et l'heure. Exemples : « Le secret n°13 demain à 10 h », « Partie 2 demain à 15 h », « Le podium des caisses lundi à 18 h ». Toujours un post réellement prévu dans historique.md, jamais une promesse en l'air.
+2. **Série numérotée pour l'astuce de 10 h** : « Secret GTA 6 n°X ». Numéro dans le `chip` de la couverture (« SECRET N°X ») et au début de la description (« Secret GTA 6 n°X : … »). Le n°1 est le post du 2/12 à 10 h ; on suit le numéro dans historique.md (colonne sujet : « Secret n°X »). Le récap du dimanche n'a pas de numéro, il reprend les numéros de la semaine.
+3. **Les mèmes renvoient vers une astuce** : une ligne dans la description (« Le vrai secret de … est épinglé sur mon profil » ou « Le secret n°X de demain 10 h parle de … ») et, si possible, le `rdv` de la dernière slide. Le mème fait venir les inconnus, l'astuce les fait rester.
+4. **Phrase type de fin de description** : « Le secret n°X arrive demain à 10 h : abonne-toi pour ne pas le rater. » ou « Partie 2 demain à 15 h : abonne-toi pour ne pas la rater. » Le mot « Enregistre » peut rester avant si le post est une fiche à garder.
+5. **Profil (à faire par Romain)** : bio « Un secret GTA 6 chaque jour à 10 h. Astuces, mèmes et avis des joueurs FR » ; épingles : garder 2 posts viraux et toujours 1 astuce forte (la maison de Jason à la place de la tendance Lucia le 1/12).
+6. **Suivi** : à 100 abonnés, TikTok débloque le détail des abonnés ; au bilan du dimanche, noter les visites du profil et les abonnés gagnés, et quels posts en apportent.
+
 ## Structure d'un carrousel (5 à 8 slides)
 
 1. **Accroche** (`hook`) : un secret ou un gain chiffré, en haut le contexte (`label`, `sub`) et si utile le compteur (`hud`), un titre qui pose une question, puis UN visuel : la roue (`wheel`) quand le post oppose deux choix, un gros chiffre (`bignum`), une photo du jeu (`image`) ou une icône. Finir par une pastille (`pill`) qui donne envie de swiper.
 2. **Étapes** (`steps`, `rows`, `photo`, `versus`) : « MISSION » + « ÉTAPE x/y », titre court (2-3 mots, un mot en `<g>`), 3 repères maximum avec icône, mots clés en `<b>`, alerte rouge (`warn`) si un piège existe, pastille `next` vers la suite.
-3. **Dernière slide** (`cta`) : question qui divise en titre, commentaire, partage, « Enregistre » et « Abonne-toi ».
+3. **Dernière slide** (`cta`) : question qui divise en titre, commentaire, partage, « Enregistre » et « Abonne-toi », et toujours un `rdv` qui annonce le prochain post précis (voir « Conversion en abonnés »).
 
 Retour de Romain le 30/11 : les astuces pour **améliorer le couple** (relation Jason et Lucia), **baisser l'état psychopathe** (profil criminel) et **gagner de l'argent** marchent bien. Ce sont les thèmes prioritaires de l'astuce de 10 h (idées dans historique.md).
 
@@ -108,7 +119,7 @@ Romain veut que **chaque** titre et **chaque** description soient optimisés pou
 **Description courte (environ 300 à 500 caractères, hashtags non compris)**
 - Le mot-clé principal est tout au début, dans les 50 premiers caractères, tel qu'on le tape dans la recherche : « Codes de triche GTA 6 : … », « Argent facile GTA 6 : … », « GTA 6 secret : … ».
 - Ensuite, en 2 ou 3 phrases courtes : la promesse concrète, le nom propre clé du jeu (lieu, véhicule, mission ou personnage), et une variante du mot-clé (GTA VI, PS5, Xbox) si elle vient naturellement.
-- Termine par une question simple pour les commentaires et un appel court : « Enregistre ce post et abonne-toi pour d'autres astuces GTA 6. »
+- Termine par une question simple pour les commentaires, puis une promesse précise au lieu de l'appel générique (voir « Conversion en abonnés ») : « Le secret n°13 arrive demain à 10 h : abonne-toi pour ne pas le rater. » Ne plus écrire « Enregistre ce post et abonne-toi pour d'autres astuces GTA 6 ».
 - Pas de liste d'étapes dans la description : les étapes sont sur les slides.
 - 10 à 12 hashtags à la fin : 3 larges (#gta6 #gtavi #gaming), 5 à 7 liés au sujet (#gta6argent, #gta6cheat, #gta6secret, #gta6braquage, #gta6voiture…), 2 francophones (#gta6fr #gamingfr).
 
