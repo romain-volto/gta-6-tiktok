@@ -7,16 +7,22 @@
    "chip": "DÉFI GARAGE",
    "title": "Montre-nous<br>ta <g>caisse</g>",
    "title_size": 150,
-   "bignum": {"num": "2", "text": "catégories : la plus belle et la pire épave"},
-   "pill": "EN PHOTO DANS LES COMMENTAIRES →"
+   "pill": "LA PLUS BELLE OU LA PIRE ÉPAVE →",
+   "image": "img/belle.jpg"
   },
   {
    "type": "rows",
    "tag": "Défi garage",
    "title": "Choisis ta <g>catégorie</g>",
    "rows": [
-    {"k": "La plus belle", "v": "Ta voiture de rêve, tunée, lavée, garée au coucher du soleil."},
-    {"k": "La pire épave", "v": "Rouillée, cabossée, sans portière, en feu : on veut tout voir."}
+    {
+     "k": "La plus belle",
+     "v": "Ta voiture de rêve, tunée, lavée, garée au coucher du soleil."
+    },
+    {
+     "k": "La pire épave",
+     "v": "Rouillée, cabossée, sans portière, en feu : on veut tout voir."
+    }
    ],
    "next": "COMMENT PARTICIPER →"
   },
@@ -26,9 +32,18 @@
    "step": "Comment participer",
    "title": "Ta voiture <g>en photo</g>",
    "points": [
-    {"icon": "car", "text": "Prends ta voiture en photo <b>dans ta partie</b> : téléphone du jeu ou capture de la console. Pas d'image d'internet."},
-    {"icon": "phone", "text": "Ouvre les commentaires, appuie sur l'<b>icône photo</b> et écris <b>BELLE</b> ou <b>ÉPAVE</b>."},
-    {"icon": "star", "text": "Jusqu'à <b>9 photos</b> dans un seul commentaire : montre tout ton garage."}
+    {
+     "icon": "car",
+     "text": "Prends ta voiture en photo <b>dans ta partie</b> : téléphone du jeu ou capture de la console. Pas d'image d'internet."
+    },
+    {
+     "icon": "phone",
+     "text": "Ouvre les commentaires, appuie sur l'<b>icône photo</b> et écris <b>BELLE</b> ou <b>ÉPAVE</b>."
+    },
+    {
+     "icon": "star",
+     "text": "Jusqu'à <b>9 photos</b> dans un seul commentaire : montre tout ton garage."
+    }
    ],
    "next": "CE QUE TU GAGNES →"
   },
@@ -38,9 +53,18 @@
    "step": "La récompense",
    "title": "Le <g>podium</g> des caisses",
    "points": [
-    {"icon": "trophy", "text": "Les <b>3 plus likées</b> de chaque catégorie passent dans un post du compte."},
-    {"icon": "eye", "text": "Avec <b>ton pseudo</b> en crédit sur la photo."},
-    {"icon": "flame", "text": "Like les photos des autres : ce sont <b>vos likes</b> qui choisissent."}
+    {
+     "icon": "trophy",
+     "text": "Les <b>3 plus likées</b> de chaque catégorie passent dans un post du compte."
+    },
+    {
+     "icon": "eye",
+     "text": "Avec <b>ton pseudo</b> en crédit sur la photo."
+    },
+    {
+     "icon": "flame",
+     "text": "Like les photos des autres : ce sont <b>vos likes</b> qui choisissent."
+    }
    ],
    "next": "À TOI DE JOUER →"
   },
