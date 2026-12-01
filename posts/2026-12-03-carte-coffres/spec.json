@@ -1,0 +1,115 @@
+{
+ "sujet": "Secret GTA 6 n°2 : la carte des codes de coffre (15 codes par zone sur la carte de Leonida). Codes vérifiés : post du 26/11 (planques, garages, puzzle de Pelican Valley) + gang hideouts recoupés le 1/12 (game8, Sportskeeda, allthings.how, metaforge, theclick, gta-zone, thebestmods, outputlag). Écartés faute de 2 sources : Nova Auto Junkyard (zone), Chatfield Storage (code contesté), Verger Red Apple (zone), JanJak, Biker Hideout.",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°2",
+   "chip": "SECRET N°2 · COFFRES",
+   "title": "La carte des<br><g>codes de coffre</g>",
+   "title_size": 120,
+   "image": "img/carte.jpg",
+   "image_fit": "contain",
+   "image_height": 740,
+   "pill": "15 CODES VÉRIFIÉS, ZONE PAR ZONE →"
+  },
+  {
+   "type": "rows",
+   "tag": "Zone 1",
+   "title": "Port <g>Gellhorn</g>",
+   "rows": [
+    {
+     "k": "6823",
+     "v": "Brooks Boatworks, au nord : sa carte murale donne les 3 codes de la zone."
+    },
+    {
+     "k": "0300",
+     "v": "Kingpin Bowling, au sud : le coffre du bowling."
+    },
+    {
+     "k": "6969",
+     "v": "La Cascara Motel, à l'ouest, près de Draper Island."
+    }
+   ],
+   "next": "ZONE 2 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Zone 2",
+   "title": "Belville et <g>La Perle</g>",
+   "rows": [
+    {
+     "k": "2121",
+     "v": "Farm Fix Meth Lab, à Belville."
+    },
+    {
+     "k": "4124",
+     "v": "Illegal Sneaker Trade, à La Perle."
+    },
+    {
+     "k": "92665",
+     "v": "Garage de Vanessa, à La Perle : la Growler rose t'attend."
+    }
+   ],
+   "next": "ZONE 3 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Zone 3",
+   "title": "Vice <g>City</g>",
+   "rows": [
+    {
+     "k": "1965",
+     "v": "Casa Guardia, à Little Cuba."
+    },
+    {
+     "k": "8046",
+     "v": "Saber Shipping Yard, à Little Cuba."
+    },
+    {
+     "k": "955214",
+     "v": "Hôtel Marbelle, à Crosstown : montre Crowex et cash."
+    },
+    {
+     "k": "031462",
+     "v": "Entrepôt Black Eagle, à Balsero (porte : 789987)."
+    }
+   ],
+   "next": "ZONE 4 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Zone 4",
+   "title": "Le <g>sud</g>",
+   "rows": [
+    {
+     "k": "6769",
+     "v": "Sunrise RV Park, lac Cottonmouth, au sud-ouest de Hamlet."
+    },
+    {
+     "k": "44017",
+     "v": "Caravane du lac Cottonmouth : cash et carte Laki Maivia."
+    },
+    {
+     "k": "0072",
+     "v": "Pelican Valley, coffre de la maison (ordinateur : CLEAVES)."
+    },
+    {
+     "k": "0212",
+     "v": "Pelican Valley, porte du ponton : la mitraillette Crabshack VF5."
+    },
+    {
+     "k": "092319",
+     "v": "Key Lento, garage de la maison de fête, au sud-est de l'île."
+    }
+   ],
+   "next": "À TOI DE JOUER →"
+  },
+  {
+   "type": "cta",
+   "title": "Il t'en manque<br>combien&nbsp;?",
+   "comment": "Dis-moi en commentaire quel coffre tu n'avais pas ouvert.",
+   "share": "Envoie-la à ton pote bloqué devant un coffre",
+   "rdv": "Le secret GTA 6 n°3 vendredi à 10 h"
+  }
+ ]
+}
