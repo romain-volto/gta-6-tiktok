@@ -224,7 +224,31 @@ html,body{{width:1200px;height:600px}}
   color:transparent;-webkit-text-stroke:4px rgba(255,255,255,.8)">VICE CITY</div>
 </body></html>"""
 
-VARIANTS = {"a": (LOGO_A, BANNER_A), "b": (LOGO_B, BANNER_B), "c": (LOGO_C, BANNER_C)}
+# ------------------------------------------------------------------ version D : la synthèse des bonnes pratiques
+# Un seul élément fort lisible en tout petit (« GTA 6 » blanc en relief), fort contraste, aucun détail fin,
+# le dégradé de GTA 6 (or, corail, rose, violet), « ASTUCES FR » en gros sur la page du profil.
+# Image pleine (pas de coins blancs ni d'anneau) : TikTok trace son propre contour, et l'en-tête automatique
+# du profil (photo agrandie et floutée) reste un beau dégradé.
+LOGO_D = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{hud.CSS}
+html,body{{width:1080px;height:1080px;background:#fff}}
+.w{{font-family:Barlow;font-weight:900;font-style:italic;color:#fff;line-height:.8}}
+</style></head><body>
+<div style="position:absolute;inset:0;background:linear-gradient(150deg,{GOLD} 0%,{CORAL} 28%,{PINK} 62%,{PURPLE} 100%)">
+  <div style="position:absolute;left:150px;top:230px;width:780px;height:780px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,232,170,.55),rgba(255,232,170,0))"></div>
+</div>
+<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:190px">
+  <div class="w" style="font-size:250px;letter-spacing:8px;text-shadow:{",".join(f"{i}px {i}px 0 #3B0E5E" for i in range(1, 15))}">GTA</div>
+  <div class="w" style="font-size:560px;margin-top:4px;text-shadow:{",".join(f"{i}px {i}px 0 #3B0E5E" for i in range(1, 27))}">6</div>
+</div>
+<div style="position:absolute;left:0;right:0;top:790px;display:flex;justify-content:center">
+  <div style="padding:14px 46px;border-radius:999px;background:#2A0B4D;border:6px solid #fff;font:900 84px Inter;letter-spacing:8px;color:#fff;box-shadow:0 10px 0 rgba(59,14,94,.45)">ASTUCES <span style="color:{TEAL}">FR</span></div>
+</div>
+
+</body></html>"""
+
+BANNER_D = BANNER_C
+
+VARIANTS = {"a": (LOGO_A, BANNER_A), "b": (LOGO_B, BANNER_B), "c": (LOGO_C, BANNER_C), "d": (LOGO_D, BANNER_D)}
 
 
 def apercu(logo, ban, out):
@@ -264,6 +288,16 @@ def apercu(logo, ban, out):
     prev.save(out, quality=90)
 
 
+def entete_auto(logo, out):
+    """Sans image d'en-tête personnalisée, TikTok remplit le haut du profil avec la photo de profil agrandie et floutée
+    (vu sur la capture du profil de Romain le 1/12) : on simule cette bande pour vérifier qu'elle reste jolie."""
+    from PIL import Image, ImageFilter
+    W = 1186
+    big = logo.resize((W, W), Image.LANCZOS).filter(ImageFilter.GaussianBlur(10))
+    top = (W - W // 2) // 2
+    apercu(logo, big.crop((0, top, W, top + W // 2)), out)
+
+
 def main():
     from PIL import Image
     OUT.mkdir(parents=True, exist_ok=True)
@@ -275,6 +309,7 @@ def main():
         logo = Image.open(f"/tmp/logo-{v}.png").convert("RGB"); logo.save(OUT / f"logo-{v}.jpg", quality=93)
         ban = Image.open(f"/tmp/banniere-{v}.png").convert("RGB"); ban.save(OUT / f"banniere-{v}.jpg", quality=93)
         apercu(logo, ban, f"/tmp/profil-apercu-{v}.jpg")
+        entete_auto(logo, f"/tmp/profil-entete-auto-{v}.jpg")
         print(f"version {v} : profil/logo-{v}.jpg, profil/banniere-{v}.jpg, aperçu /tmp/profil-apercu-{v}.jpg")
 
 
