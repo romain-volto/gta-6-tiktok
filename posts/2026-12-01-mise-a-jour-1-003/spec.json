@@ -1,0 +1,118 @@
+{
+ "sujet": "Actu : mise à jour GTA 6 1.003 (Title Update 930.087.001) du 30/11, plus de 100 corrections. Sources : Push Square, Pro-Gamer.fr, The Site Oueb (patch note officiel de Rockstar Support), Vice, GameDaily, Insider Gaming. Catering Truck, Missing Tourists (chapitre 3), It's a Date, sac des vêtements de Lucia, faux message de sauvegarde auto, météo, heure figée au chapitre 2, crashs/écrans noirs/son, Xbox fluidité à la reprise, vue 1re personne après le téléphone, GPS, Ultimate Edition (3 pages) ; BuckMe intérêts, Pay 'n' Spray, cascades (Push Square + TSO) ; tailles PS5 1,178 Go et Xbox 2,34 Go (Push Square + TSO) ; PS5 par vagues (Push Square + TSO).",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · Mise à jour 1.003",
+   "sub": "Sortie le 30 novembre",
+   "chip": "PS5 · Xbox Series",
+   "title": "Mise à jour<br><g>GTA 6</g>&nbsp;: ton bug<br>est corrigé&nbsp;?",
+   "title_size": 128,
+   "bignum": {
+    "num": "+100",
+    "text": "<span style=\"font-size:80px\">bugs<br>corrigés</span>"
+   },
+   "pill": "LES MISSIONS DÉBLOQUÉES EN SLIDE 2 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Missions",
+   "step": "Débloquées",
+   "title": "Enfin <g>finissables</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "<b>Catering Truck</b>&nbsp;: la mission apparaissait en double et ne se finissait pas."
+    },
+    {
+     "icon": "map",
+     "text": "<b>Missing Tourists</b> (chapitre 3)&nbsp;: impossible de changer de perso après."
+    },
+    {
+     "icon": "phone",
+     "text": "<b>It's a Date</b>&nbsp;: le point de la mission disparaissait de la carte."
+    }
+   ],
+   "warn": {
+    "title": "Toujours bloqué&nbsp;?",
+    "text": "Pour Catering Truck, <b>relance le jeu</b> une fois la mise à jour installée."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Ta partie",
+   "step": "Corrigé",
+   "title": "Fini les <g>galères</g>",
+   "points": [
+    {
+     "icon": "lock",
+     "text": "Le faux message <b>«&nbsp;sauvegarde auto impossible&nbsp;»</b>."
+    },
+    {
+     "icon": "moon",
+     "text": "La <b>météo bloquée</b> ou qui change d'un coup, et l'heure figée au <b>chapitre 2</b>."
+    },
+    {
+     "icon": "key",
+     "text": "Jason qui perdait <b>le sac des vêtements de Lucia</b>."
+    }
+   ],
+   "next": "ARGENT ET BONUS EN SLIDE 4 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Argent et bonus",
+   "title": "Ça <g>remarche</g>",
+   "rows": [
+    {
+     "k": "BuckMe",
+     "v": "Les <b>intérêts</b> sont de nouveau versés."
+    },
+    {
+     "k": "Pay 'n' Spray",
+     "v": "Les ateliers <b>rouvrent</b>."
+    },
+    {
+     "k": "Cascades",
+     "v": "La <b>récompense</b> se débloque enfin."
+    },
+    {
+     "k": "Ultimate",
+     "v": "Le contenu revient <b>dans les magasins</b>."
+    }
+   ],
+   "next": "PS5 OU XBOX : SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Console",
+   "step": "Version 930.087.001",
+   "title": "PS5 <g>et</g> Xbox",
+   "points": [
+    {
+     "icon": "star",
+     "text": "<b>PS5</b>&nbsp;: environ <b>1,18 Go</b>. <b>Xbox Series</b>&nbsp;: environ <b>2,34 Go</b>."
+    },
+    {
+     "icon": "eye",
+     "text": "Moins de <b>crashs</b>, d'écrans noirs et de son décalé."
+    },
+    {
+     "icon": "car",
+     "text": "Xbox&nbsp;: fini la <b>chute de fluidité</b> à la reprise du jeu. Le <b>GPS</b> est réparé."
+    }
+   ],
+   "warn": {
+    "title": "Pas encore sur ta PS5&nbsp;?",
+    "text": "Sony la déploie <b>par vagues</b>&nbsp;: réessaie dans quelques heures."
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Ton bug est<br><g>corrigé&nbsp;?</g>",
+   "comment": "Dis-moi en commentaire le bug qui te bloque encore.",
+   "share": "Envoie-le à ton pote bloqué sur Catering Truck",
+   "rdv": "Une astuce GTA 6 chaque jour à 10 h"
+  }
+ ]
+}
