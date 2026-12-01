@@ -105,7 +105,7 @@ Un clip par brief, 15 à 30 secondes, mot-clé écrit à l'écran dès la 1re se
 - **1/12, Romain : « Je ne mets pas de vidéo pour l'instant, dans tous les cas. »** Jusqu'à nouvel ordre de sa part : les jours de vidéo (lundi, mercredi, vendredi, dimanche), le carrousel de 18 h part en publication automatique comme les autres jours (pas de « oui, vidéo », pas de statut « en réserve ») ; pas de brief « Clip à filmer » la veille, pas de bloc « Ta vidéo de 18 h » dans le message du matin. Les idées ci-dessus restent pour le jour où il reprend.
 
 ### À faire par Romain
-- Photo de profil (1/12) : profil/logo-e.jpg (version E, esprit jaquette en cases illustrées, demandée par Romain) ou profil/logo-d.jpg (version D, la plus simple). L'en-tête du profil est la photo agrandie et floutée ; si l'appli propose une image d'arrière-plan, mettre profil/banniere-d.jpg
+- Photo de profil (1/12) : profil/logo-f.jpg (version F, le mélange demandé par Romain : cases en biais façon jaquette, soleil rayé, néons, « GTA 6 » en relief, pastille ASTUCES + drapeau). L'en-tête du profil est la photo agrandie et floutée ; si l'appli propose une image d'arrière-plan, mettre profil/banniere-f.jpg
 - Bio (1/12) : « Un secret GTA 6 chaque jour à 10 h. Astuces, mèmes et avis des joueurs FR »
 - Épingles (1/12) : remplacer la tendance Lucia par la maison de Jason (meilleure astuce, 14,9 K), garder Delores et Ce qui déçoit
 - ~~Profil : nom, bio, photo et posts épinglés~~ (fait le 29/11). Reste : « mèmes » avec accent dans la bio, et épingler une vidéo en 3e.

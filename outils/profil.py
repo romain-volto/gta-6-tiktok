@@ -300,9 +300,10 @@ def p_car(u):
             f'<stop offset="1" stop-color="{PINK}"/></linearGradient>')
     lines = "".join(f'<rect x="{x}" y="{y}" width="{w}" height="6" rx="3" fill="#fff" opacity=".45"/>' for x, y, w in ((20, 80, 140), (60, 130, 90), (420, 60, 150), (470, 120, 100), (10, 190, 70)))
     car = ('<g transform="translate(95,150) scale(1.0)">'
-           '<path d="M0,150 L0,118 Q2,98 34,92 L120,84 Q170,40 240,36 L300,36 Q336,40 372,82 L432,94 Q452,100 456,124 L456,150 Z" fill="#2A0B4D"/>'
-           f'<path d="M140,84 Q178,52 238,48 L292,48 Q318,52 344,84 Z" fill="{TEAL}" opacity=".9"/>'
-           '<rect x="236" y="48" width="8" height="38" fill="#2A0B4D"/>'
+           '<path d="M0,150 L0,124 Q4,106 42,100 L150,92 Q198,58 256,54 L306,54 Q336,58 364,88 L440,100 Q458,106 460,128 L460,150 Z" fill="#2A0B4D"/>'
+           f'<path d="M168,92 Q204,66 254,62 L298,62 Q318,66 340,90 Z" fill="{TEAL}" opacity=".9"/>'
+           '<rect x="250" y="62" width="8" height="30" fill="#2A0B4D"/>'
+           f'<path d="M380,96 L452,108" stroke="{PINK}" stroke-width="4"/>'
            f'<rect x="440" y="104" width="16" height="10" rx="3" fill="{GOLD}"/><rect x="0" y="110" width="12" height="10" rx="3" fill="{PINK}"/>'
            f'<circle cx="104" cy="150" r="38" fill="#12051F"/><circle cx="104" cy="150" r="18" fill="{TEAL}"/>'
            f'<circle cx="360" cy="150" r="38" fill="#12051F"/><circle cx="360" cy="150" r="18" fill="{TEAL}"/></g>')
@@ -365,7 +366,84 @@ html,body{{width:1200px;height:600px;background:{DARK}}}
 {cell(900, 0, 300, 293, p_key("d"))}{cell(900, 307, 300, 293, p_cash("e"))}
 </body></html>"""
 
-VARIANTS = {"a": (LOGO_A, BANNER_A), "b": (LOGO_B, BANNER_B), "c": (LOGO_C, BANNER_C), "d": (LOGO_D, BANNER_D), "e": (LOGO_E, BANNER_E)}
+# ------------------------------------------------------------------ version F : le mélange de tout (demandé le 1/12)
+# Cases en biais façon jaquette (E), soleil rayé rétro (A), néons et skyline de nuit (B), « GTA 6 » blanc en relief (C, D),
+# pastille autocollant qui déborde de la bande, drapeau français pour « en français ». Image pleine, sans coins blancs.
+def p_sunset_striped(u, tall=False):
+    w, h = (300, 600) if tall else (600, 400)
+    hz = 0.66 * h
+    sun_r = 0.34 * w if tall else 0.2 * w
+    defs = (f'<linearGradient id="sk{u}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{PURPLE}"/><stop offset=".55" stop-color="{PINK}"/>'
+            f'<stop offset="1" stop-color="{CORAL}"/></linearGradient>'
+            f'<linearGradient id="su{u}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF0A8"/><stop offset=".5" stop-color="{GOLD}"/>'
+            f'<stop offset="1" stop-color="{CORAL}"/></linearGradient>'
+            f'<linearGradient id="se{u}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{TEAL}"/><stop offset="1" stop-color="#0E6F8C"/></linearGradient>'
+            f'<mask id="st{u}"><rect width="{w}" height="{h}" fill="#fff"/>'
+            + "".join(f'<rect x="0" y="{hz - sun_r * 0.62 + k * sun_r * 0.16:.1f}" width="{w}" height="{3 + k * 2.2:.1f}" fill="#000"/>' for k in range(5))
+            + '</mask>')
+    refl = "".join(f'<rect x="{w / 2 - ww / 2:.0f}" y="{hz + 14 + k * 16:.0f}" width="{ww:.0f}" height="5" rx="2" fill="#FFE29A" opacity="{.85 - k * .14:.2f}"/>'
+                   for k, ww in enumerate((sun_r * 1.9, sun_r * 1.5, sun_r * 1.1, sun_r * 0.7)))
+    palms = (f'{palm(w * 0.17, h + 40, h * 0.86, 25, .85 if tall else .95, fill="#2A0B4D")}{palm(w * 0.86, h + 50, h * 0.66, -25, .65 if tall else .8, fill="#2A0B4D")}')
+    body = (f'<rect width="{w}" height="{hz}" fill="url(#sk{u})"/><circle cx="{w / 2}" cy="{hz}" r="{sun_r:.0f}" fill="url(#su{u})" mask="url(#st{u})"/>'
+            f'<rect y="{hz - 2}" width="{w}" height="{h - hz + 2}" fill="url(#se{u})"/>{refl}{palms}')
+    return svg_panel(body, u, defs, vb=f"0 0 {w} {h}")
+
+
+def p_night_sign(u, sx=300, sy=118):
+    sign = (f'<g filter="url(#gl{u})"><text x="{sx}" y="{sy}" text-anchor="middle" font-family="Barlow" font-weight="900" font-style="italic" '
+            f'font-size="64" letter-spacing="4" fill="none" stroke="{PINK}" stroke-width="5">VICE CITY</text></g>'
+            f'<text x="{sx}" y="{sy}" text-anchor="middle" font-family="Barlow" font-weight="900" font-style="italic" font-size="64" '
+            f'letter-spacing="4" fill="none" stroke="#FFE3F0" stroke-width="1.6">VICE CITY</text>')
+    base = p_night(u)
+    gl = f'<filter id="gl{u}" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
+    return base.replace("<defs>", "<defs>" + gl, 1).replace("</svg>", sign + "</svg>")
+
+
+def piece(poly, bbox, svg, extra=""):
+    x, y, w, h = bbox
+    return (f'<div style="position:absolute;inset:0;clip-path:polygon({poly})">'
+            f'<div style="position:absolute;left:{x}px;top:{y}px;width:{w}px;height:{h}px">{svg}</div>'
+            f'<div style="position:absolute;inset:0;{HALFTONE}"></div>{extra}</div>')
+
+
+FLAG = ('<span style="display:inline-flex;width:96px;height:64px;border-radius:12px;overflow:hidden;border:4px solid #fff;margin-left:22px;vertical-align:middle">'
+        '<i style="flex:1;background:#2D5BFF"></i><i style="flex:1;background:#fff"></i><i style="flex:1;background:#FF3B3B"></i></span>')
+TILT = -3.7
+
+LOGO_F = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{hud.CSS}
+html,body{{width:1080px;height:1080px;background:{DARK}}}
+.w{{font-family:Barlow;font-weight:900;font-style:italic;color:#fff;line-height:.82;letter-spacing:4px;
+  text-shadow:{",".join(f"{i}px {i}px 0 {PINK}" for i in range(1, 9))},{",".join(f"{i}px {i}px 0 #3B0E5E" for i in range(9, 18))},0 0 50px rgba(255,61,139,.65)}}
+</style></head><body>
+{piece("0 0,600px 0,530px 427px,0 462px", (0, 0, 640, 470), p_sunset_striped("a"))}
+{piece("620px 0,1080px 0,1080px 392px,550px 426px", (540, 0, 540, 440), p_night_sign("b", 235, 150))}
+{piece("0 808px,462px 778px,522px 1080px,0 1080px", (0, 770, 540, 310), p_car("c"))}
+{piece("482px 777px,1080px 738px,1080px 1080px,542px 1080px", (480, 730, 600, 350), p_key("d"))}
+<div style="position:absolute;inset:0;clip-path:polygon(0 478px,1080px 408px,1080px 722px,0 792px);
+  background:linear-gradient(170deg,#3B0E5E 0%,#1A0832 60%,#12051F 100%)"><div style="position:absolute;inset:0;{HALFTONE}"></div></div>
+<svg width="1080" height="1080" style="position:absolute;inset:0">{GLOW}
+  <line x1="0" y1="478" x2="1080" y2="408" stroke="{PINK}" stroke-width="7" filter="url(#glow)"/>
+  <line x1="0" y1="792" x2="1080" y2="722" stroke="{TEAL}" stroke-width="7" filter="url(#glow)"/></svg>
+<div style="position:absolute;left:0;top:428px;width:1080px;height:300px;display:flex;align-items:center;justify-content:center;transform:rotate({TILT}deg)">
+  <div class="w" style="font-size:300px">GTA 6</div>
+</div>
+<div style="position:absolute;left:0;right:0;top:718px;display:flex;justify-content:center;transform:rotate({TILT}deg)">
+  <div style="display:flex;align-items:center;padding:12px 40px;border-radius:999px;background:linear-gradient(90deg,{PINK},{PURPLE});border:6px solid #fff;
+    box-shadow:0 12px 0 rgba(18,5,38,.55),0 0 40px rgba(255,61,139,.6);font:900 78px Inter;letter-spacing:7px;color:#fff">ASTUCES{FLAG}</div>
+</div>
+</body></html>"""
+
+BANNER_F = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{hud.CSS}
+html,body{{width:1200px;height:600px;background:{DARK}}}
+</style></head><body>
+{piece("0 0,330px 0,290px 600px,0 600px", (0, 0, 330, 600), p_sunset_striped("a", tall=True))}
+{piece("346px 0,884px 0,866px 272px,324px 292px", (320, 0, 570, 295), p_night_sign("b"))}
+{piece("322px 308px,864px 288px,846px 600px,306px 600px", (300, 285, 570, 315), p_car("c"))}
+{piece("900px 0,1200px 0,1200px 262px,884px 277px", (880, 0, 320, 280), p_key("d"))}
+{piece("882px 293px,1200px 278px,1200px 600px,860px 600px", (855, 275, 345, 325), p_cash("e"))}
+</body></html>"""
+
+VARIANTS = {"a": (LOGO_A, BANNER_A), "b": (LOGO_B, BANNER_B), "c": (LOGO_C, BANNER_C), "d": (LOGO_D, BANNER_D), "e": (LOGO_E, BANNER_E), "f": (LOGO_F, BANNER_F)}
 
 
 def apercu(logo, ban, out):
