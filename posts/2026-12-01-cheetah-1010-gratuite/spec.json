@@ -1,0 +1,97 @@
+{
+ "sujet": "Voiture secrète : la Grotti Cheetah 1010 gratuite (chapitre 3, 5 fresques de l'artiste 1010 à photographier, garage Southside Storage code 1010). Sources : GameRant, Shacknews, gta.guide, gta6.house, TheClick (vérifié le 1/12)",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · Voiture secrète",
+   "chip": "VOITURE CACHÉE · CHAPITRE 3",
+   "title": "La Cheetah<br><g>gratuite</g>",
+   "title_size": 150,
+   "bignum": {
+    "num": "5",
+    "text": "fresques à photographier pour la gagner"
+   },
+   "pill": "LE CODE DU GARAGE EN SLIDE 4 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Étape 1",
+   "step": "Au chapitre 3",
+   "title": "Le concours <g>secret</g>",
+   "points": [
+    {
+     "icon": "phone",
+     "text": "Ouvre <b>Snapmatic</b> : publication <b>« New 1010 X Grotti Collab »</b>."
+    },
+    {
+     "icon": "star",
+     "text": "L'artiste 1010 offre une <b>Grotti Cheetah de 1995</b> à qui photographie ses 5 fresques."
+    },
+    {
+     "icon": "eye",
+     "text": "Photo avec l'<b>appareil du téléphone</b> (pas WAiNK), sur le <b>marquage noir et blanc</b>."
+    }
+   ],
+   "warn": {
+    "title": "Ne traîne pas",
+    "text": "Selon les guides, la publication disparaît après le chapitre 3."
+   }
+  },
+  {
+   "type": "rows",
+   "tag": "Étape 2",
+   "title": "Les <g>5 fresques</g>",
+   "rows": [
+    {
+     "k": "N°1",
+     "v": "Ocean Beach : le mur d'un parking, depuis le trottoir."
+    },
+    {
+     "k": "N°2",
+     "v": "Crosstown : face à la gare, attends le train peint."
+    },
+    {
+     "k": "N°3",
+     "v": "Rockridge : toit des Parlor Apartments (zone de gang)."
+    },
+    {
+     "k": "N°4",
+     "v": "Downtown : toit du Piker Financial Center, grimpe sur l'antenne."
+    },
+    {
+     "k": "N°5",
+     "v": "Downtown : toit de New Quay Plaza."
+    }
+   ],
+   "next": "LE GARAGE SECRET →"
+  },
+  {
+   "type": "steps",
+   "tag": "Étape 3",
+   "step": "La récompense",
+   "title": "Code <g>1010</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Après la 5e photo, un indice t'envoie au <b>sud de Salton</b>, juste au nord de Slator Towing."
+    },
+    {
+     "icon": "key",
+     "text": "Garage <b>Southside Storage</b> : tape le code <b>1010</b>."
+    },
+    {
+     "icon": "car",
+     "text": "La <b>Cheetah 1010</b> t'attend, et le garage reste à toi. Fais-la enregistrer pour la garder."
+    }
+   ],
+   "next": "À TOI DE JOUER →"
+  },
+  {
+   "type": "cta",
+   "title": "Tu l'avais&nbsp;?",
+   "comment": "Dis-moi en commentaire combien de fresques il te manque.",
+   "share": "Envoie-le à ton pote qui est au chapitre 3",
+   "rdv": "Le secret GTA 6 n°1 demain à 10 h"
+  }
+ ]
+}
