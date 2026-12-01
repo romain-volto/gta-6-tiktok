@@ -36,6 +36,7 @@ Document complet pour Romain (plan, chiffres, routine) : https://claude.ai/artif
 | Dimanche | récap : fiche mémo des meilleures astuces de la semaine | mème | vidéo de Romain |
 
 **Jours de vidéo (lundi, mercredi, vendredi, dimanche)**
+- **Pause depuis le 1/12** (Romain : « Je ne mets pas de vidéo pour l'instant, dans tous les cas ») : tant qu'il ne dit pas le contraire, le carrousel de 18 h de ces jours-là part en publication automatique comme un jour normal, sans brief « Clip à filmer » la veille ni bloc « Ta vidéo de 18 h ». Voir historique.md.
 - On prépare quand même un carrousel de 18 h en brouillon (format 2, 3, 4 ou 6, pas le même que la veille). Si historique.md contient un carrousel au statut « en réserve », on le reprend au lieu d'en créer un nouveau (nouvelle date avec updateScheduledPost).
 - Romain répond « oui » : le carrousel part à 18 h. Il répond « oui, vidéo » : il poste sa vidéo lui-même à 18 h, le carrousel reste en brouillon et passe au statut « en réserve » dans historique.md, pour le prochain 18 h en carrousel.
 - Le message du matin redonne pour la vidéo : titre, description et hashtags prêts à copier (règles de « Référencement »), son conseillé et commentaire à épingler. Les carrousels et mèmes, eux, partent tout seuls (publication automatique).
