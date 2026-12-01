@@ -63,6 +63,16 @@ Document complet pour Romain (plan, chiffres, routine) : https://claude.ai/artif
   - Une vidéo marche : le même angle sur un autre lieu ou un autre personnage, ajouté à « Clips à filmer ».
   - Un son revient dans les vidéos GTA qui marchent : il passe en tête des sons conseillés (section « Musique »).
 
+## Charte graphique (1/12, logo F)
+
+Le logo du compte est profil/logo-f.jpg (outils/profil.py, version F : cases en biais façon jaquette, soleil rayé, néons de Vice City, « GTA 6 » blanc en relief rose et violet, pastille ASTUCES + drapeau). Tous les posts reprennent ses couleurs pour qu'on reconnaisse le compte d'un post à l'autre :
+- Couleurs : or #FFC15E, rose #FF3D8B, violet #8E3DFF / #B04DFF, nuit #12051F, contour #2A0B4D, turquoise #19D3D1 en touche (bouton Abonne-toi, néons).
+- Fond des carrousels : la plage de Vice City passée en rose et violet, avec une trame BD légère (outils/hud.py le fait tout seul).
+- Titres : blancs avec un relief rose puis violet ; mots forts (<g>) en dégradé or et corail avec le même relief.
+- Dernière slide : le bouton « Abonne-toi » porte le mini logo, bordé de turquoise.
+- Mèmes et tendances : format mème inchangé (bulle blanche, images du jeu), c'est le format natif qui marche.
+- Ne jamais reprendre le logo officiel « VI » de Rockstar ni dessiner les personnages.
+
 ## Conversion en abonnés (1/12)
 
 Constat (TikTok Studio, 23-29/11) : 81,5 K vues, 1,3 K visites du profil (1,6 %), +32 abonnés (environ 2,5 % des visiteurs). 93 % des vues viennent du « Pour toi » : des inconnus. « Abonne-toi pour d'autres astuces » ne donne aucune raison de revenir. Règles :
