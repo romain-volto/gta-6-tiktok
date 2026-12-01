@@ -18,41 +18,44 @@ import hud  # noqa: E402
 
 OUT = HERE.parent / "profil"
 
+# Couleurs de GTA 6 : rose vif et orange corail (promo de GTA VI), violet nuit et turquoise de Vice City
+PINK, CORAL, GOLD, PURPLE, NIGHT, TEAL = "#FF3D8B", "#FF7A4D", "#FFC15E", "#8E3DFF", "#1A0730", "#19D3D1"
+
 LOGO = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{hud.CSS}
-html,body{{width:1080px;height:1080px}}
-.night{{position:absolute;inset:0;background:radial-gradient(60% 55% at 50% 42%,#4A0F2A 0%,#250716 60%,#14040C 100%)}}
-.sun{{position:absolute;left:50%;top:560px;width:760px;height:760px;margin-left:-380px;border-radius:50%;
-  background:linear-gradient(180deg,{hud.A},{hud.B} 55%,{hud.C});opacity:.22;filter:blur(2px)}}
-.ring{{position:absolute;inset:26px;border-radius:50%;padding:16px;background:linear-gradient(120deg,{hud.A},{hud.B},{hud.C});
-  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
-  filter:drop-shadow(0 0 30px {hud.GLOW})}}
-.gta{{font-family:Barlow;font-weight:900;font-style:italic;font-size:210px;line-height:.8;color:#FFF6EC;letter-spacing:6px;
-  text-shadow:0 6px 0 #3A0408,0 0 30px rgba(255,140,90,.45)}}
-.six{{font-family:Barlow;font-weight:900;font-style:italic;font-size:660px;line-height:.78;margin-top:-6px;padding-right:.06em;
-  background:linear-gradient(180deg,#FFE7A0 0%,{hud.A} 30%,{hud.B} 62%,{hud.C} 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
-  -webkit-text-stroke:7px #FFF6EC;filter:drop-shadow(0 0 36px rgba(255,90,54,.75)) drop-shadow(0 10px 0 #3A0408)}}
-.key{{position:absolute;right:150px;top:560px;width:190px;height:190px;border-radius:50%;
-  display:flex;align-items:center;justify-content:center;box-shadow:0 0 40px {hud.GLOW};border:6px solid #FFF6EC}}
+html,body{{width:1080px;height:1080px;background:{NIGHT}}}
+.night{{position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 30%,#3B0E5E 0%,#22093C 55%,{NIGHT} 100%)}}
+.sun{{position:absolute;left:50%;top:500px;width:820px;height:820px;margin-left:-410px;border-radius:50%;
+  background:linear-gradient(180deg,{GOLD} 0%,{CORAL} 38%,{PINK} 70%,{PURPLE} 100%);
+  -webkit-mask:repeating-linear-gradient(180deg,#000 0 46px,transparent 46px 62px);mask:repeating-linear-gradient(180deg,#000 0 46px,transparent 46px 62px);
+  filter:drop-shadow(0 0 50px rgba(255,61,139,.6))}}
+.glowsea{{position:absolute;left:0;right:0;top:860px;height:220px;background:linear-gradient(180deg,rgba(25,211,209,.0),rgba(25,211,209,.35))}}
+.ring{{position:absolute;inset:22px;border-radius:50%;padding:18px;
+  background:conic-gradient(from 210deg,{PINK},{CORAL},{GOLD},{TEAL},{PURPLE},{PINK});
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}}
+.gta{{font-family:Barlow;font-weight:900;font-style:italic;font-size:230px;line-height:.8;color:#fff;letter-spacing:8px;
+  text-shadow:7px 7px 0 {TEAL},14px 14px 0 {PINK},0 0 40px rgba(255,61,139,.7)}}
+.six{{font-family:Barlow;font-weight:900;font-style:italic;font-size:620px;line-height:.78;margin-top:4px;color:#fff;padding-right:.08em;
+  text-shadow:12px 12px 0 {TEAL},24px 24px 0 {PINK},0 0 60px rgba(255,61,139,.8)}}
+.pill{{padding:12px 44px;border-radius:999px;font:900 64px Inter;letter-spacing:6px;color:#fff;
+  background:linear-gradient(90deg,{PINK},{PURPLE});border:5px solid #fff;box-shadow:0 0 40px rgba(255,61,139,.7)}}
 </style></head><body>
-<div class="night"></div><div class="sun"></div><div class="ring"></div>
-<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:40px">
+<div style="position:absolute;inset:0;border-radius:50%;overflow:hidden;clip-path:circle(498px at 540px 540px)"><div class="night"></div><div class="sun"></div><div class="glowsea"></div></div><div class="ring"></div>
+<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:60px">
   <div class="gta">GTA</div>
   <div class="six">6</div>
 </div>
-<div class="key gbg">{hud.icon("key", 120)}</div>
-<div style="position:absolute;left:0;right:0;bottom:118px;display:flex;justify-content:center">
-  <div class="gbg" style="padding:12px 40px;border-radius:999px;font:900 62px Inter;letter-spacing:6px;box-shadow:0 0 40px {hud.GLOW};border:4px solid #FFF6EC">SECRETS FR</div>
-</div>
+<div style="position:absolute;left:0;right:0;bottom:120px;display:flex;justify-content:center"><div class="pill">ASTUCES FR</div></div>
 </body></html>"""
 
 BANNER = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{hud.CSS}
 html,body{{width:1200px;height:600px}}
-.bgi{{position:absolute;left:-60px;top:-760px;width:1320px;height:2350px;object-fit:cover;filter:saturate(1.35)}}
-.sh{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,4,12,.45),rgba(26,4,12,0) 45%)}}
+.bgi{{position:absolute;left:-60px;top:-760px;width:1320px;height:2350px;object-fit:cover;filter:hue-rotate(-42deg) saturate(1.45) brightness(1.02)}}
+.sh{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,8,70,.75),rgba(60,14,94,.25) 40%,rgba(0,0,0,0) 60%)}}
+.teal{{position:absolute;left:0;right:0;bottom:0;height:150px;background:linear-gradient(180deg,rgba(25,211,209,0),rgba(25,211,209,.28))}}
 .ghost{{position:absolute;left:0;right:0;top:150px;text-align:center;font-family:Barlow;font-weight:900;font-style:italic;font-size:300px;
-  line-height:1;letter-spacing:10px;color:transparent;-webkit-text-stroke:3px rgba(255,236,214,.35)}}
+  line-height:1;letter-spacing:10px;color:transparent;-webkit-text-stroke:3px rgba(25,211,209,.55);filter:drop-shadow(0 0 12px rgba(25,211,209,.5))}}
 </style></head><body>
-<img class="bgi" src="{hud.BG}"><div class="sh"></div><div class="leak"></div><div class="ghost">VICE CITY</div>
+<img class="bgi" src="{hud.BG}"><div class="sh"></div><div class="teal"></div><div class="ghost">VICE CITY</div>
 </body></html>"""
 
 
