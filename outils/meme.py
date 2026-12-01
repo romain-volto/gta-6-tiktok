@@ -9,7 +9,7 @@ Spec : {"slides": [{"image": "img/x.jpg", "text": "La situation…", "punch": "(
 - layout "full" (captures en portrait) : capture plein écran, légende en haut.
 - layout "contain" (mème déjà légendé, ex. repost d'un mème en français) : image entière centrée sur fond flouté,
   sans bulle si "text" est vide.
-- punch : petite réplique en bas à droite de la capture (facultatif). text vide = pas de bulle.
+- punch : petite réplique en bas à droite de la capture (facultatif), punch_top pour la placer (en px, layouts "full" et "center"). text vide = pas de bulle.
 Règles : pas d'emoji ni de @ dans nos textes, images de la banque de Romain uniquement (dossier banque/ ou img/ du post).
 """
 import json, pathlib, sys
@@ -42,11 +42,11 @@ def page(s, base):
     elif s.get("layout") == "full":
         body = (f'<img class="shot" src="{img}" style="top:0;height:1920px;object-position:{focus}">'
                 + cap("top:300px")
-                + (f'<div class="punch" style="top:1250px">{punch}</div>' if punch else ""))
+                + (f'<div class="punch" style="top:{s.get("punch_top", 1250)}px">{punch}</div>' if punch else ""))
     else:
         body = (f'<img class="bg" src="{img}"><img class="shot" id="shot" src="{img}" style="top:760px;height:680px;object-position:{focus}">'
                 + cap("bottom:1200px")
-                + (f'<div class="punch" style="top:1330px">{punch}</div>' if punch else ""))
+                + (f'<div class="punch" style="top:{s.get("punch_top", 1330)}px">{punch}</div>' if punch else ""))
     return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>'
 
 
