@@ -1,0 +1,66 @@
+{
+ "sujet": "Défi garage : les abonnés postent leur voiture GTA 6 en photo dans les commentaires (photos en commentaire TikTok, jusqu'à 9 par commentaire)",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · Défi garage",
+   "chip": "DÉFI GARAGE",
+   "title": "Montre-nous<br>ta <g>caisse</g>",
+   "title_size": 140,
+   "pill": "EN PHOTO DANS LES COMMENTAIRES →",
+   "bignum": {
+    "num": "5",
+    "text": "caisses de la commu en vedette"
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Défi garage",
+   "step": "Comment participer",
+   "title": "Ta voiture <g>en photo</g>",
+   "points": [
+    {
+     "icon": "car",
+     "text": "Gare ta plus belle voiture et prends-la en photo : <b>téléphone du jeu</b> ou capture de la console."
+    },
+    {
+     "icon": "phone",
+     "text": "Ouvre les commentaires de ce post et appuie sur l'<b>icône photo</b>."
+    },
+    {
+     "icon": "star",
+     "text": "Jusqu'à <b>9 photos</b> dans un seul commentaire : montre tout ton garage."
+    }
+   ],
+   "next": "CE QUE TU GAGNES →"
+  },
+  {
+   "type": "steps",
+   "tag": "Défi garage",
+   "step": "La récompense",
+   "title": "Le <g>top 5</g> des caisses",
+   "points": [
+    {
+     "icon": "trophy",
+     "text": "Les <b>5 voitures</b> les plus likées en commentaire passent dans un post du compte."
+    },
+    {
+     "icon": "eye",
+     "text": "Avec <b>ton pseudo</b> en crédit sur la photo."
+    },
+    {
+     "icon": "flame",
+     "text": "Like les photos des autres : ce sont <b>vos likes</b> qui choisissent."
+    }
+   ],
+   "next": "À TOI DE JOUER →"
+  },
+  {
+   "type": "cta",
+   "title": "C'est quoi<br>ta caisse&nbsp;?",
+   "comment": "Poste ta voiture GTA 6 en photo dans les commentaires.",
+   "share": "Envoie-le à ton pote qui a le plus beau garage",
+   "rdv": "Le top 5 des caisses lundi à 18 h"
+  }
+ ]
+}
