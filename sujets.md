@@ -19,7 +19,7 @@ Règles qui valent pour tous les sujets :
 | Ven. 4/12 | 10 h | Secret n°3 : « GTA 6 Online : vrai ou rumeur ? » | à faire par la tâche du matin du 4/12 |
 | Ven. 4/12 | 12 h | Mème « pas de mode première personne » | programmé |
 | Sam. 5/12 | 12 h | Mème Homer et Bart « La première mission » | programmé |
-| Dim. 6/12 | 12 h | Mème « temps d'écran » (The Office) | brouillon, en attente du oui |
+| Dim. 6/12 | 12 h | Mème « temps d'écran » (The Office) | programmé |
 | Lun. 7/12 | 18 h | Podium des caisses (les 3 plus likées de chaque catégorie du défi garage) | à faire le 7/12 avec les photos des commentaires |
 | Jeu. 10/12 | 18 h | Game Awards : GTA 6 nommé combien de fois, va-t-il tout rafler ? (nombre de nominations à revérifier) | idée |
 | Ven. 11/12 | 10 h | Game Awards : les résultats | idée |
