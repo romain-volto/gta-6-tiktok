@@ -214,7 +214,8 @@ Chaque format fait monter un chiffre différent. Mesures relevées sur TikTok ap
   - Image sans texte : on écrit la blague nous-mêmes, courte (2 à 3 lignes), sur des situations que tous les joueurs vivent (Jason et Lucia en couple, la police, les voitures, l'attente de 13 ans, les quêtes ratées).
   - Image avec un texte en anglais (mème trouvé par Romain) : on le traduit en français naturel, en adaptant l'expression pour que la blague marche en français (pas de mot à mot). On refait le mème à notre format avec `meme.py` : on recadre l'image pour retirer l'ancien texte, puis on met la traduction dans notre bulle. On crédite le créateur si son nom est visible ou connu. Si l'ancien texte ne peut pas être retiré proprement, on n'utilise pas l'image.
   - Image avec un texte déjà en français (règle de Romain) : on reposte le mème avec son texte, recadré sur le mème lui-même (sans l'interface de l'appli) et mis au format 1080 x 1920 avec `meme.py`, layout `contain` et sans bulle (`text` vide).
-- Images à ne pas utiliser, même traduites : une vraie personne dans un contexte d'accusation, de crime ou de sexe ; les personnages de dessins animés des grandes marques (Disney, etc.), souvent retirés pour droits d'auteur ; tout ce qui se moque d'une communauté.
+- Images à ne pas utiliser, même traduites : une vraie personne dans un contexte d'accusation, de crime ou de sexe ; tout ce qui se moque d'une communauté.
+- Marques, logos et personnages de dessins animés ou de BD (Bob l'éponge, Disney, etc.) dans un mème repris de la banque : autorisés (Romain, 2/12 : « sur TikTok ça passe »). On reposte et on traduit le mème tel quel ; on ne dessine toujours pas nous-mêmes ces personnages ni le logo « VI » de Rockstar dans nos propres visuels (hud.py, profil).
 - Pas d'emoji, pas de @, rien de sexuel ni d'humiliant sur une vraie personne.
 
 ### Recette d'un mème qui fait rire

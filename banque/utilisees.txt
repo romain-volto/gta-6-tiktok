@@ -1,5 +1,5 @@
 # Non utilisables (écartées le 26/11) :
-IMG_4631.png : mème Winnie l'ourson (personnage Disney) avec la blague d'un autre créateur
+IMG_4631.png : mème Winnie l'ourson avec la blague d'un autre créateur (écarté le 26/11 pour Disney ; autorisé depuis le 2/12 selon Romain, à réévaluer sur la blague)
 IMG_4632.png : tweet d'une vraie personne avec une réponse sur des accusations criminelles
 IMG_4634.png : posts/2026-11-26-meme-arret-maladie
 IMG_4629.png : posts/2026-11-27-meme-lucia-conv (refusé par Romain le 27/11 : pas assez drôle, non publié)
@@ -15,8 +15,8 @@ IMG_4723.png : non utilisée (proposée pour la couverture de posts/2026-12-03-d
 IMG_4724.png : posts/2026-12-03-defi-garage (couverture : voiture rouge portes ouvertes devant une fontaine ; capture de Romain, qu'il avait postée sur Reddit : pas de crédit à faire)
 IMG_4641.png : posts/2026-12-02-meme-appel-rockstar (Lucia au téléphone de la prison, encart d'une capture Reddit de u/acceptpain7 recadré en rond, sans le titre anglais ni l'autre visage ; 3e version du mème du 2/12, demandée plus drôle par Romain)
 7dcf5849-29b7-4586-a9b7-fff6a74fcaf8.png : non publiée (mèmes du 2/12 non retenus : studio Paris, coin gaming, chambre jour 13) ; origine à confirmer avec Romain
-# Envoyées par Romain le 2/12 à 7 h 57 (captures d'un carrousel 1/15 et d'un autre 1/6 : téléphone de Jason dans GTA 6 qui affiche des mèmes de vrais comptes Instagram, sans doute ajoutés au montage, à ne pas présenter comme du contenu du jeu ; créateur du carrousel à demander à Romain) :
+# Envoyées par Romain le 2/12 à 7 h 57 (captures d'un carrousel 1/15 et d'un autre 1/6) : selon Romain, ce sont des captures du jeu, le fil du réseau social du téléphone de GTA 6 ; les @ affichés sont des comptes du jeu. Créateur du carrousel à demander à Romain :
 IMG_4764.png, IMG_4765.png, IMG_4766.png, IMG_4771.png, IMG_4772.png, IMG_4773.png, IMG_4774.png, IMG_4775.png, IMG_4776.png, IMG_4779.png, IMG_4780.png, IMG_4781.png : non utilisables (sexuel, insultant ou moqueur envers une communauté ; IMG_4779 : Mickey, Disney)
 IMG_4768.png, IMG_4769.png, IMG_4770.png, IMG_4778.png : non utilisables (sous-entendu sexuel, vraie personne ou blague qui ne parle pas au public du compte)
-IMG_4782.png : non utilisable (mème Bob l'éponge « GTA V, Online were my first… » : personnage de dessin animé d'une grande marque, règle de STYLE.md)
-IMG_4767.png : utilisable (« Types of headaches », 4 cases sur fond blanc, page @frickjoey : étiquettes anglaises à recouvrir en français, idée prioritaire du mème du 3/12 dans historique.md)
+IMG_4782.png : utilisable depuis le 2/12 (Romain : marques et personnages de dessins animés autorisés) : mème Bob l'éponge « GTA V, Online were my first… », traduit dans posts/2026-12-03-meme-premier-gta (candidat pour le mème du 3/12 à 12 h)
+IMG_4767.png : utilisable (« Types of headaches », 4 cases sur fond blanc, dernière case « Race and Chase 7 delayed another year » : Rockstar qui se moque de ses retards dans le jeu, selon Romain ; étiquettes à traduire ; rechange du mème du 3/12 ou slide d'un carrousel « les mèmes du téléphone de GTA 6 »)
