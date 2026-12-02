@@ -62,6 +62,14 @@ Publication : automatique depuis le 27/11 à 15 h (autoPublish true, musique ajo
 
 Metricool Starter : oui (Romain passe à l'offre Starter le 29/11 : publication illimitée, plus de limite de 20 posts par mois)
 
+## Planning donné à Romain le 2/12 (jusqu'au dimanche 6/12)
+Les tâches du matin suivent ce planning (sauf grosse actu de Rockstar). « prêt » = déjà rendu dans posts/, à mettre en brouillon le matin même.
+- Jeudi 3/12 : 10 h Secret n°2 carte des coffres (programmé) ; 12 h mème « Selon ton premier GTA » (Bob l'éponge, prêt, posts/2026-12-03-meme-premier-gta) OU le test « GTA en 2026 » (prêt, posts/2026-12-02-meme-gta-en-2026) selon le choix de Romain ; 18 h défi garage (programmé).
+- Vendredi 4/12 : 10 h Secret n°3 : profil Psychopathe (baisser son profil criminel, fiche mémo) ; 12 h l'autre des deux mèmes de jeudi (Bob l'éponge ou « GTA en 2026 ») ; 18 h Tout savoir sur Delores (format 3).
+- Samedi 5/12 : 10 h Secret n°4 : un guide argent chiffré (revente de voitures volées, missions qui paient le plus, BuckMe) ; 12 h mème « Moi qui ai tout changé chez Jason et Lucia pour passer en 4/4 » (prêt, posts/2026-12-02-meme-tout-change-3-4) ; 18 h « GTA 6 te laisse faire ça ? » (format 2, découvertes).
+- Dimanche 6/12 : 10 h récap de la semaine en fiche mémo (Secrets n°1 à 4) ; 12 h mème « Types de maux de tête » (IMG_4767, à traduire) ; 18 h « Ce que GTA 6 fait mieux que tous les autres GTA » (suite de « Ce qui déçoit », format 8) ; bilan du dimanche dans le message du matin.
+- Lundi 7/12 à 18 h : le podium des caisses (promis par le défi garage).
+
 ## Idées prioritaires (mises à jour le 27/11, à traiter avant les idées du jour)
 Une idée par créneau. Mot-clé exact dans le titre et le début de la description. Barrer l'idée (~~texte~~) une fois postée.
 
