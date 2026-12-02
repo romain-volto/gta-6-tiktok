@@ -1,0 +1,21 @@
+{
+ "sujet": "Mème : la première mission de Jason dans GTA 6 (Homer tranquille, bateau « Follow the plane ») contre la première mission de GTA 5 (Bart traumatisé, braquage du prologue). banque/IMG_4793.jpeg et IMG_4794.jpeg envoyées par Romain le 2/12, étiquettes anglaises « GTA 6 / GTA 5 First Mission » coupées et traduites, filigrane IGN gardé. Vérifié le 2/12 : la première mission de Jason, « Gone Fishing », commence par suivre l'avion de Donnie en bateau (Beebom, NerdsChalk) ; dans GTA 6, le prologue avec Lucia vient avant, d'où « de Jason ». Personnages de dessins animés autorisés par Romain le 2/12. Créateur inconnu, crédit par Romain.",
+ "slides": [
+  {
+   "image": "img/gta6.jpg",
+   "text": "La première mission<br>de Jason dans GTA 6",
+   "punch": "",
+   "layout": "contain",
+   "img_top": 300,
+   "img_height": 1200
+  },
+  {
+   "image": "img/gta5.jpg",
+   "text": "La première mission<br>de GTA 5",
+   "punch": "",
+   "layout": "contain",
+   "img_top": 300,
+   "img_height": 1200
+  }
+ ]
+}

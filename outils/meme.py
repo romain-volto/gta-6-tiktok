@@ -9,6 +9,7 @@ Spec : {"slides": [{"image": "img/x.jpg", "text": "La situation…", "punch": "(
 - layout "full" (captures en portrait) : capture plein écran, légende en haut.
 - layout "contain" (mème déjà légendé, ex. repost d'un mème en français) : image entière centrée sur fond flouté,
   sans bulle si "text" est vide.
+- contain : img_top et img_height (px, 200 et 1300 par défaut) pour laisser la place à une légende sur 2 lignes (ex. 300 et 1200).
 - punch : petite réplique en bas à droite de la capture (facultatif), punch_top pour la placer (en px, layouts "full" et "center"). text vide = pas de bulle.
 Règles : pas d'emoji ni de @ dans nos textes, images de la banque de Romain uniquement (dossier banque/ ou img/ du post).
 """
@@ -37,7 +38,7 @@ def page(s, base):
     cap = lambda style: (f'<div class="cap" id="cap" style="{style}"><span class="box">{text}</span></div>' if text else "")
     if s.get("layout") == "contain":
         # Mème déjà légendé (repost d'un mème en français) : image entière, centrée dans la zone sûre, sans bulle ajoutée
-        body = (f'<img class="bg" src="{img}"><img src="{img}" style="position:absolute;left:0;top:200px;width:1080px;height:1300px;object-fit:contain">'
+        body = (f'<img class="bg" src="{img}"><img src="{img}" style="position:absolute;left:0;top:{s.get("img_top", 200)}px;width:1080px;height:{s.get("img_height", 1300)}px;object-fit:contain">'
                 + cap("top:120px") + (f'<div class="punch" style="top:1380px">{punch}</div>' if punch else ""))
     elif s.get("layout") == "full":
         body = (f'<img class="shot" src="{img}" style="top:0;height:1920px;object-position:{focus}">'
