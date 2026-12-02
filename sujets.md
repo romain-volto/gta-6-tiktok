@@ -20,9 +20,13 @@ Règles qui valent pour tous les sujets :
 | Ven. 4/12 | 12 h | Mème « pas de mode première personne » | programmé |
 | Sam. 5/12 | 12 h | Mème Homer et Bart « La première mission » | programmé |
 | Dim. 6/12 | 12 h | Mème « temps d'écran » (The Office) | programmé |
+| Lun. 7/12 | 12 h | Mème Mandy / Shirley | programmé |
+| Mar. 8/12 | 12 h | Mème « GTA 6 selon ta plateforme » (PC = YouTube) | programmé |
+| Mer. 9/12 | 12 h | Mème tenues Jason / Lucia | programmé |
 | Lun. 7/12 | 18 h | Podium des caisses (les 3 plus likées de chaque catégorie du défi garage) | à faire le 7/12 avec les photos des commentaires |
 | Jeu. 10/12 | 18 h | Game Awards : GTA 6 nommé combien de fois, va-t-il tout rafler ? (nombre de nominations à revérifier) | idée |
 | Ven. 11/12 | 10 h | Game Awards : les résultats | idée |
+| Mar. 15/12 | 12 h | Mème Trevor « pas sorti sur PC » (revérifier le matin qu'aucune version PC n'est annoncée) | programmé |
 | Sam. 19/12 | 18 h | 1 mois de GTA 6 : ce que tout le monde a raté | idée |
 
 ## GTA 6 Online (environ un sujet par semaine, dans cet ordre, validé par Romain le 2/12)
@@ -88,7 +92,7 @@ Fin du jeu (aucun spoiler sur les fins) :
 - Style validé par Romain : Lucia ou Jason en image, une situation de la vraie vie, une chute courte entre parenthèses. Priorité aux mèmes déjà viraux de la banque.
 - Prêts et non publiés : posts/2026-12-02-meme-chambre-jour-13, posts/2026-12-02-meme-arret-maladie-lucia.
 - Banque utilisable : IMG_4767 (« Types de maux de tête », Race and Chase 7), IMG_4770 (crampes). IMG_4778 seulement si Romain le valide.
-- File d'attente des mèmes (lot du 2/12, détails dans banque/utilisees.txt), à prendre dans cet ordre pour les 12 h libres à partir du 7/12 : 1) IMG_4806 Mandy / Shirley ; 2) IMG_4801 « POV : GTA 6 » (PC = YouTube) ; 3) IMG_4799 Trevor « pourquoi pas sur PC » (au moins une semaine après le 2) ; IMG_4802 tenues Jason / Lucia seulement si Romain le valide.
+- ~~File d'attente des mèmes du lot du 2/12~~ : les 4 sont programmés (7, 8, 9 et 15/12 à 12 h). Prochain 12 h libre : jeudi 10/12.
 - Quand possible, un mème sur GTA 6 Online (l'attente), sans refaire « Moi qui appelle Rockstar » (posté le 2/12).
 
 ## Vidéos de Romain (en pause depuis le 1/12)
