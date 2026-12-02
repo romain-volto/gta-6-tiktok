@@ -1,0 +1,2 @@
+{"sujet":"Mème maison (variante objectif de hud.py) : répondre à tous les messages de Lucia mais pas à ceux de sa copine ; renvoie au Secret n°1 (relation)","slides":[
+{"type":"meme","variant":"objectif","setup":"Ma copine : « tu réponds<br>jamais à mes messages »","label":"Relation avec Lucia","faits":3,"objectifs":["Répondre à tous ses messages","Lui offrir un verre","Sortie minigolf à deux"],"note":"À la vie, à la mort."}]}

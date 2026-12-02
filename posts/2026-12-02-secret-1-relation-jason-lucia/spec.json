@@ -1,0 +1,148 @@
+{
+ "sujet": "Secret GTA 6 n°1 : la relation Jason et Lucia au max (« À la vie, à la mort », fiche mémo). Niveaux FR À bout / Distant / Follement amoureux / À la vie, à la mort (ActuGaming, Dexerto, FPSNews ; anglais Running on Empty, Crazy in Love, Hot Together : PC Gamer, Metaforge, AllThings, GTA Guide) ; voir son niveau : maintenir droite sur la croix (Dexerto, GTA Guide, AllThings) ; monter : Sortir depuis la maison, minigolf, danse, plongée (Dexerto, PC Gamer), verre, main (ActuGaming, Dexerto, PC Gamer, AllThings), répondre aux appels et messages (Dexerto, ActuGaming, PC Gamer), braquages en duo (Dexerto, PC Gamer, AllThings), alterner les persos (Dexerto, ActuGaming, AllThings), épargne BuckMe (PC Gamer, mmoso), 5 courses du chapitre 1 (ActuGaming, FPSNews, GTA Guide, Metaforge) ; baisser : ignorer appels et messages, trop de temps séparés, partir sans son partenaire (Metaforge, AllThings, ActuGaming, Dexerto) ; cadenas : jauge bloquée à ce moment de l'histoire, figée après la finale (selon les joueurs : gta6bugs, Blaine Smith sur X, constaté par Romain) ; fin : le niveau compte mais pas seul (Dexerto, ActuGaming). Aucun spoiler.",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · Astuce",
+   "sub": "Relation Jason et Lucia",
+   "chip": "RELATION AU MAX",
+   "title": "À la vie,<br><g>à la mort</g>",
+   "title_size": 140,
+   "memo": {
+    "points": [
+     "Maintiens <b>droite</b> sur la croix : ton niveau",
+     "Sortez à deux : <b>minigolf, danse, plongée</b>",
+     "Réponds à <b>tous ses messages</b>",
+     "Braquez <b>ensemble</b>, change souvent de perso"
+    ],
+    "warn": {
+     "title": "Un cadenas sur le cœur ?",
+     "text": "Le piège en slide 5."
+    }
+   },
+   "badge": "Secret n°1"
+  },
+  {
+   "type": "rows",
+   "tag": "Relation",
+   "title": "Les 4 <g>niveaux</g>",
+   "rows": [
+    {
+     "k": "1/4",
+     "v": "<b>À bout</b> : plus associés qu'amoureux."
+    },
+    {
+     "k": "2/4",
+     "v": "<b>Distant</b> : ça se refroidit entre eux."
+    },
+    {
+     "k": "3/4",
+     "v": "<b>Follement amoureux</b> : bien, mais pas le max."
+    },
+    {
+     "k": "4/4",
+     "v": "<b>À la vie, à la mort</b> (Hot Together) : le cœur en flammes."
+    }
+   ],
+   "next": "CE QUI FAIT MONTER →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 1/2",
+   "title": "Sortez <g>à deux</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Rentre à la maison avec les deux et choisis <b>Sortir</b> : minigolf, danse, plongée."
+    },
+    {
+     "icon": "cash",
+     "text": "Offre-lui <b>un verre</b> au bar, prends-lui <b>la main</b> en balade."
+    },
+    {
+     "icon": "phone",
+     "text": "Réponds à <b>ses appels et messages</b>, même quand tu joues l'autre."
+    }
+   ],
+   "warn": {
+    "title": "Encore au chapitre 1 ?",
+    "text": "Fais les 5 courses pour Lucia : fleurs, collier, courses, vêtements, coiffeur."
+   },
+   "next": "ÉTAPE 2 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 2/2",
+   "title": "Jouez en <g>duo</g>",
+   "points": [
+    {
+     "icon": "smg",
+     "text": "Les <b>braquages à deux</b> font aussi monter le cœur."
+    },
+    {
+     "icon": "star",
+     "text": "Change souvent entre <b>Jason et Lucia</b> : les deux doivent faire des efforts."
+    },
+    {
+     "icon": "cash",
+     "text": "Mets de l'argent sur l'<b>épargne BuckMe</b> du couple."
+    }
+   ],
+   "next": "LE PIÈGE EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Attention",
+   "step": "Ce qui fait baisser",
+   "title": "Le <g>piège</g>",
+   "points": [
+    {
+     "icon": "phone",
+     "text": "<b>Ignorer</b> ses appels et ses messages."
+    },
+    {
+     "icon": "car",
+     "text": "<b>Partir sans elle</b> quand vous êtes ensemble."
+    },
+    {
+     "icon": "moon",
+     "text": "Rester <b>trop longtemps séparés</b>."
+    }
+   ],
+   "warn": {
+    "title": "Un cadenas à côté du cœur ?",
+    "text": "Selon les joueurs, la jauge est bloquée à ce moment de l'histoire, et figée après la finale."
+   },
+   "next": "ET POUR LA FIN ? →"
+  },
+  {
+   "type": "steps",
+   "tag": "Sans spoiler",
+   "step": "Et la fin ?",
+   "title": "Ça <g>compte</g>",
+   "points": [
+    {
+     "icon": "trophy",
+     "text": "Le niveau du couple <b>compte pour la fin</b>, mais ce n'est <b>pas le seul critère</b>."
+    },
+    {
+     "icon": "lock",
+     "text": "Monte au <b>4/4 avant la finale</b> : après, la jauge ne bouge plus (selon les joueurs)."
+    },
+    {
+     "icon": "key",
+     "text": "Fais une <b>sauvegarde manuelle</b> avant la dernière mission."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tu es à <g>combien</g><br>sur 4 ?",
+   "comment": "Réponds 1, 2, 3 ou 4, et dis si tu as le cadenas.",
+   "share": "Envoie-le à ton pote bloqué en Follement amoureux",
+   "rdv": "Le secret GTA 6 n°2 demain à 10 h"
+  }
+ ]
+}
