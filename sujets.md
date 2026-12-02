@@ -23,6 +23,7 @@ Règles qui valent pour tous les sujets :
 | Lun. 7/12 | 12 h | Mème Mandy / Shirley | programmé |
 | Mar. 8/12 | 12 h | Mème « GTA 6 selon ta plateforme » (PC = YouTube) | programmé |
 | Mer. 9/12 | 12 h | Mème tenues Jason / Lucia | programmé |
+| Jeu. 10/12 | 12 h | Mème « ma copine qui me regarde payer la manucure de Lucia » | programmé |
 | Lun. 7/12 | 18 h | Podium des caisses (les 3 plus likées de chaque catégorie du défi garage) | à faire le 7/12 avec les photos des commentaires |
 | Jeu. 10/12 | 18 h | Game Awards : GTA 6 nommé combien de fois, va-t-il tout rafler ? (nombre de nominations à revérifier) | idée |
 | Ven. 11/12 | 10 h | Game Awards : les résultats | idée |
@@ -92,7 +93,7 @@ Fin du jeu (aucun spoiler sur les fins) :
 - Style validé par Romain : Lucia ou Jason en image, une situation de la vraie vie, une chute courte entre parenthèses. Priorité aux mèmes déjà viraux de la banque.
 - Prêts et non publiés : posts/2026-12-02-meme-chambre-jour-13, posts/2026-12-02-meme-arret-maladie-lucia.
 - Banque utilisable : IMG_4767 (« Types de maux de tête », Race and Chase 7), IMG_4770 (crampes). IMG_4778 seulement si Romain le valide.
-- ~~File d'attente des mèmes du lot du 2/12~~ : les 4 sont programmés (7, 8, 9 et 15/12 à 12 h). Prochain 12 h libre : jeudi 10/12.
+- ~~File d'attente des mèmes du lot du 2/12~~ : les 4 sont programmés (7, 8, 9 et 15/12 à 12 h). Le 10/12 : mème copine / Lucia (IMG_4807). Prochains 12 h libres : vendredi 11/12 à lundi 14/12.
 - Quand possible, un mème sur GTA 6 Online (l'attente), sans refaire « Moi qui appelle Rockstar » (posté le 2/12).
 
 ## Vidéos de Romain (en pause depuis le 1/12)
