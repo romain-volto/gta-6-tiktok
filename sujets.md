@@ -60,6 +60,12 @@ Voitures secrètes (chacune à recouper dans 2 sources) :
 - La Big Cat Furia léopard de Starfish Island.
 - Voiture gratuite chez Moses (vérifier ce que cherchent les joueurs).
 
+Personnages du chapitre 1 :
+- Les missions de Shirley, la voisine de Jason à Key Lento : deux missions facultatives au chapitre 1, qu'on peut rater (gameoverdrive, à recouper avec une 2e source). Accroche possible avec Mandy, virale depuis la sortie.
+
+GTA 6 sur PC (2 mèmes PC dans la banque, la question revient) :
+- « GTA 6 sur PC : quand ? » : au 2/12, aucune version PC annoncée par Rockstar (gtaboss, gameverse). Chercher les rumeurs et leur source avant d'en faire un post, présenter en CONFIRMÉ / RUMEUR comme pour le mode en ligne.
+
 Coffres (le mot-clé le plus cherché, radar du 1/12) :
 - Angle neuf seulement : le coffre piège, ou une fiche par quartier.
 
@@ -82,6 +88,7 @@ Fin du jeu (aucun spoiler sur les fins) :
 - Style validé par Romain : Lucia ou Jason en image, une situation de la vraie vie, une chute courte entre parenthèses. Priorité aux mèmes déjà viraux de la banque.
 - Prêts et non publiés : posts/2026-12-02-meme-chambre-jour-13, posts/2026-12-02-meme-arret-maladie-lucia.
 - Banque utilisable : IMG_4767 (« Types de maux de tête », Race and Chase 7), IMG_4770 (crampes). IMG_4778 seulement si Romain le valide.
+- File d'attente des mèmes (lot du 2/12, détails dans banque/utilisees.txt), à prendre dans cet ordre pour les 12 h libres à partir du 7/12 : 1) IMG_4806 Mandy / Shirley ; 2) IMG_4801 « POV : GTA 6 » (PC = YouTube) ; 3) IMG_4799 Trevor « pourquoi pas sur PC » (au moins une semaine après le 2) ; IMG_4802 tenues Jason / Lucia seulement si Romain le valide.
 - Quand possible, un mème sur GTA 6 Online (l'attente), sans refaire « Moi qui appelle Rockstar » (posté le 2/12).
 
 ## Vidéos de Romain (en pause depuis le 1/12)
