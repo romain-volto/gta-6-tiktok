@@ -1,0 +1,86 @@
+# Sujets GTA 6 : le plan des prochaines semaines
+
+Demandé par Romain le 2/12 : « fais-toi un doc avec tous les sujets ». C'est la liste de référence pour choisir les sujets des prochains posts (tâche du matin comprise). Le détail de chaque idée, avec ses sources, est dans historique.md (« Idées prioritaires »).
+
+Règles qui valent pour tous les sujets :
+- Chaque info est vérifiée dans 2 sources. Une rumeur est écrite RUMEUR, avec sa source, jamais comme un fait.
+- Mot-clé exact au début du titre et de la description ; fin de description avec un rdv précis (« Le secret GTA 6 n°X arrive demain à 10 h »).
+- Rien de spoilé sur la fin dans le titre, la couverture ou la description.
+- Un sujet déjà posté ne se refait pas : on fait une « Partie 2 » seulement s'il y a du nouveau vérifié.
+- Quand un sujet est posté : le barrer ici (~~texte~~) avec la date, et le noter dans historique.md.
+
+## Calendrier déjà fixé
+
+| Date | Heure | Sujet | État |
+|---|---|---|---|
+| Jeu. 3/12 | 10 h | Secret n°2 : la carte des codes de coffre | programmé |
+| Jeu. 3/12 | 12 h | Mème « Selon ton premier GTA » | programmé |
+| Jeu. 3/12 | 18 h | Défi garage (montre ta caisse) | programmé |
+| Ven. 4/12 | 10 h | Secret n°3 : « GTA 6 Online : vrai ou rumeur ? » | à faire par la tâche du matin du 4/12 |
+| Ven. 4/12 | 12 h | Mème « pas de mode première personne » | programmé |
+| Sam. 5/12 | 12 h | Mème Homer et Bart « La première mission » | programmé |
+| Lun. 7/12 | 18 h | Podium des caisses (les 3 plus likées de chaque catégorie du défi garage) | à faire le 7/12 avec les photos des commentaires |
+| Jeu. 10/12 | 18 h | Game Awards : GTA 6 nommé combien de fois, va-t-il tout rafler ? (nombre de nominations à revérifier) | idée |
+| Ven. 11/12 | 10 h | Game Awards : les résultats | idée |
+| Sam. 19/12 | 18 h | 1 mois de GTA 6 : ce que tout le monde a raté | idée |
+
+## GTA 6 Online (environ un sujet par semaine, dans cet ordre, validé par Romain le 2/12)
+
+État vérifié le 2/12 : GTA 6 est sorti le 19/11 en solo, sans mode en ligne ni coop. Rockstar n'a annoncé ni nom, ni date pour un mode en ligne. GTA Online (GTA 5) continue. Avant chaque post, revérifier le Rockstar Newswire : si GTA 6 Online est annoncé, ça devient le sujet du jour, tout le reste attend.
+
+1. Secret n°3 (4/12) : « GTA 6 Online : vrai ou rumeur ? » : fiche, une ligne par info, CONFIRMÉ ou RUMEUR (solo au lancement, GTA Online continue, 2027 selon Bloomberg et le PDG de Twitch, décembre selon le leaker TheGhostOfHope, 32 joueurs, code multijoueur dans les fichiers).
+2. Semaine du 7/12 : Secret « Ce que GTA+ te donne dans GTA 6 » : l'Annis Venturas BLVD Elegy 1990 et le garage de Crosstown dès le chapitre 3 (gardés même après l'abonnement), +10 % à la revente des véhicules, réductions en magasin, vélos et trottinettes RydeMe. Conseil : atteindre le chapitre 3 pendant le mois gratuit.
+3. Semaine du 14/12 : « Le secret à 32 joueurs pour lequel Rockstar a viré des devs » (documents du tribunal de Glasgow, syndicat IWGB). Préciser que rien ne confirme 32 joueurs au lancement.
+4. Semaine du 21/12 : « Ce que les fichiers du jeu disent déjà du mode en ligne » (« joinSession », « launchMultiplayerActivity », histoire et en ligne installables séparément).
+5. Semaine du 28/12 : avis des joueurs « Qu'est-ce que tu veux dans GTA 6 Online ? » (question pour les commentaires, puis un post avec les meilleures réponses, sans pseudos sur les slides).
+
+## Série « Secret GTA 6 n°X » (10 h)
+
+Les thèmes qui marchent selon Romain (30/11) : le couple, le profil psychopathe, l'argent. Tourner entre ces thèmes, les voitures secrètes et GTA 6 Online.
+
+Couple Jason et Lucia :
+- Relation, partie 2 : le cadenas qui bloque la relation en 3/4 (vécu par Romain ; Gameblog parle du chapitre 5, à recouper).
+- Tenues de couple (18 % des posts sur Jason et Lucia en parlent, radar TikTok du 1/12).
+
+Profil criminel :
+- Baisser son profil Psychopathe : les niveaux, ce qui fait monter et descendre, ce que ça change (noms français à vérifier).
+
+Argent :
+- Nouveau guide chiffré : revente de voitures volées, missions qui paient le plus, BuckMe. Jamais les sujets déjà faits (coffres des banques, glitch 50 000 $, code 250 000 $).
+- Le code argent de 250 000 $ et son piège (plus de sauvegarde ni de succès), en « Partie 2 » des codes de triche.
+
+Voitures secrètes (chacune à recouper dans 2 sources) :
+- La Charger de Dom (DriveShaft Gauntlet), abri derrière une maison en bois à Grayson, Lummox County.
+- La Penumbra de Paul Walker, garage de Vespucci Island.
+- La Pegassi Infernus '96, niveau 7 du parking du commissariat de Crosstown.
+- La Tempesta dorée Gold Rush (Washington Beach / Ocean Beach, Key Cloner).
+- La Big Cat Furia léopard de Starfish Island.
+- Voiture gratuite chez Moses (vérifier ce que cherchent les joueurs).
+
+Coffres (le mot-clé le plus cherché, radar du 1/12) :
+- Angle neuf seulement : le coffre piège, ou une fiche par quartier.
+
+Fin du jeu (aucun spoiler sur les fins) :
+- Refaire la finale pour avoir une autre fin : ce qu'il faut préparer avant, sauvegarde manuelle.
+- Abe t'appelle en boucle après la fin : c'est normal.
+- La meilleure fin : choix et conditions, avec « Spoilers » en slide 1.
+
+## Carrousels de 18 h
+
+- Tout savoir sur Delores, le serpent de Jason (suite du mème record du compte).
+- « Ce que GTA 6 fait mieux que tous les autres GTA » (suite de « Ce qui déçoit », 35 K vues), question finale « Déçu ou conquis ? ».
+- GTA 6 te laisse faire ça ? (découvertes inattendues)
+- Ce que tu ne savais pas sur GTA 6 (détails cachés)
+- Vice City contre le vrai Miami (seulement quand Romain aura mis des photos du vrai Miami dans la banque)
+- Série « Les mèmes cachés dans le téléphone de GTA 6 », parties 1 à 4 : au plus tôt la semaine du 7/12 (pas le lundi 7/12), dès que Romain envoie environ 10 captures propres.
+
+## Mèmes de 12 h
+
+- Style validé par Romain : Lucia ou Jason en image, une situation de la vraie vie, une chute courte entre parenthèses. Priorité aux mèmes déjà viraux de la banque.
+- Prêts et non publiés : posts/2026-12-02-meme-chambre-jour-13, posts/2026-12-02-meme-arret-maladie-lucia.
+- Banque utilisable : IMG_4767 (« Types de maux de tête », Race and Chase 7), IMG_4770 (crampes). IMG_4778 seulement si Romain le valide.
+- Quand possible, un mème sur GTA 6 Online (l'attente), sans refaire « Moi qui appelle Rockstar » (posté le 2/12).
+
+## Vidéos de Romain (en pause depuis le 1/12)
+
+Idées gardées pour le jour où il reprend : retour chez Jason (enveloppe et Delores), braquage discret partie 2, la Growler rose de Vanessa, l'ouverture d'un coffre de banque.

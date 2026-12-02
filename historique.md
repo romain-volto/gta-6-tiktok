@@ -75,6 +75,7 @@ Les tâches du matin suivent ce planning (sauf grosse actu de Rockstar). « prê
 
 ## Idées prioritaires (mises à jour le 27/11, à traiter avant les idées du jour)
 Une idée par créneau. Mot-clé exact dans le titre et le début de la description. Barrer l'idée (~~texte~~) une fois postée.
+**Depuis le 2/12, le plan de référence des sujets est sujets.md (à lire en premier, à mettre à jour quand un sujet est posté). Les dates du 3/12 et du 4/12 plus bas sont dépassées : le 3/12 à 10 h, c'est la carte des coffres ; le 4/12 à 10 h, « GTA 6 Online : vrai ou rumeur ? ».**
 
 ### Mème (priorité, à traiter avant les idées du jour)
 - ~~1/12 (décalé du 30/11 : le mème tendance Lucia prend le 18 h du 30/11) : suite du mème du serpent Delores (posts/2026-11-29-meme-serpent-delores, 14 000 vues en moins de 5 h le 29/11, record du compte). Un nouveau mème sur Delores, même recette : une situation que tout le monde comprend, une chute en légende, un mème qu'on envoie à un pote. Ne pas réutiliser IMG_4643. Le 1/12, la série Karin est à 15 h, donc le mème part à 18 h.~~ : fait le 1/12 à 18 h (posts/2026-12-01-meme-delores-chapitre-3)
