@@ -1,5 +1,5 @@
 {
- "sujet": "Retourne chez Jason, partie 3 : la voiture de Jason (fiche mémo, demandée par Romain le 3/12 à 7 h 58 pour le jour même). Vérifié le 3/12 : Ganado de Jason dans le garage McClane, East Hamlet, près de Palmetto Avenue, à côté de l'Ammu-Nation Big Shots (VICE, Fandomwire, gta6.house, KeenGamer, gtaguide.fr) ; au bout d'une ruelle entre des entrepôts (KeenGamer, gtaguide.fr) ; garage de Brian (Sportskeeda, thegameswiki) ; seulement après la fin de l'histoire, chapitre 5 (VICE, gta6.house, KeenGamer, gtaguide.fr) ; modifs du chapitre 1 gardées (Sportskeeda, thegameswiki, gtaguide.fr) ; garage gratuit ajouté à tes propriétés (Fandomwire, Sportskeeda, gta6.house, thegameswiki, gtaguide.fr) ; pistolet en or de Brian (Fandomwire, gta6.house ; année 1922 ou 1992 selon les sites, donc pas d'année) au fond, dans le petit bureau (Sportskeeda, KeenGamer, thegameswiki, gtaguide.fr) ; seulement si l'accord de Méndez a été refusé dans la finale (thegameswiki, gtaguide.fr ; non mentionné ailleurs) ; disparaît au début du chapitre 2 (gtaguide.fr, gmtreks). Non retenu (une seule source) : y aller avec Jason.",
+ "sujet": "Retourne chez Jason, partie 3 : la voiture de Jason (fiche mémo, demandée par Romain le 3/12 à 7 h 58 pour le jour même). Vérifié le 3/12 : Ganado de Jason dans le garage McClane, East Hamlet, près de Palmetto Avenue, à côté de l'Ammu-Nation Big Shots (VICE, Fandomwire, gta6.house, KeenGamer, gtaguide.fr) ; au bout d'une ruelle entre des entrepôts (KeenGamer, gtaguide.fr) ; garage de Brian (Sportskeeda, thegameswiki) ; seulement après la fin de l'histoire, chapitre 5 (VICE, gta6.house, KeenGamer, gtaguide.fr) ; modifs du chapitre 1 gardées (Sportskeeda, thegameswiki, gtaguide.fr) ; garage gratuit ajouté à tes propriétés (Fandomwire, Sportskeeda, gta6.house, thegameswiki, gtaguide.fr) ; pistolet en or de Brian (Fandomwire, gta6.house ; année 1922 ou 1992 selon les sites, donc pas d'année) au fond, dans le petit bureau (Sportskeeda, KeenGamer, thegameswiki, gtaguide.fr) ; seulement si l'accord de Méndez a été refusé dans la finale (thegameswiki, gtaguide.fr ; non mentionné ailleurs) ; disparaît au début du chapitre 2 (gtaguide.fr, gmtreks). Non retenu (une seule source) : y aller avec Jason. Captures envoyées par Romain le 3/12 à 8 h 07 (IMG_4842 à 4845, veille/) : l'invite du jeu dit « Brian's 1922 Pistol », donc 1922 ; panneau « McClane Ventilation » dans le garage.",
  "slides": [
   {
    "type": "hook",
@@ -29,40 +29,59 @@
   {
    "type": "steps",
    "tag": "Mission",
-   "step": "Étape 1/2 · Après le chapitre 5",
+   "step": "Étape 1/3 · Après le chapitre 5",
    "title": "Trouve le <g>garage</g>",
+   "image": "img/rideau-garage.jpg",
+   "image_height": 460,
    "points": [
     {
      "icon": "pin",
-     "text": "Va à <b>East Hamlet</b>, près de <b>Palmetto Avenue</b>, juste à côté de l'Ammu-Nation <b>Big Shots</b>."
+     "text": "Va à <b>East Hamlet</b>, près de <b>Palmetto Avenue</b>, à côté de l'Ammu-Nation <b>Big Shots</b>."
     },
     {
      "icon": "map",
-     "text": "Prends la <b>ruelle entre les entrepôts</b> : au bout, c'est le garage McClane, le <b>garage de Brian</b>."
-    },
-    {
-     "icon": "key",
-     "text": "Ouvre le <b>rideau</b> : la Ganado est dedans, et le garage devient <b>à toi, gratuitement</b>."
+     "text": "Prends la <b>ruelle entre les entrepôts</b> : au bout, ce rideau, c'est le <b>garage de Brian</b>."
     }
    ],
-   "next": "CE QUE TU RÉCUPÈRES EN SLIDE 3 →"
+   "next": "CE QU'IL Y A DERRIÈRE EN SLIDE 3 →"
   },
   {
    "type": "steps",
-   "tag": "Récompenses",
-   "step": "Étape 2/2 · Dans le garage",
-   "title": "Ne repars <g>pas</g> sans ça",
+   "tag": "Récompense",
+   "step": "Étape 2/3 · Le garage McClane",
+   "title": "Ouvre le <g>rideau</g>",
+   "image": "img/garage-ganado.jpg",
+   "image_height": 460,
    "points": [
     {
      "icon": "car",
-     "text": "La <b>Ganado</b> est intacte : peinture et <b>modifs du chapitre 1</b> comprises. Elle revient dans <b>tes véhicules</b>."
+     "text": "La <b>Ganado</b> t'attend, intacte : peinture et <b>modifs du chapitre 1</b> comprises."
+    },
+    {
+     "icon": "key",
+     "text": "Le garage devient <b>à toi, gratuitement</b>, et la Ganado revient dans <b>tes véhicules</b>."
+    }
+   ],
+   "next": "LE BONUS CACHÉ EN SLIDE 4 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Bonus",
+   "step": "Étape 3/3 · Au fond du garage",
+   "title": "L'arme de <g>Brian</g>",
+   "image": "img/bureau-pistolet.jpg",
+   "image_height": 460,
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Passe la porte <b>au fond du garage</b> : il est sur la table du <b>petit bureau</b>."
     },
     {
      "icon": "star",
-     "text": "Passe la porte <b>au fond du garage</b> : le <b>pistolet en or de Brian</b> t'attend dans le petit bureau."
+     "text": "C'est le <b>pistolet 1922 de Brian</b>, une arme <b>en or</b> unique. Ne repars pas sans."
     }
    ],
-   "next": "LA CONDITION CACHÉE EN SLIDE 4 →"
+   "next": "LA CONDITION CACHÉE EN SLIDE 5 →"
   },
   {
    "type": "steps",
