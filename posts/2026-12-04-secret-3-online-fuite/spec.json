@@ -1,23 +1,32 @@
 {
- "sujet": "Secret GTA 6 n°3 (4/12 à 10 h) : GTA 6 Online, ce qui a fuité. Contenu repris du carrousel envoyé par Romain le 3/12 (« c'est moi qui ai fait », « change de présentation »), refait dans notre style avec sa capture IMG_4895 ; filigranes de l'autre compte non effacés (images non utilisées). Vérifié le 3/12 (bo3.gg, theoptimist.news, cosmicbook.news, gta6track.com, egw.news, mmoexp) : liste publiée sur X par un compte anonyme, tirée d'une version de travail d'environ un an et demi ; Rockstar n'a rien confirmé. Date : 2027 selon le PDG de Twitch à Bloomberg (historique.md, 2/12). GTA Online actuel : rang max 8 000. 3/12 à 11 h 25 : Romain envoie les images sans filigrane (rognées par lui, il dit que buffermoments est un de ses comptes) : couverture = le chien (animaux), slides détail avec taxi, véhicules, descente de police. Pas utilisé : l'illustration officielle de Jason et Lucia, la photo réelle des motards, l'encart Red Dead. 3/12 à 11 h 30, Romain : « Tout est du jeu ! Rends parfait le post » : 7 slides, liste complète des 8 points en slide 2 (cases à cocher, tampon RUMEUR, « Abonne-toi »), puis une image par point (taxi, niveau 250, camping-car, véhicules, chien, descente de police, mode Chasse, illustration officielle pour la date).",
+ "sujet": "Secret GTA 6 n°3 (4/12 à 10 h) : GTA 6 Online, ce qui a fuité. Contenu repris du carrousel envoyé par Romain le 3/12 (« c'est moi qui ai fait », « change de présentation »), refait dans notre style avec sa capture IMG_4895 ; filigranes de l'autre compte non effacés (images non utilisées). Vérifié le 3/12 (bo3.gg, theoptimist.news, cosmicbook.news, gta6track.com, egw.news, mmoexp) : liste publiée sur X par un compte anonyme, tirée d'une version de travail d'environ un an et demi ; Rockstar n'a rien confirmé. Date : 2027 selon le PDG de Twitch à Bloomberg (historique.md, 2/12). GTA Online actuel : rang max 8 000. 3/12 à 11 h 25 : Romain envoie les images sans filigrane (rognées par lui, il dit que buffermoments est un de ses comptes) : couverture = le chien (animaux), slides détail avec taxi, véhicules, descente de police. Pas utilisé : l'illustration officielle de Jason et Lucia, la photo réelle des motards, l'encart Red Dead. 3/12 à 11 h 30, Romain : « Tout est du jeu ! Rends parfait le post » : 7 slides, liste complète des 8 points en slide 2 (cases à cocher, tampon RUMEUR, « Abonne-toi »), puis une image par point (taxi, niveau 250, camping-car, véhicules, chien, descente de police, mode Chasse, illustration officielle pour la date). 3/12 à 11 h 43, Romain : « Il faut que la première image donne envie, envoie direct une info » : couverture = une info concrète (la police pourra attaquer ta maison) sur l'image de la descente, + 3 autres infos en gains.",
  "slides": [
   {
    "type": "cover",
-   "chip": "Secret GTA 6 n°3",
+   "chip": "GTA 6 Online · fuite",
    "badge": "Rumeur",
    "title_lines": [
-    "GTA 6 Online :",
-    "ce qui a <g>fuité</g>"
+    "La police pourra",
+    "attaquer ta <g>maison</g>"
    ],
-   "image": "img/couverture-animaux.jpg",
-   "image_top": 520,
-   "image_height": 700,
+   "image": "img/couverture-raid.jpg",
+   "image_top": 500,
+   "image_height": 720,
    "photo_tag": "Rien de confirmé par Rockstar",
    "rewards": [
-    "8 infos",
-    "à cocher"
+    "+ Camping-car",
+    "+ Animaux",
+    "+ Niveau 250"
    ],
-   "pill": "LA LISTE À COCHER EN SLIDE 2 →"
+   "pill": "LES 8 INFOS EN SLIDE 2 →",
+   "title_size": 112,
+   "ring": {
+    "x": 232,
+    "y": 556,
+    "r": 120,
+    "label": "La police"
+   },
+   "reward_size": 46
   },
   {
    "type": "tracker",
