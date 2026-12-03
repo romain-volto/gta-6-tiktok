@@ -94,9 +94,11 @@ Fin du jeu (aucun spoiler sur les fins) :
 - Style validé par Romain : Lucia ou Jason en image, une situation de la vraie vie, une chute courte entre parenthèses. Priorité aux mèmes déjà viraux de la banque.
 - Prêts et non publiés : posts/2026-12-02-meme-chambre-jour-13, posts/2026-12-02-meme-arret-maladie-lucia.
 - Banque utilisable : IMG_4767 (« Types de maux de tête », Race and Chase 7), IMG_4770 (crampes). IMG_4778 seulement si Romain le valide.
-- ~~File d'attente des mèmes du lot du 2/12~~ : les 4 sont programmés (7, 8, 9 et 15/12 à 12 h). Le 10/12 : mème copine / Lucia (IMG_4807). Prochains 12 h libres : vendredi 11/12 à lundi 14/12.
+- ~~File d'attente des mèmes du lot du 2/12~~ : les 4 sont programmés (7, 8, 9 et 15/12 à 12 h). Le 10/12 : mème copine / Lucia (IMG_4807). Le 11/12 : mème « Selon ton premier GTA » (décalé du 3/12). Prochains 12 h libres : samedi 12/12 à lundi 14/12.
 - Quand possible, un mème sur GTA 6 Online (l'attente), sans refaire « Moi qui appelle Rockstar » (posté le 2/12).
 
 ## Vidéos de Romain (en pause depuis le 1/12)
 
 Idées gardées pour le jour où il reprend : retour chez Jason (enveloppe et Delores), braquage discret partie 2, la Growler rose de Vanessa, l'ouverture d'un coffre de banque.
+
+- ~~Retourne chez Jason, partie 3 : la voiture de Jason~~ : posté le 3/12 à 12 h (fiche mémo). La série « Retourne chez Jason » convertit le mieux (fiche +5 000 $ : 2 abonnés pour 1 000 vues) : chercher une partie 4 (autre secret de Key Lento ou de Jason, vérifié dans 2 sources).
