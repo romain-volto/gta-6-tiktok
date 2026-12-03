@@ -80,6 +80,15 @@ Les tâches du matin suivent ce planning (sauf grosse actu de Rockstar). « prê
 - Dimanche 6/12 : 10 h récap de la semaine en fiche mémo (Secrets n°1 à 4) ; 12 h mème « Types de maux de tête » (IMG_4767, à traduire) ; 18 h « Ce que GTA 6 fait mieux que tous les autres GTA » (suite de « Ce qui déçoit », format 8) ; bilan du dimanche dans le message du matin.
 - Lundi 7/12 à 18 h : le podium des caisses (promis par le défi garage).
 
+
+## Stats TikTok Studio du 25/11 au 1/12 (captures du 3/12, veille/2026-12-03-studio-01 à 12)
+- 203,8 K vues (+412 %), 3,3 K vues du profil, 1,8 K j'aime, 195 commentaires, 80 partages (−28 %). Abonnés : 120 au total, +62 nets sur 7 jours (75 le 1/12 au matin).
+- Trafic : Pour toi 97 %, recherche 2,6 %, profil 0,4 %. Les recherches ne remontent pas encore assez de trafic pour être affichées.
+- Top 7 jours : mème Delores 62 K, Ce qui déçoit 40 K, Lucia (de ceux qui la détestent…) 38 K, mème salle de muscu 24 K ; Retourne chez Jason partie 2 : 3,6 K ; Volkswagen partie 2 : 1,9 K.
+- Spectateurs : 66 % d'hommes ; pic d'activité tous les jours entre 20 h et 21 h. Créateurs aussi regardés : Carrefour, BricoDépôt, Quotidien, ibis (public grand public, pas seulement des joueurs).
+- Abonnés : 54 % de femmes, 46 % d'hommes ; 25-34 ans 38,8 %, 35-44 ans 27,4 %, 45-54 ans 17,7 %, 18-24 ans 11,3 % ; France 58 %, Belgique 6,8 %. Pics des abonnés : 1/12 à 20 h, 30/11 à 18 h.
+- Lecture : les mèmes de la vraie vie et les avis (déception, Lucia) font la portée ; les tutos en partie 2 font peu. Les femmes s'abonnent plus que les hommes qui regardent : les sujets Lucia, couple et look convertissent.
+
 ## Idées prioritaires (mises à jour le 27/11, à traiter avant les idées du jour)
 Une idée par créneau. Mot-clé exact dans le titre et le début de la description. Barrer l'idée (~~texte~~) une fois postée.
 **Depuis le 2/12, le plan de référence des sujets est sujets.md (à lire en premier, à mettre à jour quand un sujet est posté). Les dates du 3/12 et du 4/12 plus bas sont dépassées : le 3/12 à 10 h, c'est la carte des coffres ; le 4/12 à 10 h, « GTA 6 Online : vrai ou rumeur ? ».**
