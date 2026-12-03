@@ -1,5 +1,5 @@
 {
- "sujet": "Secret GTA 6 n°3 (4/12 à 10 h) : GTA 6 Online, ce qui a fuité. Contenu repris du carrousel envoyé par Romain le 3/12 (« c'est moi qui ai fait », « change de présentation »), refait dans notre style avec sa capture IMG_4895 ; filigranes de l'autre compte non effacés (images non utilisées). Vérifié le 3/12 (bo3.gg, theoptimist.news, cosmicbook.news, gta6track.com, egw.news, mmoexp) : liste publiée sur X par un compte anonyme, tirée d'une version de travail d'environ un an et demi ; Rockstar n'a rien confirmé. Date : 2027 selon le PDG de Twitch à Bloomberg (historique.md, 2/12). GTA Online actuel : rang max 8 000. 3/12 à 11 h 25 : Romain envoie les images sans filigrane (rognées par lui, il dit que buffermoments est un de ses comptes) : couverture = le chien (animaux), slides détail avec taxi, véhicules, descente de police. Pas utilisé : l'illustration officielle de Jason et Lucia, la photo réelle des motards, l'encart Red Dead.",
+ "sujet": "Secret GTA 6 n°3 (4/12 à 10 h) : GTA 6 Online, ce qui a fuité. Contenu repris du carrousel envoyé par Romain le 3/12 (« c'est moi qui ai fait », « change de présentation »), refait dans notre style avec sa capture IMG_4895 ; filigranes de l'autre compte non effacés (images non utilisées). Vérifié le 3/12 (bo3.gg, theoptimist.news, cosmicbook.news, gta6track.com, egw.news, mmoexp) : liste publiée sur X par un compte anonyme, tirée d'une version de travail d'environ un an et demi ; Rockstar n'a rien confirmé. Date : 2027 selon le PDG de Twitch à Bloomberg (historique.md, 2/12). GTA Online actuel : rang max 8 000. 3/12 à 11 h 25 : Romain envoie les images sans filigrane (rognées par lui, il dit que buffermoments est un de ses comptes) : couverture = le chien (animaux), slides détail avec taxi, véhicules, descente de police. Pas utilisé : l'illustration officielle de Jason et Lucia, la photo réelle des motards, l'encart Red Dead. 3/12 à 11 h 30, Romain : « Tout est du jeu ! Rends parfait le post » : 7 slides, liste complète des 8 points en slide 2 (cases à cocher, tampon RUMEUR, « Abonne-toi »), puis une image par point (taxi, niveau 250, camping-car, véhicules, chien, descente de police, mode Chasse, illustration officielle pour la date).",
  "slides": [
   {
    "type": "cover",
@@ -20,111 +20,112 @@
    "pill": "LA LISTE À COCHER EN SLIDE 2 →"
   },
   {
-   "type": "meme",
-   "variant": "objectif",
-   "setup": "Enregistre et coche quand Rockstar confirme",
-   "label": "Fuite · ta vie en ligne",
-   "objectifs": [
+   "type": "tracker",
+   "tag": "Fuite GTA 6 Online",
+   "step": "8 infos à cocher",
+   "title": "La liste à <g>cocher</g>",
+   "title_size": 130,
+   "top": 460,
+   "items": [
     "Des métiers normaux pour l'argent et l'XP",
-    "Vivre dans un camping-car qui sert de base mobile",
-    "Posséder et modifier bateaux, hélicos et avions",
-    "Un animal de compagnie qui te suit"
+    "Niveau max 250",
+    "Un camping-car comme base mobile",
+    "Bateaux, hélicos et avions à toi",
+    "Un animal de compagnie",
+    "Ta maison attaquée par joueurs et police",
+    "Mode Chasse 1 contre 1 en vision nocturne",
+    "Sortie en 2027 (rien d'officiel)"
    ],
-   "faits": 0,
-   "note": "RUMEUR"
+   "stamp": "RUMEUR",
+   "save": "Enregistre ce post et coche quand Rockstar confirme.",
+   "note": "Source : un compte anonyme sur X, d'après une version de travail d'il y a un an et demi. Rockstar n'a rien confirmé.",
+   "next": "ABONNE-TOI · LES DÉTAILS EN SLIDE 3 →"
   },
   {
-   "type": "meme",
-   "variant": "objectif",
-   "setup": "La suite de la liste",
-   "label": "Fuite · le danger",
-   "objectifs": [
-    "Ta maison attaquée par les joueurs et la police",
-    "Mode Chasse 1 contre 1 avec vision nocturne",
-    "Niveau max 250 (8 000 dans GTA Online)",
-    "Une date de sortie officielle"
-   ],
-   "faits": 0,
-   "note": "RUMEUR"
-  },
-  {
-   "type": "steps",
-   "tag": "Rumeur",
-   "step": "Gagner sa vie",
-   "title": "Des métiers <g>normaux</g>",
-   "image": "img/taxi.jpg",
-   "image_height": 460,
-   "points": [
+   "type": "duo",
+   "tag": "Rumeurs 1 et 2",
+   "step": "Ton personnage",
+   "title": "Gagner sa <g>vie</g>",
+   "items": [
     {
-     "icon": "star",
-     "text": "<b>Taxi</b>, <b>guichetier</b> de banque, <b>fast-food</b> : des petits jobs qui rapportent <b>argent et XP</b>."
+     "img": "img/d-taxi.jpg",
+     "num": "1",
+     "title": "Des métiers normaux",
+     "text": "Taxi, guichetier de banque, fast-food : des petits jobs qui rapportent argent et XP."
     },
     {
-     "icon": "flame",
-     "text": "Niveau max <b>250</b>. Dans GTA Online aujourd'hui, on peut monter jusqu'à <b>8 000</b>."
+     "img": "img/d-niveau.jpg",
+     "num": "2",
+     "title": "Niveau max 250",
+     "text": "Dans GTA Online aujourd'hui, on peut monter jusqu'au rang 8 000."
     }
    ]
   },
   {
-   "type": "steps",
-   "tag": "Rumeur",
+   "type": "duo",
+   "tag": "Rumeurs 3 et 4",
    "step": "Ce que tu possèdes",
    "title": "Ta base sur <g>roues</g>",
-   "image": "img/vehicules.jpg",
-   "image_height": 460,
-   "points": [
+   "items": [
     {
-     "icon": "car",
-     "text": "Un <b>camping-car</b> où vivre, qui sert de <b>base mobile</b>. Les bateaux aussi."
+     "img": "img/d-campingcar.jpg",
+     "num": "3",
+     "title": "Un camping-car pour base",
+     "text": "Un camping-car aménagé où vivre, que tu déplaces sur la carte. Les bateaux aussi."
     },
     {
-     "icon": "key",
-     "text": "<b>Bateaux, hélicos et avions</b> à acheter et à modifier, pas seulement les voitures."
+     "img": "img/d-vehicules.jpg",
+     "num": "4",
+     "title": "Bateaux, hélicos et avions",
+     "text": "À acheter et à modifier, pas seulement les voitures."
     }
    ]
   },
   {
-   "type": "steps",
-   "tag": "Rumeur",
+   "type": "duo",
+   "tag": "Rumeurs 5 et 6",
+   "step": "Ta vie en ligne",
+   "title": "Chez <g>toi</g>",
+   "items": [
+    {
+     "img": "img/d-animaux.jpg",
+     "num": "5",
+     "title": "Un animal de compagnie",
+     "text": "La liste parle d'animaux de compagnie pour ton personnage en ligne."
+    },
+    {
+     "img": "img/d-raid.jpg",
+     "num": "6",
+     "title": "Ta maison attaquée",
+     "text": "Les autres joueurs peuvent attaquer ta propriété, et la police débarque selon ton activité criminelle."
+    }
+   ]
+  },
+  {
+   "type": "duo",
+   "tag": "Rumeurs 7 et 8",
    "step": "Le danger",
-   "title": "Jamais en <g>sécurité</g>",
-   "image": "img/raid.jpg",
-   "image_height": 460,
-   "points": [
+   "title": "Et la <g>date</g> ?",
+   "items": [
     {
-     "icon": "lock",
-     "text": "Ta maison peut être <b>attaquée</b> par les autres joueurs et par la <b>police</b>, selon ton activité criminelle."
+     "img": "img/d-chasse.jpg",
+     "num": "7",
+     "title": "Mode Chasse 1 contre 1",
+     "text": "L'un a une arme et la vision nocturne, l'autre doit survivre sans arme."
     },
     {
-     "icon": "eye",
-     "text": "Mode <b>Chasse 1 contre 1</b> : l'un a une arme et la <b>vision nocturne</b>, l'autre doit survivre sans arme."
-    }
-   ]
-  },
-  {
-   "type": "steps",
-   "tag": "Et la date ?",
-   "step": "Ce qu'on sait vraiment",
-   "title": "Aucune <g>date</g>",
-   "points": [
-    {
-     "icon": "lock",
-     "text": "Rockstar n'a <b>rien annoncé</b> : ni le mode en ligne, ni sa date, ni cette fuite."
-    },
-    {
-     "icon": "star",
-     "text": "Le PDG de Twitch a dit à <b>Bloomberg</b> que le multijoueur arrive en <b>2027</b>."
-    },
-    {
-     "icon": "eye",
-     "text": "La liste vient d'un <b>compte anonyme</b> sur X, tirée d'une version de travail d'il y a <b>un an et demi</b>."
+     "img": "img/d-date.jpg",
+     "num": "8",
+     "title": "Sortie en 2027 ?",
+     "text": "Rockstar n'a rien annoncé. Le PDG de Twitch a dit à Bloomberg : 2027.",
+     "badge": "PAS OFFICIEL"
     }
    ]
   },
   {
    "type": "cta",
    "title": "Tu veux quoi <g>en premier</g> ?",
-   "comment": "Dis en commentaire le point que tu veux le plus",
+   "comment": "Réponds avec le numéro (1 à 8) que tu veux le plus",
    "share": "Envoie-le à ton pote qui attend GTA 6 Online",
    "rdv": "Le secret n°4 samedi à 10 h"
   }

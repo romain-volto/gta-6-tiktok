@@ -20,6 +20,10 @@ Types de slides (champ "type") :
             et compteur 01/03, étiquettes en papier déchiré). look_photo : image, look, price [petit, grand], tags, credit, hint.
             look_pieces : bg, title, sub, items [{img, name, store, price}], lines [[clé, texte]], total [petit, grand].
             look_fin : bg, title, comment, rdv, credit. Champ commun : serie (« Looks de Lucia · GTA 6 »).
+- "tracker" : liste à cocher (8 lignes max). Champs : tag, step, title, items [texte], stamp (« RUMEUR »), save (ligne jaune),
+            note (petite ligne), next, top (470), row_size (35), row_pad (13).
+- "duo" : deux infos par slide, chacune avec sa capture. Champs : tag, step, title, items [{img, num, title, text, badge}],
+            top (340), image_height (330), gap (180), next.
 - "affiche" : couverture plein écran pour une photo en hauteur (9:16), avec étiquettes de prix posées sur la tenue.
             Champs : image, image_offset (230), badge, title_lines, title_size (100), title_top (225), credit {text, x, y},
             tags [{x, y, name, price, side "right"/"left", dist (70), hero (grande étiquette en dégradé), rot}], pill.
@@ -318,6 +322,44 @@ def body(s, base, n, total):
                 f'<div style="flex:1;padding:26px;border-radius:22px;background:{B};font:900 36px Inter;color:#fff;box-shadow:0 0 30px {GLOW}">Abonne-toi</div></div>'
                 f'<div style="font:900 32px Inter;letter-spacing:2px;color:{A};margin-top:34px">{s.get("rdv", "")}</div>'
                 f'<div style="font:800 28px Inter;color:rgba(255,240,248,.7);margin-top:26px">{s.get("credit", "")}</div></div>')
+    elif t == "tracker":
+        # Liste à cocher (le format qui se fait enregistrer) : cases + numéros + texte, tampon, lignes d'info dessous.
+        out += head(s, size=s.get("title_size", 130))
+        rows = ""
+        for k, it in enumerate(s.get("items", [])):
+            sep = "border-top:2px solid rgba(255,220,240,.14);" if k else ""
+            rows += (f'<div style="display:flex;align-items:center;gap:22px;padding:{s.get("row_pad", 13)}px 0;{sep}">'
+                     f'<div style="flex:0 0 52px;height:52px;border-radius:12px;border:4px solid {A};box-shadow:0 0 14px rgba(255,193,94,.35)"></div>'
+                     f'<div style="flex:0 0 40px;font:900 italic 52px/1 Barlow;color:{A}">{k + 1}</div>'
+                     f'<div style="font:800 {s.get("row_size", 35)}px/1.2 Inter">{it}</div></div>')
+        out += (f'<div class="content fitbox" style="top:{s.get("top", 470)}px"><div style="position:relative">'
+                f'<div class="glass" style="padding:8px 34px">{rows}</div>')
+        if s.get("stamp"):
+            out += (f'<div style="position:absolute;right:-18px;top:-96px;transform:rotate(8deg);border:6px solid {B};border-radius:16px;color:{B};'
+                    f'background:rgba(18,5,31,.85);padding:6px 20px 2px;font:900 italic 60px/1 Barlow;box-shadow:0 0 24px {GLOW}">{s["stamp"]}</div>')
+        out += "</div>"
+        if s.get("save"):
+            out += f'<div style="font:900 34px/1.3 Inter;color:{A};margin-top:24px">{s["save"]}</div>'
+        if s.get("note"):
+            out += f'<div style="font:800 26px/1.35 Inter;color:rgba(255,240,248,.75);margin-top:10px">{s["note"]}</div>'
+        out += "</div>" + pill(s.get("next"), 1430)
+    elif t == "duo":
+        # Deux infos par slide, chacune avec sa capture (numéro en contour + étiquette RUMEUR), titre et texte.
+        out += head(s, size=s.get("title_size", 120))
+        y = s.get("top", 340)
+        hh = s.get("image_height", 330)
+        for it in s.get("items", [])[:2]:
+            vis = f'<img src="{img_uri(base, it["img"])}" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(1.04) saturate(1.1)">'
+            out += (f'<div class="abs" style="top:{y}px;left:70px;right:70px">'
+                    f'<div style="position:relative;height:{hh}px;border-radius:26px;overflow:hidden;border:3px solid rgba(255,240,248,.25);box-shadow:0 14px 40px rgba(20,4,30,.55)">{vis}'
+                    '<div style="position:absolute;inset:0;background:linear-gradient(160deg,rgba(18,5,31,.7) 0,rgba(18,5,31,0) 42%)"></div>'
+                    '<div style="position:absolute;left:22px;top:14px;display:flex;gap:14px;align-items:center">'
+                    f'<span style="font:900 italic 78px/1 Barlow;color:transparent;-webkit-text-stroke:3px {A}">{it["num"]}</span>'
+                    f'<span class="gbg" style="font:900 22px Inter;letter-spacing:3px;padding:7px 12px;border-radius:8px;color:#fff">{it.get("badge", "RUMEUR")}</span></div></div>'
+                    f'<div style="font:900 40px/1.15 Inter;margin-top:18px">{it["title"]}</div>'
+                    f'<div style="font:800 31px/1.3 Inter;color:rgba(255,240,248,.86);margin-top:8px">{it["text"]}</div></div>')
+            y += hh + s.get("gap", 180)
+        out += pill(s.get("next"), 1430)
     elif t == "affiche":
         # Affiche plein écran (photo en hauteur) avec étiquettes de prix posées sur la tenue, façon « shop the look ».
         img = img_uri(base, s["image"])

@@ -1,0 +1,24 @@
+{
+ "src": "veille/2026-12-03-online-fuite-sans-filigrane-niveau250.jpg",
+ "out": "img/d-niveau.jpg",
+ "crop": [
+  0,
+  280,
+  1080,
+  659
+ ],
+ "overlays": [
+  {
+   "x": 222,
+   "y": 352,
+   "w": 222,
+   "h": 232,
+   "text": "NIVEAU<br>MAX",
+   "size": 56,
+   "bg": "rgba(24,16,12,.62)",
+   "color": "#fff",
+   "radius": 18,
+   "style": "backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-weight:900;line-height:1.02;letter-spacing:1px"
+  }
+ ]
+}
