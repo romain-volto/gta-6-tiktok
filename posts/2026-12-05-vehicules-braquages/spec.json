@@ -1,5 +1,5 @@
 {
- "sujet": "Secret GTA 6 n°4 : les 5 meilleurs véhicules pour enchaîner les braquages (demandé par Romain le 3/12 à 7 h 12). Mis à jour le 3/12 avec la vidéo d'un ami de Romain (veille/2026-12-03-video-vehicules-braquages.md) : Charred Toros (sans traceur, La Perle Trap House, chapitre 1, sans Key Cloner : ofzenandcomputing, theclick, timesaver, rosenberryrooms) à la place de la voiture jetable, Burnished Alvino (moto la plus rapide, 7,6, garage de Starfish Island : Insider Gaming, Dexerto, skycoach) à la place de la Pegassi Vitello. Classement par rôle, pas par vitesse. Vérifié le 3/12 : Waink, alarmes et traceurs GPS des voitures de luxe (allthings.how, mmogah) ; vieille caisse qu'on abandonne (iggm) ; bateau et mangroves (iggm, mmogah, nerdschalk mission Home Sweet Home) ; Pegassi Vitello 8,2/10 en tenue de route sur asphalte (Dexerto, ssegold), villa de Flamingo Parkway à Waning Sands avec traceur avancé (Insider Gaming, Beebom, itemlevel) ; Maibatsu Sanchez 7,7/10 hors route (Dexerto, meowdb), location 250 $ chez Rooster's Rentals au Thrillbilly Mud Club (NerdsChalk, rankedboost), ligne de vue (fandomwire, roonby) ; van Burrito après avoir brûlé la Schafter dans un parking (gta.wiki, allthings.how, beebom) ; la police cherche la voiture du braquage (notebookcheck, beebom, roonby) ; masque et tenue de rechange (fandomwire) ; changement de voiture dans un parking à étages (games.gg) ; chaleur liée au quartier (notebookcheck).",
+ "sujet": "Secret GTA 6 n°4 : les 5 meilleurs véhicules pour enchaîner les braquages (demandé par Romain le 3/12 à 7 h 12). Mis à jour le 3/12 avec la vidéo d'un ami de Romain (veille/2026-12-03-video-vehicules-braquages.md) : Charred Toros (sans traceur, La Perle Trap House, chapitre 1, sans Key Cloner : ofzenandcomputing, theclick, timesaver, rosenberryrooms) à la place de la voiture jetable, Burnished Alvino (moto la plus rapide, 7,6, garage de Starfish Island : Insider Gaming, Dexerto, skycoach) à la place de la Pegassi Vitello. Classement par rôle, pas par vitesse. Vérifié le 3/12 : Waink, alarmes et traceurs GPS des voitures de luxe (allthings.how, mmogah) ; vieille caisse qu'on abandonne (iggm) ; bateau et mangroves (iggm, mmogah, nerdschalk mission Home Sweet Home) ; Pegassi Vitello 8,2/10 en tenue de route sur asphalte (Dexerto, ssegold), villa de Flamingo Parkway à Waning Sands avec traceur avancé (Insider Gaming, Beebom, itemlevel) ; Maibatsu Sanchez 7,7/10 hors route (Dexerto, meowdb), location 250 $ chez Rooster's Rentals au Thrillbilly Mud Club (NerdsChalk, rankedboost), ligne de vue (fandomwire, roonby) ; van Burrito après avoir brûlé la Schafter dans un parking (gta.wiki, allthings.how, beebom) ; la police cherche la voiture du braquage (notebookcheck, beebom, roonby) ; masque et tenue de rechange (fandomwire) ; changement de voiture dans un parking à étages (games.gg) ; chaleur liée au quartier (notebookcheck). Mis à jour le 3/12 à 7 h 40 après recherche des véhicules de la vidéo : DriveShaft Youga chez Jillian Jones à Millport, 10 places, sans traceur ni sécurité (Dexerto, gtabase, tech4gamers) ; vans 10 places, SUV 6, motos 0 (gtalab, gta6autos, libertycity, conquestcapped) ; Charred Toros 6 places (conquestcapped) ; barres de protection avant et arrière chez One-Eyed Willie's, édition Ultimate, berlines et SUV (gtaboss + vidéo de l'ami).",
  "slides": [
   {
    "type": "hook",
@@ -28,8 +28,8 @@
      "text": "<b>Pas de traceur</b>, pas besoin de Key Cloner : dispo dès le <b>chapitre 1</b>."
     },
     {
-     "icon": "eye",
-     "text": "Pour les autres voitures, scanne avec <b>Waink</b> : alarme, traceur, valeur."
+     "icon": "cash",
+     "text": "<b>6 places</b> dans le coffre pour les sacs de butin."
     }
    ]
   },
@@ -65,8 +65,8 @@
     }
    ],
    "warn": {
-    "title": "Pas de coffre",
-    "text": "Prévois ta tenue de rechange ailleurs."
+    "title": "Zéro place",
+    "text": "Une moto ne prend aucun sac de butin : garde-la pour fuir."
    }
   },
   {
@@ -93,19 +93,19 @@
    "type": "steps",
    "tag": "N°1",
    "step": "Le vrai secret",
-   "title": "Le <g>van banal</g>",
+   "title": "La <g>Youga</g>",
    "points": [
     {
+     "icon": "cash",
+     "text": "Un van, <b>10 places</b> de coffre : tu enchaînes les braquages sans aller-retour."
+    },
+    {
+     "icon": "pin",
+     "text": "La <b>DriveShaft Youga</b> t'attend chez Jillian Jones, à <b>Millport</b>, sans traceur."
+    },
+    {
      "icon": "flame",
-     "text": "Dans la vidéo de Rockstar, l'équipe <b>brûle la voiture du braquage</b> dans un parking…"
-    },
-    {
-     "icon": "car",
-     "text": "… et repart dans un <b>Burrito</b>, un van banal, à vitesse normale."
-    },
-    {
-     "icon": "eye",
-     "text": "La police cherche la <b>voiture du braquage</b> : change-la et tu lui retires son meilleur indice."
+     "text": "Rockstar l'a montré : on <b>brûle la voiture du braquage</b> et on repart en van, tranquille."
     }
    ]
   },
@@ -129,6 +129,10 @@
     {
      "k": "Ensuite",
      "v": "Change de quartier : la police reste sur la zone."
+    },
+    {
+     "k": "Bonus",
+     "v": "Édition Ultimate : barres de protection chez One-Eyed Willie's."
     }
    ]
   },
