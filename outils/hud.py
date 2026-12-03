@@ -16,7 +16,8 @@ Types de slides (champ "type") :
             | memo {points [texte, 3 à 5], warn {title, text}} (fiche mémo : les étapes numérotées lisibles
             sur la miniature, placées juste sous le titre ; titre court conseillé, title_size 120 à 150).
             Puis pill (pastille en bas, ex. « L'ASTUCE EN 3 ÉTAPES → »).
-- "steps" : étape. Champs : tag (ex. MISSION), step (ex. ÉTAPE 1/3), title, points [{icon, text}] (3 max conseillé,
+- "steps" : étape. Champs : tag (ex. MISSION), step (ex. ÉTAPE 1/3), title, image (facultatif, capture au-dessus des points,
+            image_height 380 par défaut : alors 2 points max avec un warn), points [{icon, text}] (3 max conseillé,
             le dernier est mis en avant), warn {title, text} (facultatif), next (pastille du bas, facultatif).
 - "photo" : photo du jeu. Champs : tag, title, image, caption (facultatif), next (facultatif).
 - "versus": deux photos. Champs : tag, title, photos [{src, label}, {src, label}], caption (facultatif).
@@ -253,7 +254,13 @@ def body(s, base, n, total):
     elif t == "steps":
         out += head(s)
         pts = s.get("points", [])
-        out += '<div class="content fitbox" style="top:620px"><div style="position:relative">'
+        top = 620
+        if s.get("image"):
+            # Capture du jeu au-dessus des points (image_height px, 380 par défaut)
+            h = s.get("image_height", 380)
+            out += f'<div class="content" style="top:500px">{photo_box(base, s["image"], h)}</div>'
+            top = 500 + h + 36
+        out += f'<div class="content fitbox" style="top:{top}px"><div style="position:relative">'
         if len(pts) > 1:
             out += '<div class="abs" style="left:44px;top:60px;bottom:60px;width:8px;background:repeating-linear-gradient(180deg,#FFF0F8 0 22px,transparent 22px 40px);opacity:.75"></div>'
         for k, p in enumerate(pts):

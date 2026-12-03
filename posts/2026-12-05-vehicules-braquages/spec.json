@@ -1,5 +1,5 @@
 {
- "sujet": "Secret GTA 6 n°4 : les 5 meilleurs véhicules pour enchaîner les braquages (demandé par Romain le 3/12 à 7 h 12). Mis à jour le 3/12 avec la vidéo d'un ami de Romain (veille/2026-12-03-video-vehicules-braquages.md) : Charred Toros (sans traceur, La Perle Trap House, chapitre 1, sans Key Cloner : ofzenandcomputing, theclick, timesaver, rosenberryrooms) à la place de la voiture jetable, Burnished Alvino (moto la plus rapide, 7,6, garage de Starfish Island : Insider Gaming, Dexerto, skycoach) à la place de la Pegassi Vitello. Classement par rôle, pas par vitesse. Vérifié le 3/12 : Waink, alarmes et traceurs GPS des voitures de luxe (allthings.how, mmogah) ; vieille caisse qu'on abandonne (iggm) ; bateau et mangroves (iggm, mmogah, nerdschalk mission Home Sweet Home) ; Pegassi Vitello 8,2/10 en tenue de route sur asphalte (Dexerto, ssegold), villa de Flamingo Parkway à Waning Sands avec traceur avancé (Insider Gaming, Beebom, itemlevel) ; Maibatsu Sanchez 7,7/10 hors route (Dexerto, meowdb), location 250 $ chez Rooster's Rentals au Thrillbilly Mud Club (NerdsChalk, rankedboost), ligne de vue (fandomwire, roonby) ; van Burrito après avoir brûlé la Schafter dans un parking (gta.wiki, allthings.how, beebom) ; la police cherche la voiture du braquage (notebookcheck, beebom, roonby) ; masque et tenue de rechange (fandomwire) ; changement de voiture dans un parking à étages (games.gg) ; chaleur liée au quartier (notebookcheck). Mis à jour le 3/12 à 7 h 40 après recherche des véhicules de la vidéo : DriveShaft Youga chez Jillian Jones à Millport, 10 places, sans traceur ni sécurité (Dexerto, gtabase, tech4gamers) ; vans 10 places, SUV 6, motos 0 (gtalab, gta6autos, libertycity, conquestcapped) ; Charred Toros 6 places (conquestcapped) ; barres de protection avant et arrière chez One-Eyed Willie's, édition Ultimate, berlines et SUV (gtaboss + vidéo de l'ami).",
+ "sujet": "Secret GTA 6 n°4 : les 5 meilleurs véhicules pour enchaîner les braquages (demandé par Romain le 3/12 à 7 h 12). Mis à jour le 3/12 avec la vidéo d'un ami de Romain (veille/2026-12-03-video-vehicules-braquages.md) : Charred Toros (sans traceur, La Perle Trap House, chapitre 1, sans Key Cloner : ofzenandcomputing, theclick, timesaver, rosenberryrooms) à la place de la voiture jetable, Burnished Alvino (moto la plus rapide, 7,6, garage de Starfish Island : Insider Gaming, Dexerto, skycoach) à la place de la Pegassi Vitello. Classement par rôle, pas par vitesse. Vérifié le 3/12 : Waink, alarmes et traceurs GPS des voitures de luxe (allthings.how, mmogah) ; vieille caisse qu'on abandonne (iggm) ; bateau et mangroves (iggm, mmogah, nerdschalk mission Home Sweet Home) ; Pegassi Vitello 8,2/10 en tenue de route sur asphalte (Dexerto, ssegold), villa de Flamingo Parkway à Waning Sands avec traceur avancé (Insider Gaming, Beebom, itemlevel) ; Maibatsu Sanchez 7,7/10 hors route (Dexerto, meowdb), location 250 $ chez Rooster's Rentals au Thrillbilly Mud Club (NerdsChalk, rankedboost), ligne de vue (fandomwire, roonby) ; van Burrito après avoir brûlé la Schafter dans un parking (gta.wiki, allthings.how, beebom) ; la police cherche la voiture du braquage (notebookcheck, beebom, roonby) ; masque et tenue de rechange (fandomwire) ; changement de voiture dans un parking à étages (games.gg) ; chaleur liée au quartier (notebookcheck). Mis à jour le 3/12 à 7 h 40 après recherche des véhicules de la vidéo : DriveShaft Youga chez Jillian Jones à Millport, 10 places, sans traceur ni sécurité (Dexerto, gtabase, tech4gamers) ; vans 10 places, SUV 6, motos 0 (gtalab, gta6autos, libertycity, conquestcapped) ; Charred Toros 6 places (conquestcapped) ; barres de protection avant et arrière chez One-Eyed Willie's, édition Ultimate, berlines et SUV (gtaboss + vidéo de l'ami). Captures (couverture, N°5, N°3, N°1) tirées le 3/12 de la vidéo de l'ami de Romain, avec son accord (« il m'a dit de l'utiliser car on bosse ensemble »). Noms français affichés dans le jeu (vidéo) : Pegassi Toros Charbon (Charred Toros), Principe Alvino Patiné (Burnished Alvino), Bravado Youga de Belles Culasses (DriveShaft Youga).",
  "slides": [
   {
    "type": "hook",
@@ -7,17 +7,16 @@
    "chip": "SECRET N°4 · BRAQUAGES",
    "title": "Les 5 véhicules<br>pour <g>enchaîner</g><br>les braquages",
    "title_size": 120,
-   "bignum": {
-    "num": "5",
-    "text": "véhicules, chacun pour un moment du braquage"
-   },
-   "pill": "LE N°1 N'EST PAS UNE SUPERCAR →"
+   "pill": "LE N°1 N'EST PAS UNE SUPERCAR →",
+   "image": "img/toros-garage.jpg",
+   "image_top": 740,
+   "image_height": 580
   },
   {
    "type": "steps",
    "tag": "N°5",
    "step": "Gratuite et sans traceur",
-   "title": "La <g>Charred Toros</g>",
+   "title": "La <g>Toros Charbon</g>",
    "points": [
     {
      "icon": "pin",
@@ -31,7 +30,9 @@
      "icon": "cash",
      "text": "<b>6 places</b> dans le coffre pour les sacs de butin."
     }
-   ]
+   ],
+   "image": "img/toros.jpg",
+   "image_height": 340
   },
   {
    "type": "steps",
@@ -53,7 +54,7 @@
    "type": "steps",
    "tag": "N°3",
    "step": "Pour aller vite",
-   "title": "La <g>Burnished Alvino</g>",
+   "title": "L'<g>Alvino Patiné</g>",
    "points": [
     {
      "icon": "star",
@@ -61,13 +62,15 @@
     },
     {
      "icon": "pin",
-     "text": "Rangée dans un garage sur <b>Starfish Island</b>. Attention à la sécurité de la villa."
+     "text": "Dans un garage sur <b>Starfish Island</b>, villa gardée."
     }
    ],
    "warn": {
     "title": "Zéro place",
-    "text": "Une moto ne prend aucun sac de butin : garde-la pour fuir."
-   }
+    "text": "Aucun sac de butin : garde-la pour fuir."
+   },
+   "image": "img/alvino.jpg",
+   "image_height": 330
   },
   {
    "type": "steps",
@@ -97,17 +100,19 @@
    "points": [
     {
      "icon": "cash",
-     "text": "Un van, <b>10 places</b> de coffre : tu enchaînes les braquages sans aller-retour."
+     "text": "Sans traceur, <b>10 places</b> de coffre : zéro aller-retour."
     },
     {
      "icon": "pin",
-     "text": "La <b>DriveShaft Youga</b> t'attend chez Jillian Jones, à <b>Millport</b>, sans traceur."
+     "text": "La <b>Youga de Belles Culasses</b>, chez Jillian Jones à <b>Millport</b>."
     },
     {
      "icon": "flame",
-     "text": "Rockstar l'a montré : on <b>brûle la voiture du braquage</b> et on repart en van, tranquille."
+     "text": "Comme dans la vidéo de Rockstar : <b>brûle la voiture du braquage</b>, repars en van."
     }
-   ]
+   ],
+   "image": "img/youga.jpg",
+   "image_height": 330
   },
   {
    "type": "rows",
