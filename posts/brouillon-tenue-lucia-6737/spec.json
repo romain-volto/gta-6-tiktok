@@ -1,116 +1,104 @@
 {
- "sujet": "La tenue de Lucia à 6 737 $ (liste de gtafits.com, site de Romain, captures IMG_4865/4866 ; photo IMG_4861). Vérifié dans une 2e source le 3/12 : haut Stacha 185 $ chez Suburban (thegameswiki) ; De'Luge Swimwear à Ocean Beach près d'Atlantic Court, à l'étage (allthings.how, esports.gg) ; Hamlet Thrift, friperie à Hamlet (thetab, dexerto). À vérifier avant publication : prix des chaînes, créoles, anneau de nez, foulard, cheveux, maquillage, boléro (seulement gtafits). Les gros plans IMG_4860 et IMG_4862 ne sont pas utilisés (cadrage sur la poitrine, règle « rien de sexuel »). Créanau et crédit à confirmer par Romain.",
+ "sujet": "La tenue de Lucia à 6 737 $ (liste de gtafits.com, site de Romain, captures IMG_4865/4866 ; photo IMG_4861). Vérifié dans une 2e source le 3/12 : haut Stacha 185 $ chez Suburban (thegameswiki) ; De'Luge Swimwear à Ocean Beach près d'Atlantic Court, à l'étage (allthings.how, esports.gg) ; Hamlet Thrift, friperie à Hamlet (thetab, dexerto). À vérifier avant publication : prix des chaînes, créoles, anneau de nez, foulard, cheveux, maquillage, boléro (seulement gtafits). Les gros plans IMG_4860 et IMG_4862 ne sont pas utilisés (cadrage sur la poitrine, règle « rien de sexuel »). Créanau et crédit à confirmer par Romain. 3/12 à 10 h 43, « Refait mieux » : affiche plein écran avec étiquettes de prix sur la tenue, ticket de caisse, tournée des boutiques, 4 slides. 3/12 à 10 h 46, Romain : « Inspire-toi en » (carrousel « Tenues de Lucia · GTA 6 » d'un autre compte, rangé dans veille/2026-12-03-inspiration-*) : style éditorial (photo plein écran, bandeau + compteur, étiquettes en papier, slide des pièces avec vignettes), plus nos prix qu'il n'a pas. Ce même carrousel crédite ce look à notrllysage (« Fit : notrllysage · via GTA 6 Fits ») : crédit « Look : notrllysage » sans arobase.",
  "slides": [
   {
-   "type": "cover",
-   "chip": "Tenues GTA 6",
-   "badge": "Look n°1",
-   "title_lines": [
-    "La tenue de Lucia",
-    "à <g>6 737 $</g>"
+   "type": "look_photo",
+   "serie": "Looks de Lucia · GTA 6",
+   "image": "img/lucia-rue.jpg",
+   "look": "Look 1",
+   "price": [
+    "Le look complet",
+    "6 737 $"
    ],
-   "title_size": 104,
-   "title_top": 270,
-   "image": "img/couverture-lucia.jpg",
-   "image_top": 490,
-   "image_height": 900,
-   "photo_tag": "Look de gtafits.com",
-   "rewards": [
-    "Chaînes : 5 150 $",
-    "Jean : 20 $"
-   ],
-   "rewards_inside": true,
-   "pill": "LE PRIX DE CHAQUE PIÈCE EN SLIDE 2 →"
-  },
-  {
-   "type": "rows",
-   "tag": "La liste",
-   "title": "Pièce par <g>pièce</g>",
-   "top": 420,
-   "row_size": 35,
-   "row_pad": 16,
-   "k_width": 160,
-   "rows": [
+   "tags": [
     {
-     "k": "5 150 $",
-     "v": "Chaînes de corps à bijoux · <b>De'Luge Swimwear</b>"
+     "x": 565,
+     "y": 995,
+     "name": "Chaînes",
+     "price": "5 150 $",
+     "side": "left",
+     "dist": 90,
+     "rot": -3
     },
     {
-     "k": "975 $",
-     "v": "Créoles + anneau de nez · <b>salons de tatouage</b>"
-    },
-    {
-     "k": "185 $",
-     "v": "Haut de bikini Stacha · <b>Suburban</b>"
-    },
-    {
-     "k": "157 $",
-     "v": "Cheveux à tresses + blond cendré · <b>Barnacle Beauties</b>"
-    },
-    {
-     "k": "145 $",
-     "v": "Foulard léopard · <b>De'Luge Swimwear</b>"
-    },
-    {
-     "k": "80 $",
-     "v": "Maquillage Soft E-girl · <b>Clip & Fade</b>"
-    },
-    {
-     "k": "25 $",
-     "v": "Boléro noir · <b>garde-robe de Lucia</b>"
-    },
-    {
-     "k": "20 $",
-     "v": "Jean bootcut d'occasion · <b>Hamlet Thrift</b>"
+     "x": 580,
+     "y": 1215,
+     "name": "Jean",
+     "price": "20 $",
+     "side": "right",
+     "dist": 80,
+     "rot": 2
     }
    ],
-   "next": "ABONNE-TOI · LA VERSION À 1 587 $ EN SLIDE 3 →"
+   "credit": "notrllysage",
+   "hint": "Les pièces et les prix →"
   },
   {
-   "type": "steps",
-   "tag": "Petit budget",
-   "step": "Sans les chaînes",
-   "title": "Le look à <g>1 587 $</g>",
-   "image": "img/jean-20.jpg",
-   "image_height": 440,
-   "points": [
+   "type": "look_pieces",
+   "serie": "Looks de Lucia · GTA 6",
+   "bg": "img/lucia-rue.jpg",
+   "title": "Look 1 · les pièces",
+   "sub": "Look : notrllysage · via gtafits.com",
+   "items": [
     {
-     "icon": "star",
-     "text": "Les <b>chaînes</b> font à elles seules <b>76 % du prix</b> : sans elles, tout le look coûte <b>1 587 $</b>."
+     "img": "img/pieces/chaines-net.png",
+     "name": "Chaînes de corps à bijoux",
+     "store": "De'Luge Swimwear",
+     "price": "5 150 $"
     },
     {
-     "icon": "pin",
-     "text": "La pièce la moins chère : le <b>jean à 20 $</b> de la friperie <b>Hamlet Thrift</b>."
+     "img": "img/pieces/bikini.png",
+     "name": "Haut de bikini Stacha",
+     "store": "Suburban",
+     "price": "185 $"
+    },
+    {
+     "img": "img/pieces/foulard.png",
+     "name": "Foulard léopard",
+     "store": "De'Luge Swimwear",
+     "price": "145 $"
+    },
+    {
+     "img": "img/pieces/bolero.png",
+     "name": "Boléro noir",
+     "store": "Garde-robe · mission Welcome to Vice City",
+     "price": "25 $"
+    },
+    {
+     "img": "img/pieces/jean.png",
+     "name": "Jean bootcut d'occasion",
+     "store": "Hamlet Thrift (friperie)",
+     "price": "20 $"
     }
    ],
-   "next": "OÙ ACHETER EN SLIDE 4 →"
+   "lines": [
+    [
+     "Bijoux",
+     "créoles + anneau de nez 975 $ (tatoueurs)"
+    ],
+    [
+     "Coiffure",
+     "tresses + blond cendré 157 $ (Barnacle Beauties)"
+    ],
+    [
+     "Maquillage",
+     "Soft E-girl 80 $ (Clip & Fade)"
+    ]
+   ],
+   "total": [
+    "Total",
+    "6 737 $"
+   ],
+   "total_top": 1384
   },
   {
-   "type": "steps",
-   "tag": "Où acheter",
-   "step": "3 arrêts suffisent",
-   "title": "La tournée <g>shopping</g>",
-   "points": [
-    {
-     "icon": "pin",
-     "text": "<b>De'Luge Swimwear</b>, à Ocean Beach près d'Atlantic Court, <b>à l'étage</b> : chaînes et foulard."
-    },
-    {
-     "icon": "map",
-     "text": "<b>Suburban</b> pour le haut Stacha, puis <b>Hamlet Thrift</b> à Hamlet pour le jean."
-    },
-    {
-     "icon": "key",
-     "text": "Le <b>boléro</b> ne s'achète pas : il arrive dans la garde-robe de Lucia vers la mission <b>Welcome to Vice City</b>."
-    }
-   ]
-  },
-  {
-   "type": "cta",
-   "title": "Tu notes ce look <g>combien</g> ?",
-   "comment": "Réponds de 1 à 10 : ce look de Lucia vaut combien ?",
-   "share": "Envoie-le à ton pote qui dépense tout en fringues",
-   "rdv": "Une astuce GTA 6 chaque jour à 10 h"
+   "type": "look_fin",
+   "serie": "Looks de Lucia · GTA 6",
+   "bg": "img/lucia-rue.jpg",
+   "title": "Tu notes ce look<br><g>combien</g> ?",
+   "comment": "Réponds de 1 à 10 en commentaire",
+   "rdv": "Une astuce GTA 6 chaque jour à 10 h",
+   "credit": "Look : notrllysage · via gtafits.com"
   }
  ]
 }

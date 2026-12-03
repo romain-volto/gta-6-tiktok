@@ -16,6 +16,15 @@ Types de slides (champ "type") :
             | memo {points [texte, 3 à 5], warn {title, text}} (fiche mémo : les étapes numérotées lisibles
             sur la miniature, placées juste sous le titre ; titre court conseillé, title_size 120 à 150).
             Puis pill (pastille en bas, ex. « L'ASTUCE EN 3 ÉTAPES → »).
+- "look_photo" / "look_pieces" / "look_fin" : style éditorial des looks (photo plein écran avec bandeau de série
+            et compteur 01/03, étiquettes en papier déchiré). look_photo : image, look, price [petit, grand], tags, credit, hint.
+            look_pieces : bg, title, sub, items [{img, name, store, price}], lines [[clé, texte]], total [petit, grand].
+            look_fin : bg, title, comment, rdv, credit. Champ commun : serie (« Looks de Lucia · GTA 6 »).
+- "affiche" : couverture plein écran pour une photo en hauteur (9:16), avec étiquettes de prix posées sur la tenue.
+            Champs : image, image_offset (230), badge, title_lines, title_size (100), title_top (225), credit {text, x, y},
+            tags [{x, y, name, price, side "right"/"left", dist (70), hero (grande étiquette en dégradé), rot}], pill.
+- "ticket" : ticket de caisse (infographie). Champs : tag, step, title, shop, heading, lines [{k, v}], total,
+            stamp [petite ligne, grand texte] (tampon), size (33), top (470), next.
 - "cover" : couverture photo (vraie capture du jeu bord à bord, fond = la même capture floutée). Champs : chip, badge,
             title_lines [ligne 1, ligne 2] (title_size 112), image (recadrée au format 1080 x image_height, 700 par défaut),
             image_top (520), photo_tag (étiquette en haut à gauche de la capture), ring {x, y, r, label} (cercle sur l'objet,
@@ -208,11 +217,164 @@ def photo_box(base, src, h, label=None, first=True, fit="cover"):
             f'<img src="{img_uri(base, src)}" style="width:100%;height:100%;object-fit:{fit};display:block;background:rgba(20,4,8,.6)">{lab}</div>')
 
 
+# --- Style « éditorial » des looks (3/12, inspiré du carrousel « Tenues de Lucia » que Romain a montré) ---
+TORN = ("polygon(0 8%,3% 0,9% 5%,16% 1%,26% 6%,37% 0,49% 5%,61% 1%,72% 6%,84% 0,93% 4%,100% 1%,99% 52%,100% 97%,"
+        "91% 100%,80% 95%,68% 100%,55% 96%,42% 100%,30% 95%,18% 100%,7% 96%,0 100%,1% 50%)")
+
+
+def tape(inner, bg="#F5EFE4", color="#1B1636", rot=-3, strip=True, pad="20px 30px 14px"):
+    """Étiquette en papier déchiré, avec un bout de scotch jaune."""
+    out = (f'<span style="position:relative;display:inline-block;transform:rotate({rot}deg);filter:drop-shadow(0 9px 0 rgba(20,8,40,.9))">'
+           f'<span style="display:inline-block;background:{bg};color:{color};padding:{pad};clip-path:{TORN}">{inner}</span>')
+    if strip:
+        out += '<span style="position:absolute;left:26%;top:-16px;width:44%;height:34px;background:rgba(255,224,120,.85);transform:rotate(-2deg)"></span>'
+    return out + "</span>"
+
+
+def look_header(s, n, total):
+    return (f'<div class="abs" style="top:206px;left:64px;right:70px;display:flex;justify-content:space-between;align-items:center;'
+            f'font:900 30px Inter;letter-spacing:6px;text-transform:uppercase;color:#FFF0F8;text-shadow:0 2px 12px rgba(0,0,0,.75)">'
+            f'<span><span style="display:inline-block;width:38px;height:6px;border-radius:3px;background:{B};vertical-align:middle;margin-right:18px"></span>'
+            f'{s.get("serie", "Looks de Lucia · GTA 6")}</span><span style="opacity:.75">{n:02d}/{total:02d}</span></div>')
+
+
+def blur_bg(base, src):
+    return (f'<img src="{img_uri(base, src)}" style="position:absolute;left:-80px;top:-80px;width:1240px;height:2080px;object-fit:cover;filter:blur(34px) brightness(.42) saturate(1.2)">'
+            '<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,6,20,.6),rgba(12,6,20,.25) 45%,rgba(12,6,20,.8))"></div>')
+
+
 def body(s, base, n, total):
     t = s.get("type", "steps")
     out = (f'<img class="bg" src="{BG}"><div class="shade"></div><div class="leak"></div><div class="vig"></div>'
            '<div style="position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 2px,transparent 2.6px);background-size:16px 16px"></div>')
-    if t == "cover":
+    if t == "look_photo":
+        # Photo plein écran du look : bandeau de série + compteur, étiquette « Look N », prix en étiquette rose, étiquettes de prix, crédit.
+        out = (f'<img src="{img_uri(base, s["image"])}" style="position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover;'
+               f'object-position:{s.get("pos", "50% 50%")};filter:brightness(1.04) contrast(1.05) saturate(1.1)">'
+               '<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,6,20,.92) 0,rgba(12,6,20,.5) 300px,rgba(12,6,20,0) 560px,'
+               'rgba(12,6,20,0) 1240px,rgba(12,6,20,.6) 1480px,rgba(12,6,20,.95) 1700px)"></div>')
+        out += look_header(s, n, total)
+        out += f'<div class="abs" style="top:292px;left:62px">{tape(f"<span style=\'font:400 66px/1 Anton;text-transform:uppercase\'>{s.get("look", "Look 1")}</span>")}</div>'
+        if s.get("price"):
+            k, v = s["price"]
+            out += (f'<div class="abs" style="top:{s.get("price_top", 420)}px;left:58px">'
+                    + tape(f'<span style="display:block;font:900 24px Inter;letter-spacing:4px;text-transform:uppercase">{k}</span>'
+                           f'<span style="display:block;font:400 104px/1.05 Anton">{v}</span>', bg=B, color="#fff", rot=2, strip=False, pad="18px 30px 16px")
+                    + "</div>")
+        for tg in s.get("tags", []):
+            x, y, d = tg["x"], tg["y"], tg.get("dist", 70)
+            right = tg.get("side", "right") == "right"
+            out += (f'<div style="position:absolute;left:{x if right else x - d}px;top:{y - 2}px;width:{d}px;height:5px;background:#FFF0F8;box-shadow:0 0 10px rgba(0,0,0,.7)"></div>'
+                    f'<div style="position:absolute;left:{x - 15}px;top:{y - 15}px;width:30px;height:30px;border-radius:50%;background:#FFF0F8;border:7px solid {B};box-sizing:border-box;box-shadow:0 0 18px {B}"></div>')
+            pos = f"left:{x + d}px" if right else f"right:{1080 - (x - d)}px"
+            out += (f'<div class="abs" style="{pos};top:{y}px;transform:translateY(-50%)">'
+                    + tape(f'<span style="display:block;font:900 22px Inter;letter-spacing:3px;text-transform:uppercase;opacity:.75">{tg["name"]}</span>'
+                           f'<span style="display:block;font:400 60px/1.05 Anton">{tg["price"]}</span>', rot=tg.get("rot", -2), strip=False, pad="12px 22px 10px")
+                    + "</div>")
+        if s.get("credit"):
+            out += (f'<div class="abs" style="top:{s.get("credit_top", 1440)}px;left:66px;font:800 34px Inter;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.9)">'
+                    f'<span style="opacity:.8">Look :</span> <b style="font-weight:900">{s["credit"]}</b></div>')
+        if s.get("hint"):
+            out += (f'<div class="abs" style="top:{s.get("hint_top", 1376)}px;left:66px;font:900 28px Inter;letter-spacing:3px;text-transform:uppercase;color:{A};'
+                    f'text-shadow:0 2px 12px rgba(0,0,0,.9)">{s["hint"]}</div>')
+    elif t == "look_pieces":
+        # Les pièces du look : vignette + nom + magasin (jaune) + prix, lignes en plus (coiffure, bijoux), total en étiquette.
+        out = blur_bg(base, s["bg"]) + look_header(s, n, total)
+        out += (f'<div class="content" style="top:262px"><div style="font:400 {s.get("title_size", 96)}px/1 Anton;text-transform:uppercase;color:#fff;'
+                f'text-shadow:0 7px 0 rgba(42,11,77,.95)">{s.get("title", "")}</div>'
+                f'<div style="font:800 30px Inter;color:rgba(255,240,248,.78);margin-top:16px">{s.get("sub", "")}</div></div>')
+        out += f'<div class="content fitbox" style="top:{s.get("top", 440)}px">'
+        for it in s.get("items", []):
+            out += ('<div style="display:flex;align-items:center;gap:26px;margin-bottom:16px">'
+                    f'<div style="flex:0 0 138px;height:138px;border-radius:20px;overflow:hidden;background:#1B1D27;border:2px solid rgba(255,240,248,.16)">'
+                    f'<img src="{img_uri(base, it["img"])}" style="width:100%;height:100%;object-fit:cover"></div>'
+                    f'<div style="flex:1;min-width:0"><div style="font:800 37px/1.15 Inter;color:#fff">{it["name"]}</div>'
+                    f'<div style="font:800 30px/1.3 Inter;color:#FFC93C;margin-top:4px">{it["store"]}</div></div>'
+                    f'<div style="font:400 54px/1 Anton;color:#fff;white-space:nowrap">{it["price"]}</div></div>')
+        for k, v in s.get("lines", []):
+            out += f'<div style="font:800 31px/1.35 Inter;color:#fff;margin-top:10px"><span style="opacity:.65">{k} :</span> {v}</div>'
+        out += "</div>"
+        if s.get("total"):
+            k, v = s["total"]
+            out += (f'<div class="abs" style="top:{s.get("total_top", 1350)}px;right:70px">'
+                    + tape(f'<span style="font:900 26px Inter;letter-spacing:4px;text-transform:uppercase;vertical-align:middle">{k}</span>'
+                           f'<span style="font:400 80px/1 Anton;vertical-align:middle;margin-left:18px">{v}</span>', bg=B, color="#fff", rot=-2, strip=True, pad="16px 30px 12px")
+                    + "</div>")
+    elif t == "look_fin":
+        out = blur_bg(base, s["bg"]) + look_header(s, n, total)
+        out += (f'<div class="content" style="top:330px;text-align:center">{tape("<span style=\'font:400 54px/1 Anton;text-transform:uppercase\'>Ton avis</span>")}'
+                f'<div style="font:400 132px/1.02 Anton;text-transform:uppercase;color:#fff;margin-top:46px;text-shadow:0 8px 0 rgba(42,11,77,.95)">{s.get("title", "")}</div>')
+        chips = "".join(f'<div style="flex:1;height:86px;border-radius:16px;display:flex;align-items:center;justify-content:center;font:400 46px Anton;'
+                        f'{"background:" + B + ";color:#fff;box-shadow:0 0 26px " + GLOW if i >= 8 else "background:rgba(255,240,248,.12);color:#FFF0F8;border:2px solid rgba(255,240,248,.22)"}">{i + 1}</div>'
+                        for i in range(10))
+        out += (f'<div style="display:flex;gap:10px;margin-top:50px">{chips}</div>'
+                f'<div style="font:800 40px/1.3 Inter;color:#fff;margin-top:34px">{s.get("comment", "")}</div>'
+                '<div style="display:flex;gap:22px;margin-top:50px">'
+                f'<div style="flex:1;padding:26px;border-radius:22px;background:rgba(255,240,248,.12);border:2px solid rgba(255,240,248,.25);font:900 36px Inter;color:#fff">Enregistre</div>'
+                f'<div style="flex:1;padding:26px;border-radius:22px;background:{B};font:900 36px Inter;color:#fff;box-shadow:0 0 30px {GLOW}">Abonne-toi</div></div>'
+                f'<div style="font:900 32px Inter;letter-spacing:2px;color:{A};margin-top:34px">{s.get("rdv", "")}</div>'
+                f'<div style="font:800 28px Inter;color:rgba(255,240,248,.7);margin-top:26px">{s.get("credit", "")}</div></div>')
+    elif t == "affiche":
+        # Affiche plein écran (photo en hauteur) avec étiquettes de prix posées sur la tenue, façon « shop the look ».
+        img = img_uri(base, s["image"])
+        off = s.get("image_offset", 230)
+        ih = round(1080 * s.get("image_ratio", 2048 / 1152))
+        out = (f'<img src="{img}" style="position:absolute;left:-80px;top:-80px;width:1240px;height:2080px;object-fit:cover;filter:blur(30px) brightness(.45) saturate(1.3)">'
+               f'<img src="{img}" style="position:absolute;left:0;top:{off}px;width:1080px;height:{ih}px;object-fit:cover;filter:brightness(1.05) contrast(1.05) saturate(1.12)">'
+               f'<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,5,31,.97) 0px,rgba(18,5,31,.9) {off - 20}px,rgba(18,5,31,0) {off + 230}px,'
+               f'rgba(18,5,31,0) 1250px,rgba(18,5,31,.7) 1480px,rgba(18,5,31,.96) 1640px)"></div>')
+        if s.get("badge"):
+            out += (f'<div class="abs" style="top:{s.get("badge_top", 130)}px;left:0;right:0;text-align:center"><span style="display:inline-block;transform:rotate(-4deg);background:#FFF0F8;color:#2A0608;'
+                    f'font:900 italic 58px/1 Barlow;text-transform:uppercase;padding:10px 24px 6px;border-radius:16px;box-shadow:0 7px 0 #2A0B4D,0 0 34px {GLOW}">{s["badge"]}</span></div>')
+        out += (f'<div class="content fitbox" style="top:{s.get("title_top", 225)}px;text-align:center">'
+                + "".join(f'<div class="big fit" style="font-size:{s.get("title_size", 100)}px;white-space:nowrap;margin-top:{4 if k else 0}px">{line}</div>'
+                          for k, line in enumerate(s.get("title_lines", []))) + "</div>")
+        if s.get("credit"):
+            c = s["credit"]
+            out += (f'<div class="abs" style="left:{c.get("x", 40)}px;top:{c.get("y", 470)}px;background:rgba(18,5,31,.8);border:2px solid {LINE};color:#FFF0F8;'
+                    f'font:900 24px Inter;letter-spacing:3px;padding:9px 16px;border-radius:12px;text-transform:uppercase">{c["text"]}</div>')
+        for tg in s.get("tags", []):
+            x, y, d = tg["x"], tg["y"], tg.get("dist", 70)
+            right = tg.get("side", "right") == "right"
+            hero = tg.get("hero")
+            out += (f'<div style="position:absolute;left:{x if right else x - d}px;top:{y - 2}px;width:{d}px;height:5px;background:#FFF0F8;box-shadow:0 0 10px rgba(0,0,0,.7)"></div>'
+                    f'<div style="position:absolute;left:{x - 15}px;top:{y - 15}px;width:30px;height:30px;border-radius:50%;background:#FFF0F8;border:7px solid {B};box-sizing:border-box;box-shadow:0 0 18px {B}"></div>')
+            pos = f"left:{x + d}px" if right else f"right:{1080 - (x - d)}px"
+            if hero:
+                box = (f'background:linear-gradient(100deg,{A},{B});color:#fff;border-radius:20px;padding:12px 24px 8px;box-shadow:0 8px 0 #2A0B4D,0 0 40px {GLOW}">'
+                       f'<div style="font:900 26px Inter;letter-spacing:3px;text-transform:uppercase">{tg["name"]}</div>'
+                       f'<div style="font:900 italic 84px/1 Barlow;text-shadow:3px 3px 0 #2A0B4D">{tg["price"]}</div>')
+            else:
+                box = (f'background:rgba(18,5,31,.86);border:3px solid {A};color:#FFF0F8;border-radius:16px;padding:8px 18px 4px;box-shadow:0 0 24px rgba(255,193,94,.35)">'
+                       f'<div style="font:900 22px Inter;letter-spacing:3px;text-transform:uppercase">{tg["name"]}</div>'
+                       f'<div style="font:900 italic 54px/1 Barlow;color:{A};text-shadow:2px 2px 0 #2A0B4D">{tg["price"]}</div>')
+            out += (f'<div class="abs" style="{pos};top:{y}px;transform:translateY(-50%) rotate({tg.get("rot", -2)}deg);white-space:nowrap;{box}</div>')
+        out += pill(s.get("pill"), 1430)
+    elif t == "ticket":
+        # Ticket de caisse (infographie) : lignes article / prix, total, tampon.
+        out += head(s, size=s.get("title_size", 150))
+        PAPER, INK = "#FFF8EE", "#1C0A22"
+        zig_top = f'<div style="height:20px;background:conic-gradient(from 135deg at top,{PAPER} 90deg,transparent 0) 50% / 40px 100%"></div>'
+        zig_bot = f'<div style="height:20px;background:conic-gradient(from -45deg at bottom,{PAPER} 90deg,transparent 0) 50% / 40px 100%"></div>'
+        rows = "".join(f'<div style="display:flex;justify-content:space-between;gap:20px;padding:6px 0"><span>{r["k"]}</span><span style="white-space:nowrap">{r["v"]}</span></div>'
+                       for r in s.get("lines", []))
+        out += (f'<div class="abs" style="left:110px;right:110px;top:{s.get("top", 470)}px;transform:rotate(-1.5deg);filter:drop-shadow(0 30px 50px rgba(0,0,0,.55))">'
+                f'{zig_top}<div style="background:{PAPER};color:{INK};padding:18px 44px 30px;font:bold {s.get("size", 33)}px/1.35 \'DejaVu Sans Mono\',monospace">'
+                f'<div style="text-align:center;font-size:.8em;letter-spacing:4px;opacity:.7">{s.get("shop", "")}</div>'
+                f'<div style="text-align:center;font:900 italic 64px/1.1 Barlow;text-transform:uppercase;margin:6px 0 10px">{s.get("heading", "")}</div>'
+                f'<div style="border-top:4px dashed {INK};opacity:.5;margin:8px 0 10px"></div>{rows}'
+                f'<div style="border-top:4px dashed {INK};opacity:.5;margin:14px 0 12px"></div>'
+                f'<div style="display:flex;justify-content:space-between;align-items:baseline;font:900 italic 76px/1 Barlow;text-transform:uppercase">'
+                f'<span>Total</span><span style="color:{B}">{s.get("total", "")}</span></div>'
+                f'<div style="height:64px;margin-top:22px;background:repeating-linear-gradient(90deg,{INK} 0 4px,transparent 4px 7px,{INK} 7px 9px,transparent 9px 15px,{INK} 15px 21px,transparent 21px 24px);opacity:.85"></div>'
+                f'</div>{zig_bot}')
+        if s.get("stamp"):
+            out += (f'<div style="position:absolute;right:-30px;bottom:150px;transform:rotate(-12deg);border:7px solid {B};border-radius:18px;color:{B};'
+                    f'padding:8px 22px 4px;text-align:center;background:rgba(255,248,238,.88);box-shadow:0 0 0 4px rgba(255,61,139,.25)">'
+                    f'<div style="font:900 24px Inter;letter-spacing:3px;text-transform:uppercase">{s["stamp"][0]}</div>'
+                    f'<div style="font:900 italic 66px/1 Barlow">{s["stamp"][1]}</div></div>')
+        out += "</div>" + pill(s.get("next"), 1430)
+    elif t == "cover":
         # Couverture photo (3/12) : la recette des posts qui ont le plus de vues (une vraie capture du jeu en grand,
         # lisible en une demi-seconde) + ce qui fait s'abonner (série « Partie N », gains bien visibles, suite en slide 2).
         img = img_uri(base, s["image"])
@@ -402,7 +564,9 @@ def body(s, base, n, total):
                 out += (f'<div class="big fit" style="font-size:{s.get("note_size", 96)}px;margin-top:40px;text-align:center">'
                         f'<span class="gbg" style="display:inline-block;padding:8px 40px 14px;border-radius:28px;color:#fff;box-shadow:0 0 50px {GLOW}">{s["note"]}</span></div>')
             out += "</div>"
-    # points de progression
+    # points de progression (pas pour le style éditorial des looks, qui a son compteur 01/03)
+    if t.startswith("look_"):
+        return out
     dots = "".join(f'<div style="flex:1;height:8px;border-radius:4px;{"background:linear-gradient(90deg,#FFC15E,#FF3D8B)" if i < n else "background:rgba(255,240,225,.25)"}"></div>' for i in range(total))
     out += f'<div class="abs" style="top:1520px;left:70px;right:70px;display:flex;gap:10px">{dots}</div>'
     return out

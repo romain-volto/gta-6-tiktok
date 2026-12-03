@@ -102,3 +102,5 @@ Fin du jeu (aucun spoiler sur les fins) :
 Idées gardées pour le jour où il reprend : retour chez Jason (enveloppe et Delores), braquage discret partie 2, la Growler rose de Vanessa, l'ouverture d'un coffre de banque.
 
 - ~~Retourne chez Jason, partie 3 : la voiture de Jason~~ : posté le 3/12 à 12 h (fiche mémo). La série « Retourne chez Jason » convertit le mieux (fiche +5 000 $ : 2 abonnés pour 1 000 vues) : chercher une partie 4 (autre secret de Key Lento ou de Jason, vérifié dans 2 sources).
+
+- Série « Looks de Lucia » (style éditorial, prix de chaque pièce) : Look 1 = tenue Stacha à 6 737 $ (look de notrllysage, via gtafits.com), visuel prêt dans posts/brouillon-tenue-lucia-6737, créneau à choisir par Romain (20 h libre les 4, 5 et 6/12). Prix vérifiés ailleurs : haut Stacha, magasins ; à vérifier : chaînes, bijoux, foulard, coiffure, maquillage, boléro. Idée : carrousel à 3 ou 4 looks si Romain envoie d'autres looks de gtafits.com.
