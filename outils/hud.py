@@ -261,6 +261,10 @@ def body(s, base, n, total):
                     + tape(f'<span style="display:block;font:900 24px Inter;letter-spacing:4px;text-transform:uppercase">{k}</span>'
                            f'<span style="display:block;font:400 104px/1.05 Anton">{v}</span>', bg=B, color="#fff", rot=2, strip=False, pad="18px 30px 16px")
                     + "</div>")
+        if s.get("note"):
+            # petite étiquette crème sous le prix (ex. « dont 1 720 $ de bottes »)
+            out += (f'<div class="abs" style="top:{s.get("note_top", 610)}px;left:70px">'
+                    + tape(f'<span style="font:400 46px/1 Anton;text-transform:uppercase">{s["note"]}</span>', rot=-2, strip=False, pad="12px 22px 10px") + "</div>")
         for tg in s.get("tags", []):
             x, y, d = tg["x"], tg["y"], tg.get("dist", 70)
             right = tg.get("side", "right") == "right"

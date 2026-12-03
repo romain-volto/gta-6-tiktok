@@ -1,0 +1,142 @@
+{
+ "sujet": "Look 3 : le look couple tout en noir (Lucia + Jason). Photo et listes déposées par Romain dans looks/a-faire/look-noir-couple (IMG_4895 à 4898). 2e source (meowdb.com, 3/12) : body col roulé sans manches 565 $ et legging évasé fendu cuir noir 710 $ (parfois soldé 639 $) chez Ferruccio Tucci, richelieus cuir noir 450 $ chez Callus. Veste et pantalon de Jason : « partie de la tenue Ferruccio Tucci Finery (costume ajusté et richelieus) » sur gtafits à 25 $ chacun, mais meowdb vend la tenue entière 2 899 $ : pas de prix affiché pour eux, pas de total pour Jason. Créoles : récompense des missions Home Sweet Home, Ocean Beach ou What's in the Bag? (gtafits). Montre Crowex Ambassador : objet de collection (série de 34 montres de luxe, gtafits). Créateur à demander à Romain.",
+ "slides": [
+  {
+   "type": "look_photo",
+   "serie": "Looks de Lucia · GTA 6",
+   "image": "img/photo.jpg",
+   "look": "Look 3",
+   "price": [
+    "Le look de Lucia",
+    "1 860 $"
+   ],
+   "note": "+ Jason en costume",
+   "tags": [
+    {
+     "x": 300,
+     "y": 838,
+     "name": "Lunettes",
+     "price": "420 $",
+     "side": "right",
+     "dist": 140,
+     "rot": -2
+    },
+    {
+     "x": 232,
+     "y": 1245,
+     "name": "Body",
+     "price": "565 $",
+     "side": "right",
+     "dist": 200,
+     "rot": 2
+    }
+   ],
+   "credit": "gtafits.com",
+   "hint": "Les pièces et les prix →"
+  },
+  {
+   "type": "look_pieces",
+   "serie": "Looks de Lucia · GTA 6",
+   "bg": "img/photo.jpg",
+   "title": "Look 3 · Lucia",
+   "sub": "Look : via gtafits.com",
+   "items": [
+    {
+     "img": "img/pieces/legging.png",
+     "name": "Legging évasé fendu en cuir",
+     "store": "Ferruccio Tucci",
+     "price": "710 $"
+    },
+    {
+     "img": "img/pieces/body.png",
+     "name": "Body col roulé sans manches",
+     "store": "Ferruccio Tucci",
+     "price": "565 $"
+    },
+    {
+     "img": "img/pieces/lunettes-l.png",
+     "name": "Lunettes œil-de-chat noires",
+     "store": "Ferruccio Tucci",
+     "price": "420 $"
+    },
+    {
+     "img": "img/pieces/chignon.png",
+     "name": "Chignon et mèche bouclée",
+     "store": "Crosstown Cutz, Onyx Salon",
+     "price": "165 $"
+    },
+    {
+     "img": "img/pieces/creoles.png",
+     "name": "Grandes créoles dorées",
+     "store": "Garde-robe · missions de l'histoire",
+     "price": "offert"
+    },
+    {
+     "img": "img/pieces/montre.png",
+     "name": "Montre Crowex Ambassador",
+     "store": "Objet de collection (montres de luxe)",
+     "price": "à trouver"
+    }
+   ],
+   "total": [
+    "Lucia",
+    "1 860 $"
+   ],
+   "total_top": 1378
+  },
+  {
+   "type": "look_pieces",
+   "serie": "Looks de Lucia · GTA 6",
+   "bg": "img/photo.jpg",
+   "title": "Look 3 · Jason",
+   "sub": "Le costume noir qui va avec",
+   "items": [
+    {
+     "img": "img/pieces/richelieus.png",
+     "name": "Richelieus en cuir noir",
+     "store": "Callus",
+     "price": "450 $"
+    },
+    {
+     "img": "img/pieces/coiffure-j.png",
+     "name": "Cheveux mi-longs plaqués",
+     "store": "Captain Starlings, Gabriel Wexler...",
+     "price": "65 $"
+    },
+    {
+     "img": "img/pieces/veste.png",
+     "name": "Veste de costume ajustée",
+     "store": "Tenue Finery · Ferruccio Tucci",
+     "price": "en tenue"
+    },
+    {
+     "img": "img/pieces/pantalon.png",
+     "name": "Pantalon à pli marqué",
+     "store": "Tenue Finery · Ferruccio Tucci",
+     "price": "en tenue"
+    },
+    {
+     "img": "img/pieces/lunettes-j.png",
+     "name": "Lunettes carrées noires",
+     "store": "Garde-robe · mission Welcome to Vice City",
+     "price": "offert"
+    }
+   ],
+   "lines": [
+    [
+     "Astuce",
+     "la veste et le pantalon s'achètent avec la tenue Finery (costume ajusté + richelieus)"
+    ]
+   ]
+  },
+  {
+   "type": "look_fin",
+   "serie": "Looks de Lucia · GTA 6",
+   "bg": "img/photo.jpg",
+   "title": "Tu notes ce couple<br><g>combien</g> ?",
+   "comment": "Réponds de 1 à 10 en commentaire",
+   "rdv": "Le prochain look vendredi à 20 h",
+   "credit": "Look : via gtafits.com"
+  }
+ ]
+}

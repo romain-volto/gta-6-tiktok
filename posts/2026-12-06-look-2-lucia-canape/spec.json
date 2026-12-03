@@ -1,0 +1,97 @@
+{
+ "sujet": "Look 2 de Lucia (série Looks de Lucia, demandé par Romain le 3/12 à 11 h 14 : « Planifie les posts look »). Photo et liste déposées par Romain dans looks/a-faire/look-canape (IMG_4892 à 4894), liste de gtafits.com. 2e source (meowdb.com, 3/12) : bottes SN Knee High daim noir 1 720 $ chez Callus, boucles d'oreilles Drop diamant 779 $ chez Nola, mini-jupe plissée noire 45 $ chez MID. Seulement gtafits : chemise crème 65 $ (Slinger), lunettes 35 $ (Flip Flop House), coiffure 175 $. Créateur du look à demander à Romain.",
+ "slides": [
+  {
+   "type": "look_photo",
+   "serie": "Looks de Lucia · GTA 6",
+   "image": "img/photo.jpg",
+   "look": "Look 2",
+   "price": [
+    "Le look complet",
+    "2 819 $"
+   ],
+   "note": "Bottes : 1 720 $",
+   "tags": [
+    {
+     "x": 347,
+     "y": 1106,
+     "name": "Chemise",
+     "price": "65 $",
+     "side": "left",
+     "dist": 70,
+     "rot": -3
+    },
+    {
+     "x": 253,
+     "y": 1294,
+     "name": "Jupe",
+     "price": "45 $",
+     "side": "right",
+     "dist": 70,
+     "rot": 2
+    }
+   ],
+   "credit": "gtafits.com",
+   "hint": "Les pièces et les prix →"
+  },
+  {
+   "type": "look_pieces",
+   "serie": "Looks de Lucia · GTA 6",
+   "bg": "img/photo.jpg",
+   "title": "Look 2 · les pièces",
+   "sub": "Look : via gtafits.com",
+   "items": [
+    {
+     "img": "img/pieces/bottes.png",
+     "name": "Bottes hautes en daim noir",
+     "store": "Callus",
+     "price": "1 720 $"
+    },
+    {
+     "img": "img/pieces/boucles.png",
+     "name": "Boucles d'oreilles diamant",
+     "store": "Nola",
+     "price": "779 $"
+    },
+    {
+     "img": "img/pieces/coiffure.png",
+     "name": "Queue de cheval haute à tresses",
+     "store": "Salons (Au Courant, Clip & Fade...)",
+     "price": "175 $"
+    },
+    {
+     "img": "img/pieces/chemise.png",
+     "name": "Chemise crème",
+     "store": "Slinger",
+     "price": "65 $"
+    },
+    {
+     "img": "img/pieces/jupe.png",
+     "name": "Mini-jupe plissée noire",
+     "store": "MID",
+     "price": "45 $"
+    },
+    {
+     "img": "img/pieces/lunettes.png",
+     "name": "Lunettes œil-de-chat noires",
+     "store": "Flip Flop House",
+     "price": "35 $"
+    }
+   ],
+   "total": [
+    "Total",
+    "2 819 $"
+   ],
+   "total_top": 1378
+  },
+  {
+   "type": "look_fin",
+   "serie": "Looks de Lucia · GTA 6",
+   "bg": "img/photo.jpg",
+   "title": "Tu notes ce look<br><g>combien</g> ?",
+   "comment": "Réponds de 1 à 10 en commentaire",
+   "rdv": "Look 3 mardi à 20 h",
+   "credit": "Look : via gtafits.com"
+  }
+ ]
+}
