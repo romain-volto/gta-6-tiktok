@@ -1,0 +1,95 @@
+{
+ "sujet": "Retourne chez Jason, partie 3 : la voiture de Jason (fiche mémo, demandée par Romain le 3/12 à 7 h 58 pour le jour même). Vérifié le 3/12 : Ganado de Jason dans le garage McClane, East Hamlet, près de Palmetto Avenue, à côté de l'Ammu-Nation Big Shots (VICE, Fandomwire, gta6.house, KeenGamer, gtaguide.fr) ; au bout d'une ruelle entre des entrepôts (KeenGamer, gtaguide.fr) ; garage de Brian (Sportskeeda, thegameswiki) ; seulement après la fin de l'histoire, chapitre 5 (VICE, gta6.house, KeenGamer, gtaguide.fr) ; modifs du chapitre 1 gardées (Sportskeeda, thegameswiki, gtaguide.fr) ; garage gratuit ajouté à tes propriétés (Fandomwire, Sportskeeda, gta6.house, thegameswiki, gtaguide.fr) ; pistolet en or de Brian (Fandomwire, gta6.house ; année 1922 ou 1992 selon les sites, donc pas d'année) au fond, dans le petit bureau (Sportskeeda, KeenGamer, thegameswiki, gtaguide.fr) ; seulement si l'accord de Méndez a été refusé dans la finale (thegameswiki, gtaguide.fr ; non mentionné ailleurs) ; disparaît au début du chapitre 2 (gtaguide.fr, gmtreks). Non retenu (une seule source) : y aller avec Jason.",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · East Hamlet",
+   "sub": "Après la fin de l'histoire",
+   "hud": {
+    "plus": "+ GARAGE",
+    "amount": "$0"
+   },
+   "chip": "Retourne chez Jason",
+   "badge": "Partie 3",
+   "title": "Sa voiture<br><g>t'attend</g>",
+   "title_size": 140,
+   "memo": {
+    "points": [
+     "Va à <b>East Hamlet</b>, à côté du <b>Big Shots</b>",
+     "Au bout de la ruelle : le <b>garage McClane</b>",
+     "La <b>Ganado</b> de Jason, avec tes modifs",
+     "Garage <b>gratuit</b> + le <b>pistolet en or</b>"
+    ],
+    "warn": {
+     "title": "Pas avant la fin",
+     "text": "Rideau fermé jusqu'à la fin du chapitre 5."
+    }
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 1/2 · Après le chapitre 5",
+   "title": "Trouve le <g>garage</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Va à <b>East Hamlet</b>, près de <b>Palmetto Avenue</b>, juste à côté de l'Ammu-Nation <b>Big Shots</b>."
+    },
+    {
+     "icon": "map",
+     "text": "Prends la <b>ruelle entre les entrepôts</b> : au bout, c'est le garage McClane, le <b>garage de Brian</b>."
+    },
+    {
+     "icon": "key",
+     "text": "Ouvre le <b>rideau</b> : la Ganado est dedans, et le garage devient <b>à toi, gratuitement</b>."
+    }
+   ],
+   "next": "CE QUE TU RÉCUPÈRES EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Récompenses",
+   "step": "Étape 2/2 · Dans le garage",
+   "title": "Ne repars <g>pas</g> sans ça",
+   "points": [
+    {
+     "icon": "car",
+     "text": "La <b>Ganado</b> est intacte : peinture et <b>modifs du chapitre 1</b> comprises. Elle revient dans <b>tes véhicules</b>."
+    },
+    {
+     "icon": "star",
+     "text": "Passe la porte <b>au fond du garage</b> : le <b>pistolet en or de Brian</b> t'attend dans le petit bureau."
+    }
+   ],
+   "next": "LA CONDITION CACHÉE EN SLIDE 4 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Attention",
+   "step": "Spoiler de la fin",
+   "title": "La condition <g>cachée</g>",
+   "points": [
+    {
+     "icon": "flame",
+     "text": "Elle disparaît <b>au début du chapitre 2</b> : c'est pour ça que tout le monde la croit perdue."
+    },
+    {
+     "icon": "lock",
+     "text": "Le rideau reste <b>fermé</b> tant que l'histoire n'est pas finie. Inutile d'y aller avant."
+    },
+    {
+     "icon": "eye",
+     "text": "D'après les guides, elle n'est là que si tu as <b>refusé l'accord de Méndez</b> dans la finale."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tu l'avais <g>tunée</g> ?",
+   "comment": "Réponds oui ou non : tu avais modifié la Ganado au chapitre 1 ?",
+   "share": "Envoie-le à ton pote qui pleure encore la Ganado",
+   "rdv": "Ce soir à 20 h : montre-nous ta caisse"
+  }
+ ]
+}
