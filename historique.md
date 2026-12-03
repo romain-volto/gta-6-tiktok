@@ -91,6 +91,13 @@ Les tâches du matin suivent ce planning (sauf grosse actu de Rockstar). « prê
 - Abonnés : 54 % de femmes, 46 % d'hommes ; 25-34 ans 38,8 %, 35-44 ans 27,4 %, 45-54 ans 17,7 %, 18-24 ans 11,3 % ; France 58 %, Belgique 6,8 %. Pics des abonnés : 1/12 à 20 h, 30/11 à 18 h.
 - Lecture : les mèmes de la vraie vie et les avis (déception, Lucia) font la portée ; les tutos en partie 2 font peu. Les femmes s'abonnent plus que les hommes qui regardent : les sujets Lucia, couple et look convertissent.
 
+- Abonnés gagnés par post (captures du 3/12, veille/2026-12-03-studio-13 à 16) :
+  - Fiche mémo « Retourne chez Jason +5 000 $ » (22/11 à 22 h 15, 2 slides : la fiche + « Abonne-toi ») : 15,4 K vues, 294 enregistrements, 50 partages, **31 abonnés = 2 pour 1 000 vues**.
+  - Tendance Lucia « Je déteste… J'aime Lucia » (30/11, 6 slides) : 61,5 K vues, 1 512 j'aime, 155 enregistrements, **35 abonnés = 0,6 pour 1 000 vues** ; la plupart quittent après 2 photos (4,2 / 6 vues en moyenne).
+  - Mème salle de muscu (1/12, 1 photo) : 95,6 K vues, **13 abonnés = 0,14 pour 1 000 vues**.
+  - Mème Delores (29/11, 1 photo) : 67,7 K vues, **9 abonnés = 0,13 pour 1 000 vues**.
+  - Lecture : les mèmes font la portée mais presque pas d'abonnés ; la fiche mémo utile (tout sur la slide 1, puis une slide « Abonne-toi ») convertit 15 fois mieux par vue ; Lucia est entre les deux. Les gens décrochent après 2 slides : l'essentiel doit être sur les 2 premières.
+
 ## Idées prioritaires (mises à jour le 27/11, à traiter avant les idées du jour)
 Une idée par créneau. Mot-clé exact dans le titre et le début de la description. Barrer l'idée (~~texte~~) une fois postée.
 **Depuis le 2/12, le plan de référence des sujets est sujets.md (à lire en premier, à mettre à jour quand un sujet est posté). Les dates du 3/12 et du 4/12 plus bas sont dépassées : le 3/12 à 10 h, c'est la carte des coffres ; le 4/12 à 10 h, « GTA 6 Online : vrai ou rumeur ? ».**
