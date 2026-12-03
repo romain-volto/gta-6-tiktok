@@ -16,7 +16,7 @@ Règles qui valent pour tous les sujets :
 | Jeu. 3/12 | 10 h | Secret n°2 : la carte des codes de coffre | programmé |
 | Jeu. 3/12 | 12 h | Mème « Selon ton premier GTA » | programmé |
 | Jeu. 3/12 | 20 h | Défi garage (montre ta caisse), décalé de 18 h à 20 h le 3/12 | programmé |
-| Ven. 4/12 | 10 h | Secret n°3 : « GTA 6 Online : ce qui a fuité » (liste à cocher) | PRÉPARÉ le 3/12 (posts/2026-12-04-secret-3-online-fuite), brouillon Metricool 452336101 (avant 452318846, 452308973 et 452303460), 7 slides, couverture « La police pourra attaquer ta maison », en attente du « oui » : la tâche du matin ne le refait pas |
+| Ven. 4/12 | 10 h | Secret n°3 : « GTA 6 Online : ce qui a fuité » (liste à cocher) | PRÉPARÉ le 3/12 (posts/2026-12-04-secret-3-online-fuite), PROGRAMMÉ (« oui » de Romain le 3/12 à 11 h 49), id Metricool 452342797, 7 slides, couverture « La police pourra attaquer ta maison » : la tâche du matin ne le refait pas |
 | Ven. 4/12 | 12 h | Mème « pas de mode première personne » | programmé |
 | Sam. 5/12 | 10 h | Secret n°4 : les 5 véhicules pour enchaîner les braquages | programmé |
 | Sam. 5/12 | 12 h | Mème Homer et Bart « La première mission » | programmé |
