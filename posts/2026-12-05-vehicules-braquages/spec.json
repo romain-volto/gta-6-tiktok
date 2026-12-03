@@ -1,5 +1,5 @@
 {
- "sujet": "Secret GTA 6 n°4 : les 5 meilleurs véhicules pour enchaîner les braquages (demandé par Romain le 3/12 à 7 h 12). Classement par rôle, pas par vitesse. Vérifié le 3/12 : Waink, alarmes et traceurs GPS des voitures de luxe (allthings.how, mmogah) ; vieille caisse qu'on abandonne (iggm) ; bateau et mangroves (iggm, mmogah, nerdschalk mission Home Sweet Home) ; Pegassi Vitello 8,2/10 en tenue de route sur asphalte (Dexerto, ssegold), villa de Flamingo Parkway à Waning Sands avec traceur avancé (Insider Gaming, Beebom, itemlevel) ; Maibatsu Sanchez 7,7/10 hors route (Dexerto, meowdb), location 250 $ chez Rooster's Rentals au Thrillbilly Mud Club (NerdsChalk, rankedboost), ligne de vue (fandomwire, roonby) ; van Burrito après avoir brûlé la Schafter dans un parking (gta.wiki, allthings.how, beebom) ; la police cherche la voiture du braquage (notebookcheck, beebom, roonby) ; masque et tenue de rechange (fandomwire) ; changement de voiture dans un parking à étages (games.gg) ; chaleur liée au quartier (notebookcheck).",
+ "sujet": "Secret GTA 6 n°4 : les 5 meilleurs véhicules pour enchaîner les braquages (demandé par Romain le 3/12 à 7 h 12). Mis à jour le 3/12 avec la vidéo d'un ami de Romain (veille/2026-12-03-video-vehicules-braquages.md) : Charred Toros (sans traceur, La Perle Trap House, chapitre 1, sans Key Cloner : ofzenandcomputing, theclick, timesaver, rosenberryrooms) à la place de la voiture jetable, Burnished Alvino (moto la plus rapide, 7,6, garage de Starfish Island : Insider Gaming, Dexerto, skycoach) à la place de la Pegassi Vitello. Classement par rôle, pas par vitesse. Vérifié le 3/12 : Waink, alarmes et traceurs GPS des voitures de luxe (allthings.how, mmogah) ; vieille caisse qu'on abandonne (iggm) ; bateau et mangroves (iggm, mmogah, nerdschalk mission Home Sweet Home) ; Pegassi Vitello 8,2/10 en tenue de route sur asphalte (Dexerto, ssegold), villa de Flamingo Parkway à Waning Sands avec traceur avancé (Insider Gaming, Beebom, itemlevel) ; Maibatsu Sanchez 7,7/10 hors route (Dexerto, meowdb), location 250 $ chez Rooster's Rentals au Thrillbilly Mud Club (NerdsChalk, rankedboost), ligne de vue (fandomwire, roonby) ; van Burrito après avoir brûlé la Schafter dans un parking (gta.wiki, allthings.how, beebom) ; la police cherche la voiture du braquage (notebookcheck, beebom, roonby) ; masque et tenue de rechange (fandomwire) ; changement de voiture dans un parking à étages (games.gg) ; chaleur liée au quartier (notebookcheck).",
  "slides": [
   {
    "type": "hook",
@@ -16,20 +16,20 @@
   {
    "type": "steps",
    "tag": "N°5",
-   "step": "La voiture jetable",
-   "title": "Sans <g>traceur</g>",
+   "step": "Gratuite et sans traceur",
+   "title": "La <g>Charred Toros</g>",
    "points": [
     {
-     "icon": "eye",
-     "text": "Scanne-la avec l'appli <b>Waink</b> avant de la voler : alarme, <b>traceur</b>, valeur."
+     "icon": "pin",
+     "text": "Le SUV jaune et noir dans la cour du <b>Trap House de La Perle</b> (NW 10th Avenue)."
     },
     {
      "icon": "lock",
-     "text": "Les voitures de luxe ont un <b>traceur GPS</b> qui donne ta position à la police."
+     "text": "<b>Pas de traceur</b>, pas besoin de Key Cloner : dispo dès le <b>chapitre 1</b>."
     },
     {
-     "icon": "car",
-     "text": "Une vieille caisse sans traceur : si ça tourne mal, tu la lâches et tu en prends une autre."
+     "icon": "eye",
+     "text": "Pour les autres voitures, scanne avec <b>Waink</b> : alarme, traceur, valeur."
     }
    ]
   },
@@ -53,20 +53,20 @@
    "type": "steps",
    "tag": "N°3",
    "step": "Pour aller vite",
-   "title": "La <g>Pegassi Vitello</g>",
+   "title": "La <g>Burnished Alvino</g>",
    "points": [
     {
      "icon": "star",
-     "text": "La meilleure tenue de route sur asphalte des voitures : <b>8,2/10</b> dans le carnet du jeu."
+     "text": "La <b>moto la plus rapide</b> du jeu : <b>7,6/10</b> en vitesse."
     },
     {
      "icon": "pin",
-     "text": "Dans le garage d'une villa sur <b>Flamingo Parkway</b>, à Waning Sands (Key Cloner)."
+     "text": "Rangée dans un garage sur <b>Starfish Island</b>. Attention à la sécurité de la villa."
     }
    ],
    "warn": {
-    "title": "Traceur avancé",
-    "text": "Roule vite dès le vol pour le semer."
+    "title": "Pas de coffre",
+    "text": "Prévois ta tenue de rechange ailleurs."
    }
   },
   {
