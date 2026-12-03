@@ -234,3 +234,7 @@ Chaque format fait monter un chiffre différent. Mesures relevées sur TikTok ap
 - Les galères de joueur : stockage plein le jour J, 5 étoiles pour un klaxon, la voiture tunée crashée en sortant du garage.
 - Les clips absurdes du jeu (PNJ, portière ouverte sur un cycliste, accidents qui finissent en figure).
 - À éviter : « We got X before GTA 6 » (mort depuis la sortie), le débat « woke » autour de Lucia, les vraies personnes et les polémiques.
+
+## Couverture photo (3/12, demandée par Romain : « hyper attirante dès le premier coup d'œil »)
+Recette tirée de nos meilleurs posts : les plus vus (mème muscu 95,6 K, Delores 67,7 K, tendance Lucia 61,5 K) ont une vraie capture du jeu en grand sur la 1re image ; celui qui fait le plus s'abonner (fiche « Retourne chez Jason +5 000 $ », 2 abonnés pour 1 000 vues, 294 enregistrements) montre le gain en gros et a « Abonne-toi » en slide 2.
+Donc, pour une astuce avec une capture : slide 1 en type "cover" de hud.py (capture bord à bord, cercle sur l'objet, titre de 2 lignes lisible en une demi-seconde, gains façon jeu, badge de série), fiche mémo en slide 2 avec « Abonne-toi » dans la pastille, le détail ensuite.

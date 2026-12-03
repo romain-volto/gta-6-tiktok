@@ -14,4 +14,4 @@ Info de la capture : la voiture de Jason existe toujours. VRAI, avec des conditi
 
 Post : posts/2026-12-03-voiture-jason-partie-3 (3/12 à 12 h).
 
-Captures de Romain (3/12, 8 h 07) : veille/2026-12-03-capture-voiture-jason-*.jpeg (IMG_4842 garage avec la Ganado et le panneau McClane Ventilation, IMG_4843 bureau et pistolet, IMG_4844 carte de Hamlet, IMG_4845 rideau du garage). Source à demander pour le crédit.
+Captures de Romain (3/12, 8 h 07) : veille/2026-12-03-capture-voiture-jason-*.jpeg (IMG_4842 garage avec la Ganado et le panneau McClane Ventilation, IMG_4843 bureau et pistolet, IMG_4844 carte de Hamlet, IMG_4845 rideau du garage). Captures faites par Romain lui-même (3/12, 8 h 34) : pas de crédit.
