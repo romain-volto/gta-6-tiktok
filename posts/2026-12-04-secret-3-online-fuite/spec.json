@@ -1,5 +1,5 @@
 {
- "sujet": "Secret GTA 6 n°3 (4/12 à 10 h) : GTA 6 Online, ce qui a fuité. Contenu repris du carrousel envoyé par Romain le 3/12 (« c'est moi qui ai fait », « change de présentation »), refait dans notre style avec sa capture IMG_4895 ; filigranes de l'autre compte non effacés (images non utilisées). Vérifié le 3/12 (bo3.gg, theoptimist.news, cosmicbook.news, gta6track.com, egw.news, mmoexp) : liste publiée sur X par un compte anonyme, tirée d'une version de travail d'environ un an et demi ; Rockstar n'a rien confirmé. Date : 2027 selon le PDG de Twitch à Bloomberg (historique.md, 2/12). GTA Online actuel : rang max 8 000.",
+ "sujet": "Secret GTA 6 n°3 (4/12 à 10 h) : GTA 6 Online, ce qui a fuité. Contenu repris du carrousel envoyé par Romain le 3/12 (« c'est moi qui ai fait », « change de présentation »), refait dans notre style avec sa capture IMG_4895 ; filigranes de l'autre compte non effacés (images non utilisées). Vérifié le 3/12 (bo3.gg, theoptimist.news, cosmicbook.news, gta6track.com, egw.news, mmoexp) : liste publiée sur X par un compte anonyme, tirée d'une version de travail d'environ un an et demi ; Rockstar n'a rien confirmé. Date : 2027 selon le PDG de Twitch à Bloomberg (historique.md, 2/12). GTA Online actuel : rang max 8 000. 3/12 à 11 h 25 : Romain envoie les images sans filigrane (rognées par lui, il dit que buffermoments est un de ses comptes) : couverture = le chien (animaux), slides détail avec taxi, véhicules, descente de police. Pas utilisé : l'illustration officielle de Jason et Lucia, la photo réelle des motards, l'encart Red Dead.",
  "slides": [
   {
    "type": "cover",
@@ -9,7 +9,7 @@
     "GTA 6 Online :",
     "ce qui a <g>fuité</g>"
    ],
-   "image": "img/couverture.jpg",
+   "image": "img/couverture-animaux.jpg",
    "image_top": 520,
    "image_height": 700,
    "photo_tag": "Rien de confirmé par Rockstar",
@@ -46,6 +46,60 @@
    ],
    "faits": 0,
    "note": "RUMEUR"
+  },
+  {
+   "type": "steps",
+   "tag": "Rumeur",
+   "step": "Gagner sa vie",
+   "title": "Des métiers <g>normaux</g>",
+   "image": "img/taxi.jpg",
+   "image_height": 460,
+   "points": [
+    {
+     "icon": "star",
+     "text": "<b>Taxi</b>, <b>guichetier</b> de banque, <b>fast-food</b> : des petits jobs qui rapportent <b>argent et XP</b>."
+    },
+    {
+     "icon": "flame",
+     "text": "Niveau max <b>250</b>. Dans GTA Online aujourd'hui, on peut monter jusqu'à <b>8 000</b>."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Rumeur",
+   "step": "Ce que tu possèdes",
+   "title": "Ta base sur <g>roues</g>",
+   "image": "img/vehicules.jpg",
+   "image_height": 460,
+   "points": [
+    {
+     "icon": "car",
+     "text": "Un <b>camping-car</b> où vivre, qui sert de <b>base mobile</b>. Les bateaux aussi."
+    },
+    {
+     "icon": "key",
+     "text": "<b>Bateaux, hélicos et avions</b> à acheter et à modifier, pas seulement les voitures."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Rumeur",
+   "step": "Le danger",
+   "title": "Jamais en <g>sécurité</g>",
+   "image": "img/raid.jpg",
+   "image_height": 460,
+   "points": [
+    {
+     "icon": "lock",
+     "text": "Ta maison peut être <b>attaquée</b> par les autres joueurs et par la <b>police</b>, selon ton activité criminelle."
+    },
+    {
+     "icon": "eye",
+     "text": "Mode <b>Chasse 1 contre 1</b> : l'un a une arme et la <b>vision nocturne</b>, l'autre doit survivre sans arme."
+    }
+   ]
   },
   {
    "type": "steps",
