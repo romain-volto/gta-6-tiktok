@@ -241,7 +241,7 @@ def body(s, base, n, total):
                         f'box-shadow:0 10px 0 #2A0B4D,0 0 40px {GLOW}">{s["badge"]}</div>')
             out += pill(s.get("pill"), 1410) if top + h <= 1390 else ""
         elif s.get("memo"):
-            pass
+            out += pill(s.get("pill"), 1420)  # pastille sous la fiche mémo (ex. « LA CARTE EN SLIDE 2 → »)
         elif s.get("bignum"):
             bn = s["bignum"]
             out += (f'<div class="content" style="top:800px;display:flex;align-items:center;justify-content:center;gap:34px">'
