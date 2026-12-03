@@ -1,0 +1,78 @@
+{
+ "sujet": "Secret GTA 6 n°3 (4/12 à 10 h) : GTA 6 Online, ce qui a fuité. Contenu repris du carrousel envoyé par Romain le 3/12 (« c'est moi qui ai fait », « change de présentation »), refait dans notre style avec sa capture IMG_4895 ; filigranes de l'autre compte non effacés (images non utilisées). Vérifié le 3/12 (bo3.gg, theoptimist.news, cosmicbook.news, gta6track.com, egw.news, mmoexp) : liste publiée sur X par un compte anonyme, tirée d'une version de travail d'environ un an et demi ; Rockstar n'a rien confirmé. Date : 2027 selon le PDG de Twitch à Bloomberg (historique.md, 2/12). GTA Online actuel : rang max 8 000.",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "Secret GTA 6 n°3",
+   "badge": "Rumeur",
+   "title_lines": [
+    "GTA 6 Online :",
+    "ce qui a <g>fuité</g>"
+   ],
+   "image": "img/couverture.jpg",
+   "image_top": 520,
+   "image_height": 700,
+   "photo_tag": "Rien de confirmé par Rockstar",
+   "rewards": [
+    "8 infos",
+    "à cocher"
+   ],
+   "pill": "LA LISTE À COCHER EN SLIDE 2 →"
+  },
+  {
+   "type": "meme",
+   "variant": "objectif",
+   "setup": "Enregistre et coche quand Rockstar confirme",
+   "label": "Fuite · ta vie en ligne",
+   "objectifs": [
+    "Des métiers normaux pour l'argent et l'XP",
+    "Vivre dans un camping-car qui sert de base mobile",
+    "Posséder et modifier bateaux, hélicos et avions",
+    "Un animal de compagnie qui te suit"
+   ],
+   "faits": 0,
+   "note": "RUMEUR"
+  },
+  {
+   "type": "meme",
+   "variant": "objectif",
+   "setup": "La suite de la liste",
+   "label": "Fuite · le danger",
+   "objectifs": [
+    "Ta maison attaquée par les joueurs et la police",
+    "Mode Chasse 1 contre 1 avec vision nocturne",
+    "Niveau max 250 (8 000 dans GTA Online)",
+    "Une date de sortie officielle"
+   ],
+   "faits": 0,
+   "note": "RUMEUR"
+  },
+  {
+   "type": "steps",
+   "tag": "Et la date ?",
+   "step": "Ce qu'on sait vraiment",
+   "title": "Aucune <g>date</g>",
+   "points": [
+    {
+     "icon": "lock",
+     "text": "Rockstar n'a <b>rien annoncé</b> : ni le mode en ligne, ni sa date, ni cette fuite."
+    },
+    {
+     "icon": "star",
+     "text": "Le PDG de Twitch a dit à <b>Bloomberg</b> que le multijoueur arrive en <b>2027</b>."
+    },
+    {
+     "icon": "eye",
+     "text": "La liste vient d'un <b>compte anonyme</b> sur X, tirée d'une version de travail d'il y a <b>un an et demi</b>."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tu veux quoi <g>en premier</g> ?",
+   "comment": "Dis en commentaire le point que tu veux le plus",
+   "share": "Envoie-le à ton pote qui attend GTA 6 Online",
+   "rdv": "Le secret n°4 samedi à 10 h"
+  }
+ ]
+}
