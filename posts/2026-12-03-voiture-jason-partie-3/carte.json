@@ -1,0 +1,56 @@
+{
+ "src": "veille/2026-12-03-capture-voiture-jason-carte-armurier-IMG_4847.jpeg",
+ "out": "img/carte-garage.jpg",
+ "crop": [
+  400,
+  225,
+  920,
+  480
+ ],
+ "overlays": [
+  {
+   "x": 636,
+   "y": 342,
+   "w": 46,
+   "h": 46,
+   "text": "",
+   "bg": "transparent",
+   "radius": 0,
+   "style": "border:4px solid #FF3D8B;border-radius:50%;box-shadow:0 0 14px #FF3D8B,inset 0 0 8px #FF3D8B"
+  },
+  {
+   "x": 666,
+   "y": 332,
+   "w": 28,
+   "h": 28,
+   "text": "",
+   "bg": "transparent",
+   "radius": 0,
+   "style": "border:3px solid #FFC15E;border-radius:50%"
+  },
+  {
+   "x": 698,
+   "y": 330,
+   "w": 104,
+   "h": 26,
+   "text": "ARMURIER",
+   "size": 15,
+   "bg": "rgba(26,8,52,.88)",
+   "color": "#FFC15E",
+   "radius": 8,
+   "style": "letter-spacing:1px;padding:0 6px"
+  },
+  {
+   "x": 684,
+   "y": 374,
+   "w": 196,
+   "h": 30,
+   "text": "GARAGE McCLANE",
+   "size": 16,
+   "bg": "linear-gradient(90deg,#FFC15E,#FF3D8B)",
+   "color": "#fff",
+   "radius": 8,
+   "style": "letter-spacing:1px;padding:0 6px;box-shadow:0 0 12px rgba(255,61,139,.6);white-space:nowrap"
+  }
+ ]
+}
