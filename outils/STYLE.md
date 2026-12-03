@@ -21,11 +21,11 @@ Document complet pour Romain (plan, chiffres, routine) : https://claude.ai/artif
 - **Constat** (semaine du 19 au 25/11) : 45 300 vues, mais 168 visites du profil (0,4 % des vues) et 27 abonnés (16 % des visiteurs). TikTok montre déjà les posts : la priorité est de transformer les vues en abonnés.
 - **Objectifs** : 1 % des vues vers le profil, 25 % des visiteurs abonnés, 100 abonnés par semaine, 10 % des vues par la recherche (4,5 % au départ).
 - **Paliers** : 1 000 abonnés (lives), 10 000 abonnés (récompenses créateurs, seulement pour les vidéos de plus d'1 minute, et playlists), puis dépasser le compte gta6alerte (102 300 abonnés le 27/11).
-- **Les vidéos** font environ 5 fois plus de vues que les carrousels (étude Metricool 2026) ; les deux meilleures vidéos du compte ont fait 6 140 et 4 763 vues. D'où 4 vidéos de Romain par semaine à 18 h.
+- **Les vidéos** font environ 5 fois plus de vues que les carrousels (étude Metricool 2026) ; les deux meilleures vidéos du compte ont fait 6 140 et 4 763 vues. D'où 4 vidéos de Romain par semaine à 20 h.
 
 **Semaine type** (heure de Paris). Une idée prioritaire datée de historique.md ou une grosse actu (annonce de Rockstar, mise à jour du jeu, à poster dans les 24 h) passe avant.
 
-| Jour | 10 h | 12 h | 18 h |
+| Jour | 10 h | 12 h | 20 h |
 |---|---|---|---|
 | Lundi | astuce | mème | vidéo de Romain |
 | Mardi | astuce | mème | « Ce que tu ne savais pas » (format 3) |
@@ -36,19 +36,19 @@ Document complet pour Romain (plan, chiffres, routine) : https://claude.ai/artif
 | Dimanche | récap : fiche mémo des meilleures astuces de la semaine | mème | vidéo de Romain |
 
 **Jours de vidéo (lundi, mercredi, vendredi, dimanche)**
-- **Pause depuis le 1/12** (Romain : « Je ne mets pas de vidéo pour l'instant, dans tous les cas ») : tant qu'il ne dit pas le contraire, le carrousel de 18 h de ces jours-là part en publication automatique comme un jour normal, sans brief « Clip à filmer » la veille ni bloc « Ta vidéo de 18 h ». Voir historique.md.
-- On prépare quand même un carrousel de 18 h en brouillon (format 2, 3, 4 ou 6, pas le même que la veille). Si historique.md contient un carrousel au statut « en réserve », on le reprend au lieu d'en créer un nouveau (nouvelle date avec updateScheduledPost).
-- Romain répond « oui » : le carrousel part à 18 h. Il répond « oui, vidéo » : il poste sa vidéo lui-même à 18 h, le carrousel reste en brouillon et passe au statut « en réserve » dans historique.md, pour le prochain 18 h en carrousel.
+- **Pause depuis le 1/12** (Romain : « Je ne mets pas de vidéo pour l'instant, dans tous les cas ») : tant qu'il ne dit pas le contraire, le carrousel de 20 h de ces jours-là part en publication automatique comme un jour normal, sans brief « Clip à filmer » la veille ni bloc « Ta vidéo de 20 h ». Voir historique.md.
+- On prépare quand même un carrousel de 20 h en brouillon (format 2, 3, 4 ou 6, pas le même que la veille). Si historique.md contient un carrousel au statut « en réserve », on le reprend au lieu d'en créer un nouveau (nouvelle date avec updateScheduledPost).
+- Romain répond « oui » : le carrousel part à 20 h. Il répond « oui, vidéo » : il poste sa vidéo lui-même à 20 h, le carrousel reste en brouillon et passe au statut « en réserve » dans historique.md, pour le prochain 20 h en carrousel.
 - Le message du matin redonne pour la vidéo : titre, description et hashtags prêts à copier (règles de « Référencement »), son conseillé et commentaire à épingler. Les carrousels et mèmes, eux, partent tout seuls (publication automatique).
 
 **Clip à filmer** (la veille d'un jour de vidéo : dimanche, mardi, jeudi, samedi)
-- Le message du matin donne le clip à filmer pour le lendemain 18 h. Sujet : en priorité la version vidéo d'un post qui a marché, ou la première idée non barrée de « Clips à filmer » dans historique.md, ou l'astuce du jour.
+- Le message du matin donne le clip à filmer pour le lendemain 20 h. Sujet : en priorité la version vidéo d'un post qui a marché, ou la première idée non barrée de « Clips à filmer » dans historique.md, ou l'astuce du jour.
 - Le brief : ce qu'il faut montrer, plan par plan, en 15 à 30 secondes ; le texte à écrire à l'écran dès la 1re seconde (le mot-clé, comme une slide 1) ; la chute ou la récompense à la fin.
 - Capture : radio du jeu coupée, appui long sur le bouton Partager de la manette Xbox pour garder les dernières secondes de jeu, puis l'appli Xbox sur le téléphone pour récupérer le clip, montage rapide dans CapCut.
 - Jamais de sujet non vérifié : mêmes règles que les carrousels (deux sources, « selon les joueurs »).
 
 **Transformer les vues en abonnés**
-- Chaque carrousel finit par le champ `rdv` de la slide `cta` : le rendez-vous de la suite quand il y en a une (« Partie 2 demain à 18 h »), sinon « Une astuce GTA 6 chaque jour à 10 h ».
+- Chaque carrousel finit par le champ `rdv` de la slide `cta` : le rendez-vous de la suite quand il y en a une (« Partie 2 demain à 20 h »), sinon « Une astuce GTA 6 chaque jour à 10 h ».
 - Pour chaque post (vidéo comprise), le message du matin propose un commentaire à épingler : le rendez-vous de la suite, ou une question qui lance le débat. Romain le poste et l'épingle.
 - Séries numérotées avec le badge « Partie N » sur la miniature (déjà dans « Miniature »).
 
@@ -77,7 +77,7 @@ Le logo du compte est profil/logo-f.jpg (outils/profil.py, version F : cases en 
 
 Constat (TikTok Studio, 23-29/11) : 81,5 K vues, 1,3 K visites du profil (1,6 %), +32 abonnés (environ 2,5 % des visiteurs). 93 % des vues viennent du « Pour toi » : des inconnus. « Abonne-toi pour d'autres astuces » ne donne aucune raison de revenir. Règles :
 
-1. **Une promesse précise à la fin de chaque post**, sur la slide `cta` (champ `rdv`) et à la fin de la description : le prochain post nommé, avec le jour et l'heure. Exemples : « Le secret n°13 demain à 10 h », « Partie 2 demain à 15 h », « Le podium des caisses lundi à 18 h ». Toujours un post réellement prévu dans historique.md, jamais une promesse en l'air.
+1. **Une promesse précise à la fin de chaque post**, sur la slide `cta` (champ `rdv`) et à la fin de la description : le prochain post nommé, avec le jour et l'heure. Exemples : « Le secret n°13 demain à 10 h », « Partie 2 demain à 15 h », « Le podium des caisses lundi à 20 h ». Toujours un post réellement prévu dans historique.md, jamais une promesse en l'air.
 2. **Série numérotée pour l'astuce de 10 h** : « Secret GTA 6 n°X ». Numéro dans le `chip` de la couverture (« SECRET N°X ») et au début de la description (« Secret GTA 6 n°X : … »). Le n°1 est le post du 2/12 à 10 h ; on suit le numéro dans historique.md (colonne sujet : « Secret n°X »). Le récap du dimanche n'a pas de numéro, il reprend les numéros de la semaine.
 3. **Les mèmes renvoient vers une astuce** : une ligne dans la description (« Le vrai secret de … est épinglé sur mon profil » ou « Le secret n°X de demain 10 h parle de … ») et, si possible, le `rdv` de la dernière slide. Le mème fait venir les inconnus, l'astuce les fait rester.
 4. **Phrase type de fin de description** : « Le secret n°X arrive demain à 10 h : abonne-toi pour ne pas le rater. » ou « Partie 2 demain à 15 h : abonne-toi pour ne pas la rater. » Le mot « Enregistre » peut rester avant si le post est une fiche à garder.
@@ -110,8 +110,8 @@ Rendu : `python3 outils/hud.py posts/<dossier>/spec.json`, puis vérifier `/tmp/
 
 ## Publication (Metricool)
 
-- Heures : **10 h, 12 h et 18 h** (heure de Paris).
-- **Maximum 3 posts par jour au total**, séries comprises. Avant de créer les posts du jour, compter dans historique.md les posts déjà programmés ce jour-là (ex. une partie de série à 15 h) et ne créer que ce qui reste pour arriver à 3. Avec une série à 15 h : seulement 10 h et 18 h. Au-delà de 3 par jour, l'engagement par post baisse.
+- Heures : **10 h, 12 h et 20 h** (heure de Paris). Le post du soir est passé de 18 h à 20 h le 3/12 (Romain : « Oui décale ») : les stats TikTok Studio montrent un pic des spectateurs tous les jours entre 20 h et 21 h. Si un autre texte (ancienne consigne, historique) parle de 18 h pour le soir, c'est 20 h qui compte.
+- **Maximum 3 posts par jour au total**, séries comprises. Avant de créer les posts du jour, compter dans historique.md les posts déjà programmés ce jour-là (ex. une partie de série à 15 h) et ne créer que ce qui reste pour arriver à 3. Avec une série à 15 h : seulement 10 h et 20 h. Au-delà de 3 par jour, l'engagement par post baisse.
 - Images : liens publics `https://raw.githubusercontent.com/romain-volto/gta-6-tiktok/<sha du commit>/posts/<dossier>/slide-XX.jpg` (l'identifiant du commit plutôt que `medias`, pour éviter une ancienne version en cache).
 - Titre et description : suivre **obligatoirement** la section « Référencement » ci-dessous.
 - **Publication automatique** : `autoPublish` : true et `autoAddMusic` : true (la musique est ajoutée par TikTok). Redemandée par Romain le 27/11 : en publication manuelle, le post de 15 h n'est pas parti. Confidentialité : publique.
@@ -155,7 +155,7 @@ Ce qui compte pour TikTok en 2026, dans l'ordre : temps passé et taux de compl�
 **Slide finale**
 - `share` : une phrase qui pousse à envoyer le post à quelqu'un de précis (« Envoie-le à ton pote qui est encore à Key Lento »). C'est le signal le plus fort.
 - `comment` : une question facile ou qui divise (« Jason ou Lucia ? », « Tu l'avais trouvé ? Réponds oui ou non »), car les posts photo reçoivent beaucoup de commentaires.
-- `rdv` : toujours rempli, c'est la raison de s'abonner (« Partie 2 demain à 18 h », sinon « Une astuce GTA 6 chaque jour à 10 h »).
+- `rdv` : toujours rempli, c'est la raison de s'abonner (« Partie 2 demain à 20 h », sinon « Une astuce GTA 6 chaque jour à 10 h »).
 
 **Description**
 - La première ligne est visible avant « plus » : elle doit accrocher ET contenir le mot-clé dans les 50 premiers caractères.
@@ -180,7 +180,7 @@ Chaque format fait monter un chiffre différent. Mesures relevées sur TikTok ap
 6. Vice City contre le vrai Miami (commentaires) : « Devine lequel est le vrai ». Il faut des photos du vrai Miami envoyées par Romain dans banque/ ; sans elles, ne pas faire ce format.
 7. Fiche mémo (à tester sur les guides) : toutes les infos utiles lisibles sur la slide 1 (titre, récompense en gros, 3 ou 4 étapes numérotées, une alerte), puis 1 ou 2 slides de détail ou de photos. Rendu : slide hook avec le champ `memo` de hud.py (points + warn). C'est la forme du post « Retourne chez Jason +5 000 $ », le meilleur du compte (14 060 vues, 62 % des gens vont à la slide 2, 6,2 % des vues par la recherche). Titre et récompense doivent rester lisibles sur la grille du profil ; les étapes peuvent être plus petites. Comparer au bilan avec les guides classiques.
 8. L'avis des joueurs (commentaires et vues) : ce que les joueurs ressentent en ce moment, sans spoiler (« Ce qui déçoit dans GTA 6 » : 5 400 vues en moins de 3 h le 29/11, 26 j'aime, 10 commentaires). Une liste courte, le pire ou le meilleur annoncé sur la slide 1 (« Le pire en slide 7 »), une question qui divise à la fin. Leçon de la semaine du 23 au 29/11 : les trois posts qui ont explosé (Retourne chez Jason, le mème de Delores, Ce qui déçoit) parlent de ce que les joueurs vivent en ce moment dans leur partie, pas d'infos générales. Choisir les sujets avec ce filtre.
-- Rotation : suivre la « Semaine type » de la section « Stratégie » (10 h = guide ou idée prioritaire, le dimanche le récap en fiche mémo ; 12 h = mème ; 18 h = vidéo de Romain le lundi, mercredi, vendredi et dimanche, sinon format 3 le mardi, 4 le jeudi, 2 ou 6 le samedi). Le carrousel de secours des jours de vidéo n'est jamais le même format que la veille.
+- Rotation : suivre la « Semaine type » de la section « Stratégie » (10 h = guide ou idée prioritaire, le dimanche le récap en fiche mémo ; 12 h = mème ; 20 h = vidéo de Romain le lundi, mercredi, vendredi et dimanche, sinon format 3 le mardi, 4 le jeudi, 2 ou 6 le samedi). Le carrousel de secours des jours de vidéo n'est jamais le même format que la veille.
 - Photos d'un carrousel : uniquement les captures de banque/ qui correspondent au sujet (les regarder avec Read pour les reconnaître). S'il n'y en a pas, faire une version sans photo (hook icon ou bignum, steps, rows) ou choisir un autre format, et demander à Romain dans le message du matin les captures précises qui manquent pour les prochains sujets.
 - Fins du jeu : pas de gros spoiler sur la miniature ni dans le titre (Rockstar fait retirer les spoilers). Si le post parle de la fin, slide 1 « Spoilers » et rien de révélé avant la slide 2.
 - Dates à ne pas rater : 10/12 (GTA 6 a 8 nominations aux Game Awards, dont jeu de l'année ; cérémonie dans la nuit en France) et le 11/12 à 10 h pour les résultats ; 19/12, un mois de jeu (« 1 mois de GTA 6 : ce que tout le monde a raté »). Toute annonce de Rockstar ou mise à jour du jeu : un post dans les 24 h, à la place du format prévu.
