@@ -16,6 +16,10 @@ Types de slides (champ "type") :
             | memo {points [texte, 3 à 5], warn {title, text}} (fiche mémo : les étapes numérotées lisibles
             sur la miniature, placées juste sous le titre ; titre court conseillé, title_size 120 à 150).
             Puis pill (pastille en bas, ex. « L'ASTUCE EN 3 ÉTAPES → »).
+- "cover" : couverture photo (vraie capture du jeu bord à bord, fond = la même capture floutée). Champs : chip, badge,
+            title_lines [ligne 1, ligne 2] (title_size 112), image (recadrée au format 1080 x image_height, 700 par défaut),
+            image_top (520), photo_tag (étiquette en haut à gauche de la capture), ring {x, y, r, label} (cercle sur l'objet,
+            en px dans la capture affichée), rewards [« + GARAGE GRATUIT », ...] (gains façon jeu), pill.
 - "steps" : étape. Champs : tag (ex. MISSION), step (ex. ÉTAPE 1/3), title, image (facultatif, capture au-dessus des points,
             image_height 380 par défaut : alors 2 points max avec un warn), points [{icon, text}] (3 max conseillé,
             le dernier est mis en avant), warn {title, text} (facultatif), next (pastille du bas, facultatif).
@@ -208,7 +212,49 @@ def body(s, base, n, total):
     t = s.get("type", "steps")
     out = (f'<img class="bg" src="{BG}"><div class="shade"></div><div class="leak"></div><div class="vig"></div>'
            '<div style="position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 2px,transparent 2.6px);background-size:16px 16px"></div>')
-    if t == "hook":
+    if t == "cover":
+        # Couverture photo (3/12) : la recette des posts qui ont le plus de vues (une vraie capture du jeu en grand,
+        # lisible en une demi-seconde) + ce qui fait s'abonner (série « Partie N », gains bien visibles, suite en slide 2).
+        img = img_uri(base, s["image"])
+        top, h = s.get("image_top", 520), s.get("image_height", 700)
+        out = (f'<img src="{img}" style="position:absolute;left:-80px;top:-80px;width:1240px;height:2080px;object-fit:cover;filter:blur(30px) brightness(.55) saturate(1.35)">'
+               '<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,8,52,.92) 0%,rgba(26,8,52,.55) 26%,rgba(26,8,52,.35) 55%,rgba(26,8,52,.88) 78%,rgba(18,5,31,.96))"></div>'
+               '<div style="position:absolute;inset:0;background:radial-gradient(60% 30% at 100% 0%,rgba(255,193,94,.25),transparent 70%),radial-gradient(55% 30% at 0% 100%,rgba(25,211,209,.18),transparent 70%)"></div>'
+               '<div style="position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 2px,transparent 2.6px);background-size:16px 16px"></div>')
+        # série + badge
+        out += ('<div class="abs" style="top:170px;left:0;right:0;text-align:center">'
+                + (f'<div class="chip" style="vertical-align:middle"><span class="dot"></span>{s["chip"]}</div>' if s.get("chip") else "")
+                + (f'<span style="display:inline-block;margin-left:22px;vertical-align:middle;transform:rotate(-4deg);background:#FFF0F8;color:#2A0608;'
+                   f'font:900 italic 64px/1 Barlow;text-transform:uppercase;padding:12px 26px 8px;border-radius:18px;'
+                   f'box-shadow:0 8px 0 #2A0B4D,0 0 36px {GLOW}">{s["badge"]}</span>' if s.get("badge") else "") + "</div>")
+        out += (f'<div class="content fitbox" style="top:{s.get("title_top", 290)}px;text-align:center">'
+                + "".join(f'<div class="big fit" style="font-size:{s.get("title_size", 112)}px;white-space:nowrap;margin-top:{6 if k else 0}px">{line}</div>'
+                          for k, line in enumerate(s.get("title_lines", [])))
+                + "</div>")
+        # la capture, bord à bord, avec un cercle sur l'objet à repérer
+        ring = ""
+        if s.get("ring"):
+            r = s["ring"]
+            ring = (f'<div style="position:absolute;left:{r["x"] - r["r"]}px;top:{r["y"] - r["r"]}px;width:{2 * r["r"]}px;height:{2 * r["r"]}px;border-radius:50%;'
+                    f'border:9px solid {B};box-shadow:0 0 26px {B},inset 0 0 22px rgba(255,61,139,.55)"></div>')
+            if r.get("label"):
+                ring += (f'<div style="position:absolute;left:{r["x"] + r["r"] - 60}px;top:{r["y"] - r["r"] - 8}px;transform:rotate(-3deg);'
+                         f'background:linear-gradient(90deg,{A},{B});color:#fff;font:900 40px Inter;letter-spacing:1px;padding:12px 22px;border-radius:16px;'
+                         f'white-space:nowrap;box-shadow:0 6px 0 #2A0B4D,0 0 30px {GLOW};text-transform:uppercase">{r["label"]}</div>')
+        tag = (f'<div style="position:absolute;left:24px;top:22px;background:rgba(18,5,31,.82);border:2px solid {LINE};color:#FFF0F8;'
+               f'font:900 28px Inter;letter-spacing:3px;padding:10px 18px;border-radius:12px;text-transform:uppercase">{s["photo_tag"]}</div>' if s.get("photo_tag") else "")
+        out += (f'<div class="abs" style="top:{top}px;left:0;width:1080px;height:{h}px;overflow:visible">'
+                f'<div style="position:absolute;inset:0;overflow:hidden;border-top:6px solid {A};border-bottom:6px solid {B};box-shadow:0 0 60px rgba(255,61,139,.45)">'
+                f'<img src="{img}" style="width:100%;height:100%;object-fit:cover;display:block;filter:{s.get("image_filter", "brightness(1.1) contrast(1.06) saturate(1.25)")}">{tag}</div>{ring}</div>')
+        # les gains, façon récompenses du jeu
+        if s.get("rewards"):
+            out += (f'<div class="abs" style="top:{top + h + 34}px;left:70px;right:70px;display:flex;gap:18px;justify-content:center">'
+                    + "".join(f'<div style="background:rgba(18,5,31,.78);border:3px solid {A};border-radius:18px;padding:10px 22px 6px;'
+                              f'font:900 italic {s.get("reward_size", 54)}px/1 Barlow;color:{A};text-transform:uppercase;white-space:nowrap;'
+                              f'text-shadow:3px 3px 0 #2A0B4D;box-shadow:0 0 28px rgba(255,193,94,.35)">{rw}</div>' for rw in s["rewards"])
+                    + "</div>")
+        out += pill(s.get("pill"), 1420)
+    elif t == "hook":
         out += hud_top(s)
         memo_html = ""
         if s.get("memo"):
