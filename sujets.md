@@ -18,7 +18,7 @@ Règles qui valent pour tous les sujets :
 | Jeu. 3/12 | 18 h | Défi garage (montre ta caisse) | programmé |
 | Ven. 4/12 | 10 h | Secret n°3 : « GTA 6 Online : vrai ou rumeur ? » | à faire par la tâche du matin du 4/12 |
 | Ven. 4/12 | 12 h | Mème « pas de mode première personne » | programmé |
-| Sam. 5/12 | 10 h | Secret n°4 : les 5 véhicules pour enchaîner les braquages | brouillon, en attente du oui |
+| Sam. 5/12 | 10 h | Secret n°4 : les 5 véhicules pour enchaîner les braquages | programmé |
 | Sam. 5/12 | 12 h | Mème Homer et Bart « La première mission » | programmé |
 | Dim. 6/12 | 12 h | Mème « temps d'écran » (The Office) | programmé |
 | Lun. 7/12 | 12 h | Mème Mandy / Shirley | programmé |
