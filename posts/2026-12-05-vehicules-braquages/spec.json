@@ -1,0 +1,143 @@
+{
+ "sujet": "Secret GTA 6 n°4 : les 5 meilleurs véhicules pour enchaîner les braquages (demandé par Romain le 3/12 à 7 h 12). Classement par rôle, pas par vitesse. Vérifié le 3/12 : Waink, alarmes et traceurs GPS des voitures de luxe (allthings.how, mmogah) ; vieille caisse qu'on abandonne (iggm) ; bateau et mangroves (iggm, mmogah, nerdschalk mission Home Sweet Home) ; Pegassi Vitello 8,2/10 en tenue de route sur asphalte (Dexerto, ssegold), villa de Flamingo Parkway à Waning Sands avec traceur avancé (Insider Gaming, Beebom, itemlevel) ; Maibatsu Sanchez 7,7/10 hors route (Dexerto, meowdb), location 250 $ chez Rooster's Rentals au Thrillbilly Mud Club (NerdsChalk, rankedboost), ligne de vue (fandomwire, roonby) ; van Burrito après avoir brûlé la Schafter dans un parking (gta.wiki, allthings.how, beebom) ; la police cherche la voiture du braquage (notebookcheck, beebom, roonby) ; masque et tenue de rechange (fandomwire) ; changement de voiture dans un parking à étages (games.gg) ; chaleur liée au quartier (notebookcheck).",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°4",
+   "chip": "SECRET N°4 · BRAQUAGES",
+   "title": "Les 5 véhicules<br>pour <g>enchaîner</g><br>les braquages",
+   "title_size": 120,
+   "bignum": {
+    "num": "5",
+    "text": "véhicules, chacun pour un moment du braquage"
+   },
+   "pill": "LE N°1 N'EST PAS UNE SUPERCAR →"
+  },
+  {
+   "type": "steps",
+   "tag": "N°5",
+   "step": "La voiture jetable",
+   "title": "Sans <g>traceur</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "Scanne-la avec l'appli <b>Waink</b> avant de la voler : alarme, <b>traceur</b>, valeur."
+    },
+    {
+     "icon": "lock",
+     "text": "Les voitures de luxe ont un <b>traceur GPS</b> qui donne ta position à la police."
+    },
+    {
+     "icon": "car",
+     "text": "Une vieille caisse sans traceur : si ça tourne mal, tu la lâches et tu en prends une autre."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "N°4",
+   "step": "Par l'eau",
+   "title": "Le <g>bateau</g>",
+   "points": [
+    {
+     "icon": "map",
+     "text": "Dans les <b>Keys</b> et les marais, il passe là où les voitures de police ne suivent pas."
+    },
+    {
+     "icon": "heli",
+     "text": "La police a aussi des bateaux : file dans les <b>mangroves</b> et cache-toi sous les arbres."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "N°3",
+   "step": "Pour aller vite",
+   "title": "La <g>Pegassi Vitello</g>",
+   "points": [
+    {
+     "icon": "star",
+     "text": "La meilleure tenue de route sur asphalte des voitures : <b>8,2/10</b> dans le carnet du jeu."
+    },
+    {
+     "icon": "pin",
+     "text": "Dans le garage d'une villa sur <b>Flamingo Parkway</b>, à Waning Sands (Key Cloner)."
+    }
+   ],
+   "warn": {
+    "title": "Traceur avancé",
+    "text": "Roule vite dès le vol pour le semer."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "N°2",
+   "step": "Pour couper",
+   "title": "La <g>Sanchez</g>",
+   "points": [
+    {
+     "icon": "map",
+     "text": "Moto tout-terrain, <b>7,7/10</b> hors route : ruelles, champs, bois. La police reste sur la route."
+    },
+    {
+     "icon": "eye",
+     "text": "Tu casses la <b>ligne de vue</b> : c'est ce qui fait tomber les étoiles."
+    },
+    {
+     "icon": "cash",
+     "text": "À louer <b>250 $</b> chez Rooster's Rentals, au Thrillbilly Mud Club."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "N°1",
+   "step": "Le vrai secret",
+   "title": "Le <g>van banal</g>",
+   "points": [
+    {
+     "icon": "flame",
+     "text": "Dans la vidéo de Rockstar, l'équipe <b>brûle la voiture du braquage</b> dans un parking…"
+    },
+    {
+     "icon": "car",
+     "text": "… et repart dans un <b>Burrito</b>, un van banal, à vitesse normale."
+    },
+    {
+     "icon": "eye",
+     "text": "La police cherche la <b>voiture du braquage</b> : change-la et tu lui retires son meilleur indice."
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "tag": "La règle",
+   "title": "Pour <g>enchaîner</g>",
+   "rows": [
+    {
+     "k": "Avant",
+     "v": "Gare ton van dans un parking à étages, près du coup."
+    },
+    {
+     "k": "Pendant",
+     "v": "Masque sur le visage avant d'entrer."
+    },
+    {
+     "k": "Après",
+     "v": "Change de voiture et de tenue."
+    },
+    {
+     "k": "Ensuite",
+     "v": "Change de quartier : la police reste sur la zone."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tu t'enfuis<br>avec <g>quoi</g>&nbsp;?",
+   "comment": "Dis-moi en commentaire ton véhicule de braquage préféré.",
+   "share": "Envoie-le à ton partenaire de braquage",
+   "rdv": "Le récap des secrets GTA 6 demain à 10 h"
+  }
+ ]
+}
