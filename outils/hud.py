@@ -25,7 +25,7 @@ Types de slides (champ "type") :
             le dernier est mis en avant), warn {title, text} (facultatif), next (pastille du bas, facultatif).
 - "photo" : photo du jeu. Champs : tag, title, image, caption (facultatif), next (facultatif).
 - "versus": deux photos. Champs : tag, title, photos [{src, label}, {src, label}], caption (facultatif).
-- "rows"  : liste. Champs : tag, title, rows [{k, v}] (ex. code et effet), next (facultatif).
+- "rows"  : liste. Champs : tag, title, rows [{k, v}] (ex. code et effet), next (facultatif), row_size (38), row_pad (22), k_width (120), top (540).
 - "cta"   : fin. Champs : title (question qui divise), comment, share, rdv (facultatif : le rendez-vous de la suite,
             ex. « Partie 2 demain à 18 h », affiché sous « Abonne-toi » ; c'est la raison de s'abonner).
 - "meme"  : mème 100 % maison (sans capture). Champs : setup (bulle blanche en haut, ex. « POV : … »), variant :
@@ -248,7 +248,8 @@ def body(s, base, n, total):
                 f'<img src="{img}" style="width:100%;height:100%;object-fit:cover;display:block;filter:{s.get("image_filter", "brightness(1.1) contrast(1.06) saturate(1.25)")}">{tag}</div>{ring}</div>')
         # les gains, façon récompenses du jeu
         if s.get("rewards"):
-            out += (f'<div class="abs" style="top:{top + h + 34}px;left:70px;right:70px;display:flex;gap:18px;justify-content:center">'
+            rtop = top + h - 104 if s.get("rewards_inside") else top + h + 34  # rewards_inside : posées en bas de la photo (photos en hauteur)
+            out += (f'<div class="abs" style="top:{rtop}px;left:70px;right:70px;display:flex;gap:18px;justify-content:center">'
                     + "".join(f'<div style="background:rgba(18,5,31,.78);border:3px solid {A};border-radius:18px;padding:10px 22px 6px;'
                               f'font:900 italic {s.get("reward_size", 54)}px/1 Barlow;color:{A};text-transform:uppercase;white-space:nowrap;'
                               f'text-shadow:3px 3px 0 #2A0B4D;box-shadow:0 0 28px rgba(255,193,94,.35)">{rw}</div>' for rw in s["rewards"])
@@ -335,12 +336,12 @@ def body(s, base, n, total):
         out += "</div>"
     elif t == "rows":
         out += head(s, size=150)
-        out += '<div class="content glass fitbox" style="top:540px;padding:16px 36px">'
+        out += f'<div class="content glass fitbox" style="top:{s.get("top", 540)}px;padding:16px 36px">'
         for k, r in enumerate(s.get("rows", [])):
             sep = "border-top:2px solid rgba(255,220,240,.14);" if k else ""
-            out += (f'<div style="display:flex;gap:24px;align-items:center;padding:22px 0;{sep}">'
-                    f'<div class="gbg" style="flex:0 0 auto;min-width:120px;text-align:center;font:900 34px Inter;padding:12px 18px;border-radius:14px">{r.get("k", "")}</div>'
-                    f'<div style="font:800 38px/1.25 Inter">{r.get("v", "")}</div></div>')
+            out += (f'<div style="display:flex;gap:24px;align-items:center;padding:{s.get("row_pad", 22)}px 0;{sep}">'
+                    f'<div class="gbg" style="flex:0 0 auto;min-width:{s.get("k_width", 120)}px;text-align:center;font:900 {s.get("row_size", 38) - 4}px Inter;padding:12px 18px;border-radius:14px;white-space:nowrap">{r.get("k", "")}</div>'
+                    f'<div style="font:800 {s.get("row_size", 38)}px/1.25 Inter">{r.get("v", "")}</div></div>')
         out += "</div>" + pill(s.get("next"), 1430)
     elif t == "cta":
         out += (f'<div class="content" style="top:300px;text-align:center"><div class="chip"><span class="dot"></span>À GARDER</div>'
