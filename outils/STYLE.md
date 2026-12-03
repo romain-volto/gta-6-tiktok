@@ -235,6 +235,13 @@ Chaque format fait monter un chiffre différent. Mesures relevées sur TikTok ap
 - Les clips absurdes du jeu (PNJ, portière ouverte sur un cycliste, accidents qui finissent en figure).
 - À éviter : « We got X before GTA 6 » (mort depuis la sortie), le débat « woke » autour de Lucia, les vraies personnes et les polémiques.
 
-## Couverture photo (3/12, demandée par Romain : « hyper attirante dès le premier coup d'œil »)
-Recette tirée de nos meilleurs posts : les plus vus (mème muscu 95,6 K, Delores 67,7 K, tendance Lucia 61,5 K) ont une vraie capture du jeu en grand sur la 1re image ; celui qui fait le plus s'abonner (fiche « Retourne chez Jason +5 000 $ », 2 abonnés pour 1 000 vues, 294 enregistrements) montre le gain en gros et a « Abonne-toi » en slide 2.
-Donc, pour une astuce avec une capture : slide 1 en type "cover" de hud.py (capture bord à bord, cercle sur l'objet, titre de 2 lignes lisible en une demi-seconde, gains façon jeu, badge de série), fiche mémo en slide 2 avec « Abonne-toi » dans la pastille, le détail ensuite.
+## RÈGLE POUR TOUS LES POSTS : couverture photo + fiche mémo en slide 2 (validée par Romain le 3/12 à 8 h 42 : « Enregistre cette manière de faire pour tous les posts »)
+Pourquoi : nos posts les plus vus (mème muscu 95,6 K, Delores 67,7 K, tendance Lucia 61,5 K) ont une vraie capture du jeu en grand sur la 1re image ; celui qui fait le plus s'abonner (fiche « Retourne chez Jason +5 000 $ », 2 abonnés pour 1 000 vues, 294 enregistrements) montre le gain en gros et a « Abonne-toi » en slide 2 ; la plupart des gens quittent après 2 slides.
+
+Pour chaque carrousel (Secret de 10 h, carrousel de 20 h, séries, astuces, infos vérifiées) :
+1. Slide 1 = type "cover" de hud.py (modèle : posts/2026-12-03-voiture-jason-partie-3) : une vraie capture du jeu bord à bord (de préférence une capture de Romain), un cercle rose sur l'objet ou le lieu avec une étiquette courte, un titre de 2 lignes courtes lisible en une demi-seconde (surprise ou gain, jamais de fait inventé ni de chiffre inventé), les gains façon jeu (« + Garage gratuit », « + 5 000 $ »...), le badge de série (« Partie 3 », « Secret n°4 »), la condition importante en étiquette sur la photo (ex. « Après la fin de l'histoire »), la pastille « Comment ... en slide 2 → ».
+2. Slide 2 = la fiche mémo (type "hook" avec memo) : toute l'astuce en 3 à 5 points + l'alerte, pastille « ABONNE-TOI · ... EN SLIDE 3 → ».
+3. Ensuite le détail avec des captures (cartes annotées avec outils/recouvre.py), la fin avec un rdv précis (la suite de demain).
+4. Rien d'important sous 1 500 px (zone de la description TikTok), titre de 2 lignes max.
+Sans capture du jeu pour la couverture : demander une capture à Romain dès la préparation ; si le post doit partir sans, garder la fiche mémo en slide 1 (ancien format) et le signaler dans le message.
+Les mèmes ne changent pas (image seule, déjà la recette des vues).
