@@ -115,6 +115,7 @@ Rendu : `python3 outils/hud.py posts/<dossier>/spec.json`, puis vérifier `/tmp/
 - Images : liens publics `https://raw.githubusercontent.com/romain-volto/gta-6-tiktok/<sha du commit>/posts/<dossier>/slide-XX.jpg` (l'identifiant du commit plutôt que `medias`, pour éviter une ancienne version en cache).
 - Titre et description : suivre **obligatoirement** la section « Référencement » ci-dessous.
 - **Publication automatique** : `autoPublish` : true et `autoAddMusic` : true (la musique est ajoutée par TikTok). Redemandée par Romain le 27/11 : en publication manuelle, le post de 15 h n'est pas parti. Confidentialité : publique.
+- **Vérifier chaque matin les posts déjà programmés du jour** (demandé par Romain le 5/12 : « Yes ») : avec getScheduledPosts, relire la description et le titre de chaque post du jour déjà programmé (mèmes et posts préparés à l'avance compris). Si une promesse de fin ne colle plus au planning réel de historique.md (ex. « Le n°5 arrive demain à 10 h » alors que demain à 10 h c'est le récap), la corriger directement avec updateScheduledPost (tout le reste inchangé : draft, autoPublish, autoAddMusic, médias, heure), noter la correction dans historique.md et la signaler en une ligne dans le message du matin.
 - **Toujours créer les posts en brouillon (`draft: true`)**. Romain valide chaque post (dans Metricool ou en répondant « oui »). Ne jamais publier sans son accord.
 
 ## Référencement (titres, descriptions, slides)
