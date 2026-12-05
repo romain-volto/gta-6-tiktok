@@ -1,0 +1,32 @@
+{"sujet":"GTA 6 te laisse faire ça ? (format 2, découvertes inattendues, samedi 5/12 à 20 h). Sources vérifiées le 5/12 : voitures Coil (parodie de Tesla) qui enferment le voleur et l'emmènent au commissariat, sortie en cassant une vitre selon les joueurs (geekslands.fr 25/11, stupiddope.com 25/11, gta6.house, leonidabay) ; chien en jet-ski qui sauve en pleine mer, île aux chiens, portefeuille de plus de 1 000 $ (Kotaku 19/11, geekslands, ofzenandcomputing 22/11 : 1 218 $, finalboss.io 1/12 : plus de 1 000 $, chapitre 1) ; train qui freine si on reste sur les rails, déraille percuté par le côté (geekslands, TheGamer via OpenCritic 21/11) ; Bigfoot / Skunk Ape, affiche puis appel à Kirk, 3 missions, de nuit, chapitre 1 (Push Square 19/11, GamerFuzion 19/11, Kotaku, geekslands) ; laisser Lucia conduire en maintenant droite sur la croix (allthings.how 26/11, gta6.house 25/11, grandtheftautowiki 22/11) ; coup de portière Carré / X en roulant (PC Gamer 20/11, grandtheftautowiki 22/11). Aucune capture du jeu dans banque/ pour ces sujets : couverture sans photo (captures demandées à Romain).",
+"slides":[
+{"type":"hook","label":"GTA VI · Découvertes","sub":"GTA 6 te laisse faire ça ?","chip":"6 folies du jeu","title":"Vole cette<br><g>Tesla</g> :<br>elle t'enferme","title_size":150,
+ "icon":"lock","pill":"LES 6 FOLIES EN SLIDE 2 →"},
+{"type":"hook","label":"GTA VI · Découvertes","sub":"Ce que le jeu ne te dit pas","title":"GTA 6 te laisse<br><g>faire ça</g> ?","title_size":120,
+ "memo":{"points":["La « Tesla » volée t'enferme et file au commissariat","Perdu en mer : un chien en jet-ski vient te chercher","Reste sur les rails : le train freine","Lucia peut conduire à ta place","Le Bigfoot se chasse dès le chapitre 1"],
+  "warn":{"title":"Bonus","text":"Le coup de portière en roulant, slide 7."}},
+ "pill":"ABONNE-TOI · LE DÉTAIL EN SLIDE 3 →"},
+{"type":"steps","tag":"Folie n°1","step":"1/6","title":"La <g>Tesla</g> piège","points":[
+ {"icon":"car","text":"Certaines <b>Coil</b>, la Tesla du jeu, <b>verrouillent les portes</b> quand tu en voles une."},
+ {"icon":"heli","text":"Elle roule <b>toute seule jusqu'au commissariat</b>, ou te garde enfermé jusqu'à l'arrivée des flics."},
+ {"icon":"key","text":"Pour t'en sortir : <b>casse une vitre</b> (selon les joueurs)."}],
+ "next":"LE N°2 TE RAPPORTE DU CASH →"},
+{"type":"steps","tag":"Folie n°2","step":"2/6 · Dès le chapitre 1","title":"Le chien en <g>jet-ski</g>","points":[
+ {"icon":"pin","text":"Perdu en <b>pleine mer</b>, loin des côtes, au large des Keys ? Écoute : <b>un aboiement</b>."},
+ {"icon":"star","text":"Un chien à lunettes arrive en jet-ski : <b>monte derrière lui</b>, il t'emmène sur son île."},
+ {"icon":"cash","text":"Joue à la balle avec lui : il te rapporte un portefeuille de <b>plus de 1 000 $</b>."}]},
+{"type":"steps","tag":"Folie n°3","step":"3/6","title":"Stopper le <g>train</g>","points":[
+ {"icon":"eye","text":"Reste <b>sur les rails</b> : le conducteur freine jusqu'à l'arrêt."},
+ {"icon":"flame","text":"Percute-le <b>par le côté</b> avec un gros camion lancé : il <b>déraille</b>."},
+ {"icon":"lock","text":"Dans GTA 5, impossible : le train <b>ne s'arrêtait jamais</b>."}],
+ "next":"LE BIGFOOT EN SLIDE 6 →"},
+{"type":"steps","tag":"Folie n°4","step":"4/6 · Dès le chapitre 1","title":"Chasser le <g>Bigfoot</g>","points":[
+ {"icon":"eye","text":"Lis l'affiche du <b>Skunk Ape</b>, le Bigfoot de Leonida (bars, distributeurs)."},
+ {"icon":"phone","text":"Appelle <b>Kirk</b>, le chasseur de monstres : <b>3 missions</b> t'attendent."},
+ {"icon":"moon","text":"Ça se joue <b>la nuit</b>, dans les marais : dors pour avancer l'heure."}]},
+{"type":"steps","tag":"Folies n°5 et 6","step":"5/6 et 6/6","title":"2 commandes <g>cachées</g>","points":[
+ {"icon":"car","text":"Près de Lucia, <b>maintiens droite</b> sur la croix : <b>elle conduit</b>, tu choisis la destination sur la carte."},
+ {"icon":"flame","text":"En roulant, <b>Carré</b> (PS5) ou <b>X</b> (Xbox) : la portière s'ouvre et fait tomber motards et piétons."}],
+ "warn":{"title":"Attention","text":"Contre une voiture, la portière abîme aussi la tienne."}},
+{"type":"cta","title":"Tu les connaissais <g>toutes</g>&nbsp;?","comment":"Laquelle t'a le plus surpris ? Réponds avec son numéro.","share":"Envoie-le à ton pote qui vole toutes les Tesla","rdv":"Le récap des secrets GTA 6 demain à 10 h"}
+]}
