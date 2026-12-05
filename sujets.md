@@ -20,6 +20,7 @@ Règles qui valent pour tous les sujets :
 | Ven. 4/12 | 12 h | Mème « pas de mode première personne » | programmé |
 | Sam. 5/12 | 10 h | Secret n°4 : les 5 véhicules pour enchaîner les braquages | programmé |
 | Sam. 5/12 | 12 h | Mème Homer et Bart « La première mission » | programmé |
+| Sam. 5/12 | 20 h | GTA 6 te laisse faire ça ? (6 découvertes) | brouillon le 5/12, id Metricool 455082365 |
 | Dim. 6/12 | 12 h | Mème « temps d'écran » (The Office) | programmé |
 | Lun. 7/12 | 12 h | Mème Mandy / Shirley | programmé |
 | Mar. 8/12 | 12 h | Mème « GTA 6 selon ta plateforme » (PC = YouTube) | programmé |
@@ -84,7 +85,7 @@ Fin du jeu (aucun spoiler sur les fins) :
 
 - Tout savoir sur Delores, le serpent de Jason (suite du mème record du compte).
 - « Ce que GTA 6 fait mieux que tous les autres GTA » (suite de « Ce qui déçoit », 35 K vues), question finale « Déçu ou conquis ? ».
-- GTA 6 te laisse faire ça ? (découvertes inattendues)
+- ~~GTA 6 te laisse faire ça ? (découvertes inattendues)~~ : fait le 5/12 à 20 h
 - Ce que tu ne savais pas sur GTA 6 (détails cachés)
 - Vice City contre le vrai Miami (seulement quand Romain aura mis des photos du vrai Miami dans la banque)
 - Série « Les mèmes cachés dans le téléphone de GTA 6 », parties 1 à 4 : au plus tôt la semaine du 7/12 (pas le lundi 7/12), dès que Romain envoie environ 10 captures propres.
