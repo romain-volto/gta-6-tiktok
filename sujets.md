@@ -26,12 +26,12 @@ Règles qui valent pour tous les sujets :
 | Dim. 6/12 | 20 h | Look 2 de Lucia | programmé |
 | Lun. 7/12 | 12 h | Mème Mandy / Shirley | programmé |
 | Mar. 8/12 | 12 h | Mème « GTA 6 selon ta plateforme » (PC = YouTube) | programmé |
-| Mer. 9/12 | 12 h | Mème tenues Jason / Lucia | programmé |
+| Dim. 6/12 | 15 h | Mème tenues Jason / Lucia (avancé du 9/12, demande de Romain) | programmé |
 | Jeu. 10/12 | 12 h | Mème « ma copine qui me regarde payer la manucure de Lucia » | programmé |
 | Lun. 7/12 | 20 h | Podium des caisses (les 3 plus likées de chaque catégorie du défi garage) | à faire le 7/12 avec les photos des commentaires |
 | Jeu. 10/12 | 20 h | Game Awards : GTA 6 nommé combien de fois, va-t-il tout rafler ? (nombre de nominations à revérifier) | idée |
 | Ven. 11/12 | 10 h | Game Awards : les résultats | idée |
-| Mar. 15/12 | 12 h | Mème Trevor « pas sorti sur PC » (revérifier le matin qu'aucune version PC n'est annoncée) | programmé |
+| Dim. 6/12 | 17 h 30 | Mème Trevor « pas sorti sur PC » (avancé du 15/12, demande de Romain ; aucune version PC annoncée au 6/12) | programmé |
 | Sam. 19/12 | 20 h | 1 mois de GTA 6 : ce que tout le monde a raté | idée |
 
 ## GTA 6 Online (environ un sujet par semaine, dans cet ordre, validé par Romain le 2/12)
