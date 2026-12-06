@@ -1,0 +1,152 @@
+{
+ "sujet": "Récap du dimanche 6/12 (fiche mémo, sans numéro) : les secrets GTA 6 n°1 à 4 de la semaine, repris des posts de 10 h déjà vérifiés (n°1 relation Jason et Lucia au max, 2/12 ; n°2 carte des codes de coffre, 3/12 ; n°3 GTA 6 Online ce qui a fuité, 4/12 ; n°4 véhicules pour enchaîner les braquages, 5/12). Sources dans les spec.json de ces posts. Online revérifié le 6/12 : aucune annonce de Rockstar (IBTimes du 5/12, Game Rant du 2/12 et thegta6map du 5/12 ; dernière mise à jour 1.003 du 30/11), une fausse date du 3/12 a circulé (IBTimes). Couverture : capture de la Toros Charbon (Pegassi Toros, « Charred Toros ») au Trap House de La Perle, tirée de la vidéo de l'ami de Romain avec son accord (comme pour le Secret n°4), pas de crédit.",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "Récap des secrets",
+   "badge": "Secrets 1 à 4",
+   "title_lines": [
+    "Ce SUV gratuit",
+    "n'a pas de <g>traceur</g>"
+   ],
+   "image": "img/couverture-toros.jpg",
+   "image_top": 520,
+   "image_height": 700,
+   "photo_tag": "Dès le chapitre 1",
+   "ring": {
+    "x": 610,
+    "y": 400,
+    "r": 140,
+    "label": "La Toros"
+   },
+   "rewards": [
+    "+ Couple au max",
+    "+ Codes de coffre"
+   ],
+   "pill": "LES 4 SECRETS EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Récap de la semaine",
+   "sub": "Les secrets n°1 à 4",
+   "hud": {
+    "plus": "+ 4 SECRETS",
+    "stars": 4
+   },
+   "chip": "À enregistrer",
+   "title": "Les 4 <g>secrets</g>",
+   "title_size": 150,
+   "memo": {
+    "points": [
+     "Couple au max : <b>sortez à deux</b>, réponds à ses messages",
+     "Coffres : <b>955214</b> à l'hôtel Marbelle",
+     "GTA 6 Online : <b>rien d'officiel</b>, 8 rumeurs",
+     "Braquages : le van <b>Youga, 10 places</b>"
+    ],
+    "warn": {
+     "title": "Un cadenas sur le cœur ?",
+     "text": "Selon les joueurs, la jauge est bloquée à ce moment de l'histoire."
+    }
+   },
+   "pill": "ABONNE-TOI · LE N°1 EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Secret n°1",
+   "step": "Relation Jason et Lucia",
+   "title": "Couple au <g>max</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "Maintiens <b>droite</b> sur la croix : tu vois ton niveau, de <b>À bout</b> à <b>À la vie, à la mort</b>."
+    },
+    {
+     "icon": "pin",
+     "text": "Rentre avec les deux et choisis <b>Sortir</b> : minigolf, danse, plongée."
+    },
+    {
+     "icon": "phone",
+     "text": "Réponds à <b>tous ses messages</b> et braquez <b>ensemble</b>."
+    }
+   ],
+   "warn": {
+    "title": "Ce qui fait baisser",
+    "text": "Ignorer ses appels, partir sans elle, rester trop longtemps séparés."
+   },
+   "next": "LES MEILLEURS CODES EN SLIDE 4 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Secret n°2",
+   "step": "Codes de coffre",
+   "title": "Les <g>codes</g>",
+   "rows": [
+    {
+     "k": "6823",
+     "v": "Chantier naval Brooks, Port Gellhorn : sa carte murale donne les codes de la zone."
+    },
+    {
+     "k": "955214",
+     "v": "Hôtel Marbelle, Crosstown : montre <b>Crowex</b> et cash."
+    },
+    {
+     "k": "031462",
+     "v": "Entrepôt Black Eagle, Balsero (porte : <b>789987</b>)."
+    },
+    {
+     "k": "44017",
+     "v": "Caravane du lac Cottonmouth : cash et carte Laki Maivia."
+    }
+   ],
+   "next": "GTA 6 ONLINE EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Secret n°3",
+   "step": "Au 6 décembre",
+   "title": "GTA 6 <g>Online</g>",
+   "points": [
+    {
+     "icon": "lock",
+     "text": "Rockstar n'a annoncé <b>ni nom, ni date</b>. La date du 3/12 qui a tourné était <b>fausse</b>."
+    },
+    {
+     "icon": "phone",
+     "text": "La fuite : métiers, <b>camping-car</b>, animaux, maison attaquée. Tout est <b>RUMEUR</b>."
+    },
+    {
+     "icon": "star",
+     "text": "<b>2027</b> selon Bloomberg. Rien d'officiel."
+    }
+   ],
+   "next": "LE VAN À 10 PLACES EN SLIDE 6 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Secret n°4",
+   "step": "Braquages",
+   "title": "Fuis <g>sans traceur</g>",
+   "points": [
+    {
+     "icon": "cash",
+     "text": "Le van <b>Youga de Belles Culasses</b>, chez Jillian Jones à <b>Millport</b> : <b>10 places</b> pour le butin."
+    },
+    {
+     "icon": "car",
+     "text": "La <b>Toros Charbon</b> gratuite au Trap House de <b>La Perle</b> : <b>6 places</b>, sans Key Cloner."
+    },
+    {
+     "icon": "key",
+     "text": "Après le coup : <b>change de voiture</b> dans un parking à étages."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Lequel t'as<br><g>raté</g>&nbsp;?",
+   "comment": "Réponds avec son numéro : 1, 2, 3 ou 4.",
+   "share": "Envoie-le à ton pote qui commence GTA 6",
+   "rdv": "Le secret n°5 demain à 10 h"
+  }
+ ]
+}
