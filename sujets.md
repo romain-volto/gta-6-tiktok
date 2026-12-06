@@ -21,7 +21,9 @@ Règles qui valent pour tous les sujets :
 | Sam. 5/12 | 10 h | Secret n°4 : les 5 véhicules pour enchaîner les braquages | programmé |
 | Sam. 5/12 | 12 h | Mème Homer et Bart « La première mission » | programmé |
 | Sam. 5/12 | 20 h | GTA 6 te laisse faire ça ? (6 découvertes) | programmé (oui de Romain le 5/12 à 9 h 22), id Metricool 455167811 |
+| Dim. 6/12 | 10 h | Récap des secrets n°1 à 4 (fiche mémo) | brouillon le 6/12, id Metricool 456081319 |
 | Dim. 6/12 | 12 h | Mème « temps d'écran » (The Office) | programmé |
+| Dim. 6/12 | 20 h | Look 2 de Lucia | programmé |
 | Lun. 7/12 | 12 h | Mème Mandy / Shirley | programmé |
 | Mar. 8/12 | 12 h | Mème « GTA 6 selon ta plateforme » (PC = YouTube) | programmé |
 | Mer. 9/12 | 12 h | Mème tenues Jason / Lucia | programmé |
