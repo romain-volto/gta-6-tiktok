@@ -28,7 +28,9 @@ Règles qui valent pour tous les sujets :
 | Mar. 8/12 | 12 h | Mème « GTA 6 selon ta plateforme » (PC = YouTube) | programmé |
 | Dim. 6/12 | 15 h | Mème tenues Jason / Lucia (avancé du 9/12, demande de Romain) | programmé |
 | Jeu. 10/12 | 12 h | Mème « ma copine qui me regarde payer la manucure de Lucia » | programmé |
-| Lun. 7/12 | 20 h | Podium des caisses (les 3 plus likées de chaque catégorie du défi garage) | à faire le 7/12 avec les photos des commentaires |
+| Lun. 7/12 | 10 h | Secret n°5 : graver J+L sur l'arbre Old Goliath (relation partie 2) | brouillon le 7/12 |
+| Lun. 7/12 | 20 h | Ce que tu ne savais pas sur GTA 6 (8 détails cachés) | brouillon le 7/12 |
+| À caler | 20 h | Podium des caisses (les 3 plus likées de chaque catégorie du défi garage) | reporté le 7/12 : photos des commentaires à envoyer par Romain |
 | Jeu. 10/12 | 20 h | Game Awards : GTA 6 nommé combien de fois, va-t-il tout rafler ? (nombre de nominations à revérifier) | idée |
 | Ven. 11/12 | 10 h | Game Awards : les résultats | idée |
 | Dim. 6/12 | 17 h 30 | Mème Trevor « pas sorti sur PC » (avancé du 15/12, demande de Romain ; aucune version PC annoncée au 6/12) | programmé |
@@ -88,7 +90,7 @@ Fin du jeu (aucun spoiler sur les fins) :
 - Tout savoir sur Delores, le serpent de Jason (suite du mème record du compte).
 - « Ce que GTA 6 fait mieux que tous les autres GTA » (suite de « Ce qui déçoit », 35 K vues), question finale « Déçu ou conquis ? ».
 - ~~GTA 6 te laisse faire ça ? (découvertes inattendues)~~ : fait le 5/12 à 20 h
-- Ce que tu ne savais pas sur GTA 6 (détails cachés)
+- ~~Ce que tu ne savais pas sur GTA 6 (détails cachés)~~ : fait le 7/12 à 20 h
 - Vice City contre le vrai Miami (seulement quand Romain aura mis des photos du vrai Miami dans la banque)
 - Série « Les mèmes cachés dans le téléphone de GTA 6 », parties 1 à 4 : au plus tôt la semaine du 7/12 (pas le lundi 7/12), dès que Romain envoie environ 10 captures propres.
 
