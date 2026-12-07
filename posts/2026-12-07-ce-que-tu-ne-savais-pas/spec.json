@@ -1,0 +1,105 @@
+{
+ "sujet": "Ce que tu ne savais pas sur GTA 6 (format 3, carrousel de 20 h du lundi 7/12, remplace le podium des caisses faute de photos des commentaires). Chaque détail est dans au moins deux de ces guides lus le 7/12 : en.gamerpapers.com (20/11, mis à jour 30/11), vicecitydb.org/easter-eggs (4/12), gtascoop.com (6/12), plus le titre dans le wiki Dexerto (2/12). Clown tueur dans l'ascenseur à ballons du Haymarket (gamerpapers, VCDB, gtascoop ; quartier : Ocean Beach ou Vice Beach selon les sites, donc « Vice City ») ; hôtel Marbelle hanté, sud de Crosstown, clin d'œil à Silent Hill (3 sites) ; l'Enfer de Port Gellhorn : garage des métalleux Dave et Beelzebub, ouvert la nuit, à partir du chapitre 2, feu de camp, Satan, fusil et tatouage (3 sites ; horaires différents, donc « la nuit ») ; faux tunnel peint dans le Decor District (3 sites) ; nid d'œufs peints en haut de la plus haute antenne de Vice-Dale, l'œuf lancé tombe sur une voiture (3 sites) ; immeuble de Dexter, Trinity Apartments, Washington Island, kit sur le toit (couteau, corde, seringue) (3 sites, lien Dexter non confirmé par Rockstar) ; chapeau d'Arthur Morgan, vide-grenier de Port Gellhorn, chapitre 2, 35 $ (VCDB, gtascoop) ; voilier de Michael chez Jason, GPS sur Los Santos (3 sites). Pas de capture dans banque/ : version sans photo.",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · Détails cachés",
+   "sub": "Ce que tu ne savais pas",
+   "chip": "Ce que tu ne savais pas",
+   "title": "Un clown <g>tueur</g><br>t'attend dans<br>un ascenseur",
+   "title_size": 132,
+   "icon": "eye",
+   "pill": "OÙ LE TROUVER EN SLIDE 3 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Détails cachés",
+   "sub": "Ce que le jeu ne te dit pas",
+   "title": "Ce que tu ne<br>savais <g>pas</g>",
+   "title_size": 124,
+   "memo": {
+    "points": [
+     "Un clown tueur dans un ascenseur à ballons",
+     "Un hôtel hanté façon Silent Hill",
+     "Un combat contre Satan en Enfer",
+     "Le chapeau d'Arthur Morgan à 35 $",
+     "Le voilier de Michael chez Jason"
+    ],
+    "warn": {
+     "title": "Le plus fou",
+     "text": "Satan en slide 4."
+    }
+   },
+   "pill": "ABONNE-TOI · LE DÉTAIL EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Détail n°1 et 2",
+   "step": "Âmes sensibles",
+   "title": "Ça fait <g>peur</g>",
+   "points": [
+    {"icon": "eye", "text": "Immeuble <b>Haymarket</b> à Vice City : prends l'ascenseur rempli de <b>ballons</b>. Lumière coupée, musique de fête foraine, un <b>clown</b> fonce sur toi."},
+    {"icon": "moon", "text": "<b>Hôtel Marbelle</b>, sud de Crosstown : entre par l'arrière et monte. Portes qui s'ouvrent seules, murs écrits en rouge, <b>brouillard</b> sur le toit."}
+   ],
+   "warn": {
+    "title": "Rassure-toi",
+    "text": "Le clown ne te fait aucun dégât."
+   },
+   "next": "SATAN EN SLIDE 4 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Détail n°3",
+   "step": "Dès le chapitre 2",
+   "title": "L'<g>Enfer</g> existe",
+   "points": [
+    {"icon": "moon", "text": "<b>La nuit</b>, à Port Gellhorn, deux métalleux jouent dans leur garage : <b>monte dans leur van</b>."},
+    {"icon": "flame", "text": "Feu de camp dans les bois : <b>fixe les flammes</b> et tu atterris en Enfer, face à <b>Satan</b>."},
+    {"icon": "trophy", "text": "Bats-le : tu gagnes un <b>fusil à pompe</b> spécial et un <b>tatouage</b>."}
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Détail n°4 et 5",
+   "step": "Pièges",
+   "title": "Rockstar se <g>moque</g>",
+   "points": [
+    {"icon": "car", "text": "<b>Decor District</b> : ce tunnel est <b>peint sur un mur</b>. Fonce dedans et ta voiture finit en miettes, comme dans les dessins animés."},
+    {"icon": "star", "text": "Grimpe la <b>plus haute antenne</b> de Vice-Dale : un nid d'<b>œufs peints</b>, un vrai œuf de Pâques. Lance-en un : il s'écrase sur une voiture."}
+   ],
+   "next": "DEXTER EN SLIDE 6 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Détail n°6",
+   "step": "Fans de séries",
+   "title": "Chez <g>Dexter</g>",
+   "points": [
+    {"icon": "pin", "text": "<b>Trinity Apartments</b>, sur Washington Island : un immeuble au bord de l'eau."},
+    {"icon": "key", "text": "Sur le toit : <b>couteau, corde et seringue</b> posés en rang, comme chez le tueur de la série."},
+    {"icon": "eye", "text": "Rockstar ne l'a <b>jamais confirmé</b>, mais les joueurs n'ont aucun doute."}
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Détail n°7 et 8",
+   "step": "Clins d'œil",
+   "title": "Les anciens <g>héros</g>",
+   "points": [
+    {"icon": "cash", "text": "Vide-grenier de <b>Port Gellhorn</b>, au chapitre 2 : le <b>chapeau d'Arthur Morgan</b> (Red Dead 2) pour <b>35 $</b>."},
+    {"icon": "map", "text": "Chez Jason, à Key Lento : un voilier comme celui de <b>Michael</b> (GTA 5). Son GPS affiche <b>Los Santos</b>."}
+   ],
+   "warn": {
+    "title": "Fais vite",
+    "text": "Le chapeau peut disparaître plus tard dans l'histoire."
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Tu en connaissais<br><g>combien</g> ?",
+   "comment": "Ajoute celui que j'ai oublié en commentaire.",
+   "share": "Envoie-le à ton pote qui a peur des clowns",
+   "rdv": "Un secret GTA 6 chaque jour à 10 h"
+  }
+ ]
+}

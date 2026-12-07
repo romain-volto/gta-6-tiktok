@@ -1,0 +1,84 @@
+{
+ "sujet": "Secret GTA 6 n°5 (lundi 7/12 à 10 h) : relation partie 2, graver J+L sur l'arbre Old Goliath d'Ambrosia. Sources lues le 7/12 : gta6zoom.com (26/11 : nord-ouest d'Ambrosia, carrefour Magnolia Road / Sycamore Avenue, banian entouré d'une corde, Jason et Lucia à pied), gta6france.fr (4/12 : Kelly County, Jason et Lucia ensemble, couteau obligatoire, Triangle / Y, armurerie et station-service à côté, appli WAiNK, gros bond de la jauge selon un joueur, cumul non confirmé), stupiddope.com (6/12 : Magnolia Road / Sycamore Avenue, couteau pas besoin d'être équipé, l'armurerie en vend, seul = pas de bonus, petite scène et dialogue), gta6.house (3/12 : Magnolia Road, scannable avec WAiNK, l'un des plus gros bonus de relation), comingsoon.net / GameFAQs / Yahoo (titre : « massive relationship boost »). Aucun chiffre officiel du bonus. Cadenas : selon les joueurs (Secret n°1). Pas de capture de l'arbre dans banque/ : fiche mémo en slide 1, capture demandée à Romain.",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret",
+   "sub": "Relation Jason et Lucia",
+   "chip": "SECRET N°5",
+   "badge": "Partie 2",
+   "title": "Gravez <g>J+L</g><br>sur cet arbre",
+   "title_size": 138,
+   "memo": {
+    "points": [
+     "Arbre <b>Old Goliath</b>, nord-ouest d'Ambrosia",
+     "Viens avec <b>Jason et Lucia</b>, à pied",
+     "Prends <b>un couteau</b> sur toi",
+     "Grave vos initiales : <b>gros bonus de relation</b>"
+    ],
+    "warn": {
+     "title": "Seul, ça ne marche pas",
+     "text": "Il faut le couple au pied de l'arbre."
+    }
+   },
+   "pill": "ABONNE-TOI · OÙ EST L'ARBRE EN SLIDE 2 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 1/3",
+   "title": "Trouve <g>l'arbre</g>",
+   "points": [
+    {"icon": "map", "text": "Direction le <b>nord-ouest d'Ambrosia</b> (Kelly County), au carrefour de <b>Magnolia Road</b> et Sycamore Avenue."},
+    {"icon": "pin", "text": "Un énorme <b>banian</b> entouré d'une corde, à côté d'une <b>armurerie</b> et d'une station-service."},
+    {"icon": "phone", "text": "L'appli <b>WAiNK</b> du téléphone le reconnaît : c'est l'<b>Old Goliath</b>."}
+   ],
+   "next": "LE COUTEAU EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 2/3",
+   "title": "Viens <g>armé</g>",
+   "points": [
+    {"icon": "key", "text": "Il te faut <b>un couteau</b>, n'importe lequel, pas besoin de l'avoir en main."},
+    {"icon": "cash", "text": "Pas de couteau ? L'<b>armurerie juste à côté</b> en vend."},
+    {"icon": "star", "text": "Sans couteau, l'option pour graver reste <b>grisée</b>."}
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 3/3",
+   "title": "Gravez <g>J+L</g>",
+   "points": [
+    {"icon": "pin", "text": "Arrive avec <b>Jason et Lucia ensemble</b>, à pied, au pied du tronc."},
+    {"icon": "eye", "text": "Fais le tour de l'arbre jusqu'à voir l'option, puis <b>Triangle</b> (PS5) ou <b>Y</b> (Xbox)."},
+    {"icon": "flame", "text": "Petite scène, nouveau dialogue et <b>gros bond de la jauge</b> du couple."}
+   ],
+   "next": "LE PIÈGE EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Attention",
+   "step": "Avant d'y aller",
+   "title": "Le <g>cadenas</g>",
+   "points": [
+    {"icon": "lock", "text": "Un <b>cadenas</b> à côté du cœur ? Selon les joueurs, la jauge est <b>bloquée à ce moment de l'histoire</b>."},
+    {"icon": "trophy", "text": "Rockstar n'a donné <b>aucun chiffre</b> : « l'un des plus gros bonus », selon les joueurs."},
+    {"icon": "star", "text": "Graver <b>plusieurs fois</b> pour cumuler ? <b>Pas confirmé</b> pour l'instant."}
+   ],
+   "warn": {
+    "title": "Le reste de la relation",
+    "text": "Sorties, messages, braquages à deux : le Secret n°1, sur mon profil."
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Ton cœur est<br>à <g>combien</g> sur 4 ?",
+   "comment": "Réponds 1, 2, 3 ou 4 après avoir gravé l'arbre.",
+   "share": "Envoie-le à ton pote qui néglige Lucia",
+   "rdv": "Le secret GTA 6 n°6 demain à 10 h"
+  }
+ ]
+}
