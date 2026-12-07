@@ -30,7 +30,7 @@ Règles qui valent pour tous les sujets :
 | Jeu. 10/12 | 12 h | Mème « ma copine qui me regarde payer la manucure de Lucia » | programmé |
 | Lun. 7/12 | 10 h | Secret n°5 : graver J+L sur l'arbre Old Goliath (relation partie 2) | brouillon le 7/12 |
 | Lun. 7/12 | 20 h | Ce que tu ne savais pas sur GTA 6 (8 détails cachés) | brouillon le 7/12 |
-| À caler | 20 h | Podium des caisses (les 3 plus likées de chaque catégorie du défi garage) | reporté le 7/12 : photos des commentaires à envoyer par Romain |
+| ~~À caler~~ | ~~20 h~~ | ~~Podium des caisses~~ | abandonné par Romain le 7/12 (le défi garage n'a pas marché) |
 | Jeu. 10/12 | 20 h | Game Awards : GTA 6 nommé combien de fois, va-t-il tout rafler ? (nombre de nominations à revérifier) | idée |
 | Ven. 11/12 | 10 h | Game Awards : les résultats | idée |
 | Dim. 6/12 | 17 h 30 | Mème Trevor « pas sorti sur PC » (avancé du 15/12, demande de Romain ; aucune version PC annoncée au 6/12) | programmé |
