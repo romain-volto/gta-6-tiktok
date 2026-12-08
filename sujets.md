@@ -25,6 +25,7 @@ Règles qui valent pour tous les sujets :
 | Dim. 6/12 | 12 h | Mème « temps d'écran » (The Office) | programmé |
 | Dim. 6/12 | 20 h | Look 2 de Lucia | programmé |
 | Lun. 7/12 | 12 h | Mème Mandy / Shirley | programmé |
+| Mar. 8/12 | 10 h | Secret n°6 : semer la police après un braquage (braquages partie 2) | brouillon le 8/12 |
 | Mar. 8/12 | 12 h | Mème « GTA 6 selon ta plateforme » (PC = YouTube) | programmé |
 | Dim. 6/12 | 15 h | Mème tenues Jason / Lucia (avancé du 9/12, demande de Romain) | programmé |
 | Jeu. 10/12 | 12 h | Mème « ma copine qui me regarde payer la manucure de Lucia » | programmé |
