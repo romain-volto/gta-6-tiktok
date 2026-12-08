@@ -1,0 +1,149 @@
+{
+ "sujet": "Secret GTA 6 n°6 (mardi 8/12 à 10 h) : braquages partie 2, semer la police après un braquage (idée prioritaire du 8/12, bilan du 6/12 : le Secret n°4 braquages a fait près de 4 fois la médiane). Angle neuf : la police, pas les coffres ni les véhicules (déjà faits). Sources lues le 8/12 : gtabase.com (guide du système de recherche : icônes, Heat, se baisser dans une voiture garée Rond / B, Focus pour repérer les flics absents de la mini-carte, tuer des flics rend la police plus agressive, caméras sur place effaçables, cloud non, masque avant le crime retiré hors de vue, arrêté = argent sur soi perdu, dépôt au distributeur), gtaculture.com (30/11 : 6 étoiles, changer de tenue avec rechange dans le coffre, changer de voiture, séparer Jason et Lucia, ranger l'arme, zones chaudes, 6 étoiles impossibles à semer normalement), space4games.com (29/11 : ligne de vue, sortir de la zone sur la carte, Pay 'n' Spray, couleurs des étoiles grises et rouges, icônes rouges, enregistreur des caméras, cloud), insertfuture.com (27/11 : 4 étoiles d'un coup sur un coffre de banque, se baisser Rond / B, icônes, étoiles rouges = reconnu dans la zone, 6 étoiles), gtapilot.com (3/12 : virages serrés et petites routes, sortir du cercle, se baisser dans une voiture garée, étoiles grises / rouges, arrêté = argent perdu, BuckMe à l'abri) ; 4 étoiles sur un coffre aussi chez gta6activities, timesaver.gg, gamertagmythras, alcasthq et Red Bull. Couverture : banque/IMG_4708.png (moitié GTA 6, comparaison GTA 5 / GTA 6 de u/No_Tomatillo1695 sur r/GTA6), étiquette « GTA 6 » et interface retirées au recadrage ; crédit à faire par Romain.",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "SECRET N°6 · BRAQUAGES",
+   "badge": "Partie 2",
+   "title_lines": [
+    "4 étoiles d'un coup ?",
+    "Sème les <g>flics</g>"
+   ],
+   "title_size": 108,
+   "image": "img/couverture-braqueur.jpg",
+   "image_top": 520,
+   "image_height": 700,
+   "photo_tag": "Secret n°6 · Braquages partie 2",
+   "ring": {
+    "x": 700,
+    "y": 335,
+    "r": 140,
+    "label": "Le masque"
+   },
+   "rewards": [
+    "+ 0 étoile",
+    "+ Butin gardé"
+   ],
+   "pill": "LES 5 RÉFLEXES EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°6",
+   "sub": "Braquages, partie 2",
+   "hud": {
+    "plus": "COFFRE BRAQUÉ",
+    "stars": 4
+   },
+   "chip": "En 5 réflexes",
+   "title": "Sème-<g>les</g>",
+   "title_size": 150,
+   "memo": {
+    "points": [
+     "<b>Masque</b> avant d'entrer, retiré hors de vue",
+     "Casse la <b>ligne de vue</b>, sors du cercle",
+     "Change de <b>tenue</b> : rechange dans ton coffre",
+     "Change de <b>voiture</b> ou repeins-la",
+     "<b>Range ton arme</b>, sépare Jason et Lucia"
+    ],
+    "warn": {
+     "title": "À 6 étoiles, c'est fini",
+     "text": "Impossible de les semer comme d'habitude."
+    }
+   },
+   "pill": "ABONNE-TOI · LES ICÔNES EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 1/3 · Comprendre",
+   "title": "Lis les <g>icônes</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "Sous les étoiles, des <b>icônes rouges</b> : ce que la police sait de toi (visage, tenue, voiture, arme, partenaire, caméra)."
+    },
+    {
+     "icon": "star",
+     "text": "Étoiles <b>grises</b> : ils te cherchent sans te voir. <b>Rouges</b> : semés, mais on te reconnaît dans le quartier."
+    },
+    {
+     "icon": "lock",
+     "text": "Le coffre d'une banque : <b>4 étoiles</b> d'un coup. Prévois ta fuite avant d'entrer."
+    }
+   ],
+   "next": "COMMENT FUIR EN SLIDE 4 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 2/3 · Fuir",
+   "title": "Casse la <g>vue</g>",
+   "points": [
+    {
+     "icon": "map",
+     "text": "Ruelles, virages serrés, petites routes : sors du <b>cercle</b> affiché sur la carte."
+    },
+    {
+     "icon": "car",
+     "text": "Dans une voiture garée, <b>Rond</b> (PS5) ou <b>B</b> (Xbox) pour te baisser : les patrouilles passent."
+    },
+    {
+     "icon": "eye",
+     "text": "Les flics ne sont pas sur la mini-carte : le <b>Focus</b> te les montre."
+    }
+   ],
+   "warn": {
+    "title": "Ne tue pas de flics",
+    "text": "La police revient encore plus fort."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 3/3 · Disparaître",
+   "title": "Efface les <g>indices</g>",
+   "points": [
+    {
+     "icon": "key",
+     "text": "Garde une <b>tenue de rechange</b> dans le coffre de ta voiture perso, change-toi hors de vue."
+    },
+    {
+     "icon": "car",
+     "text": "<b>Change de voiture</b> ou repeins-la au Pay 'n' Spray : l'icône voiture saute."
+    },
+    {
+     "icon": "smg",
+     "text": "<b>Range ton arme</b> et sépare <b>Jason et Lucia</b> : deux icônes de moins."
+    }
+   ],
+   "next": "LE PIÈGE DES CAMÉRAS EN SLIDE 6 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Attention",
+   "step": "Le piège",
+   "title": "Les <g>caméras</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "Les images des caméras s'effacent à l'<b>enregistreur</b>, dans l'arrière-boutique."
+    },
+    {
+     "icon": "lock",
+     "text": "Celles envoyées dans le <b>cloud</b> ne s'effacent pas : tire sur les caméras avant qu'elles te voient."
+    },
+    {
+     "icon": "cash",
+     "text": "Arrêté, tu perds le cash sur toi : dépose-le au <b>distributeur</b> avant un gros coup."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ton record<br>d'<g>étoiles</g> ?",
+   "comment": "Réponds de 1 à 6 : ton pire niveau de recherche.",
+   "share": "Envoie-le à ton pote qui finit toujours arrêté",
+   "rdv": "Le secret GTA 6 n°7 demain à 10 h"
+  }
+ ]
+}
