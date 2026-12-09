@@ -32,6 +32,10 @@ Règles qui valent pour tous les sujets :
 | Lun. 7/12 | 10 h | Secret n°5 : graver J+L sur l'arbre Old Goliath (relation partie 2) | brouillon le 7/12 |
 | Lun. 7/12 | 20 h | Ce que tu ne savais pas sur GTA 6 (8 détails cachés) | brouillon le 7/12 |
 | ~~À caler~~ | ~~20 h~~ | ~~Podium des caisses~~ | abandonné par Romain le 7/12 (le défi garage n'a pas marché) |
+| Mer. 9/12 | 10 h | Secret n°7 : la mise à jour du 8/12 (3 missions bloquées réparées) | programmé |
+| Mer. 9/12 | 12 h | Mème « groupe WhatsApp week-end à la mer » | programmé |
+| Mer. 9/12 | 20 h | Ce que GTA 6 fait mieux que tous les autres GTA | programmé |
+| Jeu. 10/12 | 10 h | Secret n°8 : baisser son profil Psycho (promis le 9/12) | idée vérifiée (historique.md) |
 | Jeu. 10/12 | 20 h | Game Awards : GTA 6 nommé combien de fois, va-t-il tout rafler ? (nombre de nominations à revérifier) | idée |
 | Ven. 11/12 | 10 h | Game Awards : les résultats | idée |
 | Dim. 6/12 | 17 h 30 | Mème Trevor « pas sorti sur PC » (avancé du 15/12, demande de Romain ; aucune version PC annoncée au 6/12) | programmé |
@@ -89,7 +93,7 @@ Fin du jeu (aucun spoiler sur les fins) :
 ## Carrousels du soir (20 h depuis le 3/12)
 
 - Tout savoir sur Delores, le serpent de Jason (suite du mème record du compte).
-- « Ce que GTA 6 fait mieux que tous les autres GTA » (suite de « Ce qui déçoit », 35 K vues), question finale « Déçu ou conquis ? ».
+- ~~« Ce que GTA 6 fait mieux que tous les autres GTA » (suite de « Ce qui déçoit », 35 K vues), question finale « Déçu ou conquis ? ».~~ : fait le 9/12 à 20 h
 - ~~GTA 6 te laisse faire ça ? (découvertes inattendues)~~ : fait le 5/12 à 20 h
 - ~~Ce que tu ne savais pas sur GTA 6 (détails cachés)~~ : fait le 7/12 à 20 h
 - Vice City contre le vrai Miami (seulement quand Romain aura mis des photos du vrai Miami dans la banque)
