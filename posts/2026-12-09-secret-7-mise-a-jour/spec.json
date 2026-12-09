@@ -1,0 +1,119 @@
+{
+ "sujet": "Secret GTA 6 n°7 (mercredi 9/12 à 10 h) : actu de moins de 24 h, la mise à jour du 8/12 (Title Update 930.087.001 ; PS5 1.003.001, 612 Mo selon la région ; Xbox 1.0.3.1, 1,77 Go). Règle : un jour de vidéo, l'actu remplace l'astuce de 10 h ; angle utile (missions bloquées réparées) gardé dans la série pour tenir la promesse du Secret n°6. Sources lues le 9/12 : Kotaku (Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That), GameRant (patch notes December 8), RockstarINTEL (1.0.3.1 rollout, tailles), gamevexo (1.003.001, 13 correctifs, aucun nouveau contenu, météo non corrigée), talkwithtech (tailles, aucun nouveau contenu). Fully Catered chapitre 4 : Kotaku + gamevexo. Retiré (une seule source) : le glitch d'argent du sac (talkwithtech seulement), le chapitre de The Cartel Heist, le garage de la Thrax. Pas de capture de ces missions dans banque/ : fiche mémo en slide 1.",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°7",
+   "sub": "Mise à jour du 8 décembre",
+   "chip": "SECRET N°7",
+   "badge": "Mise à jour",
+   "title": "Mission <g>bloquée</g> ?",
+   "title_size": 128,
+   "memo": {
+    "points": [
+     "<b>Fully Catered</b> : en double, plantage à la fin",
+     "<b>Power Play</b> : photos et tableau blanc",
+     "<b>The Cartel Heist</b> : sacs d'explosifs disparus",
+     "Les 3 sont <b>réparées</b> : mets ton jeu à jour"
+    ],
+    "warn": {
+     "title": "La météo attendra",
+     "text": "Elle n'est pas dans cette mise à jour."
+    }
+   },
+   "pill": "ABONNE-TOI · LE DÉTAIL EN SLIDE 2 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Les 3 missions réparées",
+   "title": "Enfin <g>débloqué</g>",
+   "points": [
+    {
+     "icon": "phone",
+     "text": "<b>Fully Catered</b> (chapitre 4) apparaissait <b>deux fois</b> dans la liste et plantait à la fin. Avant, il n'y avait qu'une astuce pour contourner."
+    },
+    {
+     "icon": "eye",
+     "text": "<b>Power Play</b> : impossible de <b>photographier</b> les objectifs ou de <b>retourner le tableau blanc</b>."
+    },
+    {
+     "icon": "lock",
+     "text": "<b>The Cartel Heist</b> : après une mort, les <b>sacs d'explosifs</b> disparaissaient du van."
+    }
+   ],
+   "next": "LES AUTRES CORRECTIFS EN SLIDE 3 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Correctifs",
+   "step": "Ce qui change aussi",
+   "title": "Et <g>aussi</g>",
+   "rows": [
+    {
+     "k": "Sauvegarde",
+     "v": "la sauvegarde auto marche mieux"
+    },
+    {
+     "k": "Étoiles",
+     "v": "niveau de recherche mal appliqué : corrigé"
+    },
+    {
+     "k": "Garage",
+     "v": "plus bloqué dans le Joey's Mod Shop"
+    },
+    {
+     "k": "Téléphone",
+     "v": "plus de chute à travers la carte"
+    },
+    {
+     "k": "Persos",
+     "v": "plus invisibles ni fondus ensemble"
+    },
+    {
+     "k": "Image",
+     "v": "brume de chaleur et décors qui surgissent"
+    },
+    {
+     "k": "Textes",
+     "v": "traductions et boutique corrigées"
+    }
+   ],
+   "k_width": 250,
+   "row_size": 34,
+   "row_pad": 18,
+   "next": "CE QUI NE CHANGE PAS EN SLIDE 4 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Attention",
+   "step": "Ce qui ne change pas",
+   "title": "Pas de <g>nouveauté</g>",
+   "points": [
+    {
+     "icon": "star",
+     "text": "Que des <b>correctifs</b> : aucun nouveau contenu, rien sur <b>GTA 6 Online</b>."
+    },
+    {
+     "icon": "phone",
+     "text": "Taille : <b>612 Mo</b> sur PS5 (selon la région), <b>1,77 Go</b> sur Xbox Series."
+    },
+    {
+     "icon": "map",
+     "text": "Les soucis de <b>météo</b> ne sont pas dans la liste de Rockstar cette fois."
+    }
+   ],
+   "warn": {
+    "title": "Mission toujours bloquée ?",
+    "text": "Vérifie que ta version est bien la dernière."
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Bloqué <g>toi aussi</g> ?",
+   "comment": "Réponds avec le nom de la mission qui t'a bloqué.",
+   "share": "Envoie-le à ton pote coincé dans Fully Catered",
+   "rdv": "Secret n°8 demain 10 h : ton profil Psycho"
+  }
+ ]
+}

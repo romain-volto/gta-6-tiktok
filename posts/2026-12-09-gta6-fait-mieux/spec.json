@@ -1,0 +1,138 @@
+{
+ "sujet": "Carrousel de 20 h du mercredi 9/12 (idée prioritaire datée du 9/12, bilan du 6/12) : « Ce que GTA 6 fait mieux que tous les autres GTA », suite de « Ce qui déçoit » (format 8, sans spoiler). Sources lues le 9/12 : critique Kotaku (Zack Zwiezen, 18/11 : changer librement entre Jason et Lucia, chacun continue sa vie ; persos les plus crédibles de Rockstar ; bus et trains avec horaires et passagers ; plus de voitures sur la route que GTA V ; cheveux mouillés, sueur ; article et réseaux sociaux qui suivent tes actions ; slim jim et cloneur de clés ; 30 fps même sur PS5 Pro) et Cinelinx (3/12, 10/10 : intérieurs à explorer pleins de détails, bus et trains, vêtements mouillés jusqu'à la ligne d'eau, boue, changement de perso sans coupure, relation et profil criminel = nouveautés, réseaux sociaux du téléphone, trafic plus naturel). 99 sur Metacritic à la sortie, meilleure note de Rockstar devant GTA IV : Notebookcheck, TechPowerUp, Dexerto, GGRecon. Couverture : banque/IMG_4710.png (comparaison GTA 5 / GTA 6 de u/No_Tomatillo1695 sur r/GTA6, étiquettes GTA 5 / GTA 6 de l'auteur gardées, interface Reddit retirée) ; crédit à faire par Romain.",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "SUITE DE CE QUI DÉÇOIT",
+   "badge": "Partie 2",
+   "title_lines": [
+    "Mieux que GTA 5 ?",
+    "Les <g>preuves</g>"
+   ],
+   "title_size": 110,
+   "image": "img/couverture-gta5-gta6.jpg",
+   "image_top": 520,
+   "image_height": 708,
+   "rewards": [
+    "+ 99 Metacritic",
+    "+ Bus et trains"
+   ],
+   "pill": "LE RECORD EN SLIDE 6 →",
+   "photo_tag": "Partie 2 · Ce qui déçoit"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Ce qui déçoit, partie 2",
+   "sub": "Ce que GTA 6 fait mieux",
+   "chip": "En 5 preuves",
+   "title": "Mieux que <g>GTA 5</g>",
+   "title_size": 140,
+   "memo": {
+    "points": [
+     "<b>99</b> sur Metacritic, record de Rockstar",
+     "Passe de <b>Jason</b> à <b>Lucia</b> quand tu veux",
+     "<b>Bus et trains</b> avec horaires et passagers",
+     "Des <b>intérieurs</b> à explorer partout",
+     "<b>Cheveux mouillés</b>, sueur, boue sur les habits"
+    ],
+    "warn": {
+     "title": "Toujours raté : 30 fps",
+     "text": "Même sur PS5 Pro, selon Kotaku."
+    }
+   },
+   "pill": "ABONNE-TOI · LE COUPLE EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Preuve 1",
+   "step": "Le duo",
+   "title": "Jason <g>et</g> Lucia",
+   "points": [
+    {
+     "icon": "phone",
+     "text": "Tu changes de perso <b>quand tu veux</b>, sans coupure : l'autre <b>continue sa vie</b> de son côté."
+    },
+    {
+     "icon": "star",
+     "text": "Pour Kotaku, ce sont les persos <b>les plus crédibles</b> jamais faits par Rockstar."
+    },
+    {
+     "icon": "flame",
+     "text": "Deux systèmes jamais vus dans un GTA : la <b>relation</b> du couple et le <b>profil criminel</b>."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Preuve 2",
+   "step": "Une vraie ville",
+   "title": "Vice City <g>vit</g>",
+   "points": [
+    {
+     "icon": "map",
+     "text": "<b>Bus et trains</b> qui roulent avec des horaires et de vrais passagers."
+    },
+    {
+     "icon": "car",
+     "text": "<b>Plus de voitures</b> sur la route que dans GTA 5, un trafic plus naturel."
+    },
+    {
+     "icon": "key",
+     "text": "Des <b>intérieurs</b> partout, pleins de détails qu'on ne voit pas au premier passage."
+    }
+   ],
+   "next": "LES DÉTAILS FOUS EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Preuve 3",
+   "step": "Les détails",
+   "title": "Le <g>détail</g> fou",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "<b>Cheveux mouillés</b>, sueur dans le dos, habits trempés <b>jusqu'à la ligne d'eau</b>, boue sur les chaussures."
+    },
+    {
+     "icon": "phone",
+     "text": "Après un coup, un <b>article</b> et des posts sur les <b>réseaux du jeu</b> parlent de toi."
+    },
+    {
+     "icon": "key",
+     "text": "Voler une voiture devient un jeu : <b>slim jim</b> et <b>cloneur de clés</b>."
+    }
+   ],
+   "next": "LE RECORD EN SLIDE 6 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Preuve 4",
+   "step": "La note",
+   "title": "Le <g>record</g>",
+   "rows": [
+    {
+     "k": "GTA 6",
+     "v": "<b>99</b> sur Metacritic à la sortie"
+    },
+    {
+     "k": "GTA IV",
+     "v": "98 : l'ancien record de Rockstar"
+    },
+    {
+     "k": "GTA 5",
+     "v": "97"
+    }
+   ],
+   "k_width": 200,
+   "row_size": 40,
+   "next": "DÉÇU OU CONQUIS ? EN SLIDE 7 →"
+  },
+  {
+   "type": "cta",
+   "title": "Déçu ou <g>conquis</g> ?",
+   "comment": "Réponds DÉÇU ou CONQUIS, et dis pourquoi.",
+   "share": "Envoie-le à ton pote qui dit que GTA 5 était mieux",
+   "rdv": "Le secret n°8 demain à 10 h"
+  }
+ ]
+}
