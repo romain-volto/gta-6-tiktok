@@ -1,0 +1,149 @@
+{
+ "sujet": "Carrousel de 20 h du jeudi 10/12 (idée prioritaire datée du 10/12, à la place du format 4) : GTA 6 nommé 8 fois aux Game Awards 2026, va-t-il tout rafler ? Sources lues le 10/12 : G2A News (18/11 : 8 nominations, éligible car sorti avant le 20/11 21 h PT, Peacock Theater le 10/12, nommés au jeu de l'année), Voodoo Esports vdoesports.gg (6/12 : 8 nominations, le plus de tous les jeux ; 7 h 30 du soir heure de New York = 1 h 30 à Paris ; Manni L. Perez, Lucia, nommée meilleure performance ; « The Music of Grand Theft Auto VI » en live sur scène ; RDR2 : 8 nominations et 4 trophées en 2018), AccountShark (17/11 : 8 catégories, 6 nommés au jeu de l'année, Control Resonant et Resident Evil Requiem 6 nominations, 4 h 30 PT ; Clair Obscur 9 trophées en 2025), GTA BOOM (6/12 : la musique de GTA 6 sur scène le 10/12) ; record de Clair Obscur : PC Gamer, Push Square, TechRadar, Guinness World Records. Pas de photo : aucune capture adaptée dans banque/ (hook bignum).",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Game Awards 2026",
+   "sub": "Cette nuit, 1 h 30",
+   "hud": {
+    "plus": "JEU DE L'ANNÉE ?",
+    "stars": 5
+   },
+   "chip": "Record de l'année",
+   "title": "GTA 6 va-t-il <g>tout rafler</g> ?",
+   "title_size": 130,
+   "bignum": {
+    "num": "8",
+    "text": "nominations<br><g>Game Awards</g>"
+   },
+   "pill": "LES 8 CATÉGORIES EN SLIDE 2 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Game Awards",
+   "step": "Les 8 catégories",
+   "title": "Nommé <g>partout</g>",
+   "rows": [
+    {
+     "k": "1",
+     "v": "<b>Jeu de l'année</b>"
+    },
+    {
+     "k": "2",
+     "v": "Meilleure réalisation"
+    },
+    {
+     "k": "3",
+     "v": "Meilleure histoire"
+    },
+    {
+     "k": "4",
+     "v": "Meilleure direction artistique"
+    },
+    {
+     "k": "5",
+     "v": "Meilleure musique"
+    },
+    {
+     "k": "6",
+     "v": "Meilleur son"
+    },
+    {
+     "k": "7",
+     "v": "Meilleur jeu d'action-aventure"
+    },
+    {
+     "k": "8",
+     "v": "Meilleure performance : <b>Manni L. Perez</b>, Lucia"
+    }
+   ],
+   "k_width": 90,
+   "row_size": 34,
+   "row_pad": 14,
+   "top": 470,
+   "next": "SES 5 RIVAUX EN SLIDE 3 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Jeu de l'année",
+   "step": "Les rivaux",
+   "title": "Ses <g>5 rivaux</g>",
+   "rows": [
+    {
+     "k": "Capcom",
+     "v": "<b>Resident Evil Requiem</b> (6 nominations)"
+    },
+    {
+     "k": "Remedy",
+     "v": "<b>Control Resonant</b> (6 nominations)"
+    },
+    {
+     "k": "S-Game",
+     "v": "<b>Phantom Blade Zero</b>"
+    },
+    {
+     "k": "IO",
+     "v": "<b>007 First Light</b>"
+    },
+    {
+     "k": "Nintendo",
+     "v": "<b>Zelda : Ocarina of Time</b>"
+    }
+   ],
+   "k_width": 230,
+   "row_size": 36,
+   "next": "LE RECORD À BATTRE EN SLIDE 4 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Le record",
+   "step": "À battre",
+   "title": "Le <g>record</g>",
+   "rows": [
+    {
+     "k": "2025",
+     "v": "Clair Obscur : <b>9 trophées</b>, le record"
+    },
+    {
+     "k": "2018",
+     "v": "Red Dead Redemption 2 : 8 nominations, <b>4 trophées</b>"
+    },
+    {
+     "k": "2026",
+     "v": "GTA 6 : <b>8 nominations</b>, le plus de l'année"
+    }
+   ],
+   "k_width": 150,
+   "row_size": 38,
+   "next": "CE QUI SE PASSE CETTE NUIT EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Cette nuit",
+   "step": "Le programme",
+   "title": "Rendez-vous à <g>1 h 30</g>",
+   "points": [
+    {
+     "icon": "star",
+     "text": "Cérémonie à <b>Los Angeles</b>, en direct à <b>1 h 30</b> en France, dans la nuit de jeudi à vendredi."
+    },
+    {
+     "icon": "flame",
+     "text": "<b>La musique de GTA 6</b> jouée en live sur la scène, un soir seulement."
+    },
+    {
+     "icon": "trophy",
+     "text": "<b>Manni L. Perez</b>, l'actrice de Lucia, face aux meilleures performances de l'année."
+    }
+   ],
+   "next": "TON PRONO EN SLIDE 6 →"
+  },
+  {
+   "type": "cta",
+   "title": "Combien de<br><g>trophées</g> ?",
+   "comment": "Donne ton prono de 0 à 8 en commentaire.",
+   "share": "Envoie-le à ton pote qui parie sur Resident Evil",
+   "rdv": "Les résultats demain à 10 h"
+  }
+ ]
+}

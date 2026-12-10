@@ -1,0 +1,160 @@
+{
+ "sujet": "Secret GTA 6 n°8 (jeudi 10/12 à 10 h, promis par le Secret n°7 et le 20 h du 9/12) : baisser son profil criminel Psycho. Sources lues le 10/12 : Vice (27/11 : 5 niveaux, flèche droite de la croix ou onglet Jason & Lucia, non létal sur les membres en Focus, bonus Non-Lethal et Clean Getaway, nourrir et caresser les animaux errants, aider les PNJ en panne), allthings.how (textes d'aide du jeu : Professional, Hardened, Violent, Psycho, Irredeemable ; Irredeemable permanent ; Psycho = plus possible de se rendre ; Focus par les actions non létales en Professional / Hardened, par les tirs à la tête en Violent / Psycho ; légitime défense et menaces ne comptent pas), rarethief.com (bonus Clean Getaway, Non-Lethal, Undetected ; caméras ; légitime défense), dalilgames.com (icône qui se fissure en Psycho, CCTV classique effaçable, cloud non, Irrécupérable sans bonus de Focus), dexerto.fr (noms français Professionnel, Endurci, Violent, Psychopathe, Irrécupérable ; flèche droite ; nourrir les animaux errants et caresser chiens et chats ; plus de reddition en Psycho ; Irrécupérable permanent, recharger une ancienne sauvegarde), lexip.co et kingofgeek.com (mêmes points ; noms français indicatifs selon kingofgeek). Lien avec la fin : facteur selon Vice, Rare Thief, gta6story et Dalil (Professionnel pour Vice, Endurci suffit pour Rare Thief et gta6story) : écrit « selon les joueurs ». Retour à zéro avec le temps : non confirmé, retiré. Couverture : banque/IMG_4640.png (les 5 icônes du profil, capture Reddit r/GTA6 de u/Jules-Car3499), recadrée sur la bande des icônes sans l'interface, noms des niveaux ajoutés ; crédit à faire par Romain.",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "SECRET N°8 · PROFIL CRIMINEL",
+   "badge": "Secret n°8",
+   "title_lines": [
+    "Ton profil est <g>Psycho</g> ?",
+    "Redescends vite"
+   ],
+   "title_size": 108,
+   "image": "img/couverture-profil.jpg",
+   "image_top": 520,
+   "image_height": 700,
+   "photo_tag": "Secret n°8 · Avant Irrécupérable",
+   "ring": {
+    "x": 752,
+    "y": 297,
+    "r": 105,
+    "label": "Tu es là ?"
+   },
+   "rewards": [
+    "+ Profil Pro",
+    "+ Te rendre aux flics"
+   ],
+   "pill": "COMMENT EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°8",
+   "sub": "Profil criminel",
+   "chip": "En 5 réflexes",
+   "title": "Baisse ton <g>profil</g>",
+   "title_size": 130,
+   "memo": {
+    "points": [
+     "<b>Neutralise</b> : bras et jambes en Focus",
+     "Braquages <b>sans victime</b>",
+     "<b>Nourris et caresse</b> chiens et chats",
+     "<b>Aide</b> les gens en panne",
+     "Efface les <b>caméras</b>"
+    ],
+    "warn": {
+     "title": "Irrécupérable = définitif",
+     "text": "Recharge une vieille sauvegarde."
+    }
+   },
+   "pill": "ABONNE-TOI · LES 5 NIVEAUX EN SLIDE 3 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Mission",
+   "step": "Les 5 niveaux",
+   "title": "Du <g>meilleur</g> au pire",
+   "rows": [
+    {
+     "k": "Professionnel",
+     "v": "le top : le <b>Focus</b> monte avec le non létal"
+    },
+    {
+     "k": "Endurci",
+     "v": "même bonus de Focus"
+    },
+    {
+     "k": "Violent",
+     "v": "Focus seulement avec des <b>tirs à la tête</b>"
+    },
+    {
+     "k": "Psycho",
+     "v": "tu ne peux <b>plus te rendre</b> à la police"
+    },
+    {
+     "k": "Irrécupérable",
+     "v": "<b>définitif</b> sur ta sauvegarde"
+    }
+   ],
+   "k_width": 330,
+   "row_size": 36,
+   "row_pad": 20,
+   "next": "OÙ LE VOIR EN SLIDE 4 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 1/3 · Vérifier",
+   "title": "Où le <g>voir</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "En jeu, <b>maintiens la flèche droite</b> de la croix : l'icône du diable s'affiche."
+    },
+    {
+     "icon": "phone",
+     "text": "Ou <b>Pause</b>, onglet <b>Jason & Lucia</b>, ligne Profil criminel."
+    },
+    {
+     "icon": "flame",
+     "text": "En Psycho, l'icône <b>se fissure</b> : c'est le dernier avertissement."
+    }
+   ],
+   "next": "CE QUI LE FAIT MONTER EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Attention",
+   "step": "Étape 2/3 · Éviter",
+   "title": "Ce qui le fait <g>monter</g>",
+   "points": [
+    {
+     "icon": "smg",
+     "text": "Tuer des <b>civils sans défense</b> ou des gens qui <b>fuient</b>."
+    },
+    {
+     "icon": "star",
+     "text": "Tuer des <b>flics</b>, surtout en série."
+    },
+    {
+     "icon": "fox",
+     "text": "Tuer des <b>animaux domestiques</b>."
+    }
+   ],
+   "warn": {
+    "title": "Ne compte pas",
+    "text": "La légitime défense et les menaces."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 3/3 · Redescendre",
+   "title": "Joue <g>propre</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "En <b>Focus</b>, vise les <b>bras et les jambes</b> : tu neutralises sans tuer."
+    },
+    {
+     "icon": "cash",
+     "text": "Refais des braquages <b>sans victime</b> : vise les bonus <b>Non-Lethal</b> et <b>Clean Getaway</b>."
+    },
+    {
+     "icon": "key",
+     "text": "Les caméras classiques s'effacent à l'<b>enregistreur</b>, celles du cloud non."
+    }
+   ],
+   "warn": {
+    "title": "Pour la fin du jeu",
+    "text": "Le profil compte, selon les joueurs : vise Professionnel ou Endurci."
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Ton profil<br>en ce <g>moment</g> ?",
+   "comment": "Réponds PRO, ENDURCI, VIOLENT, PSYCHO ou IRRÉCUPÉRABLE.",
+   "share": "Envoie-le à ton pote qui roule sur les trottoirs",
+   "rdv": "Les résultats des Game Awards demain à 10 h"
+  }
+ ]
+}
