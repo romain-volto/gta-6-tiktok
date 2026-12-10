@@ -35,9 +35,9 @@ Règles qui valent pour tous les sujets :
 | Mer. 9/12 | 10 h | Secret n°7 : la mise à jour du 8/12 (3 missions bloquées réparées) | programmé |
 | Mer. 9/12 | 12 h | Mème « groupe WhatsApp week-end à la mer » | programmé |
 | Mer. 9/12 | 20 h | Ce que GTA 6 fait mieux que tous les autres GTA | programmé |
-| Jeu. 10/12 | 10 h | Secret n°8 : baisser son profil Psycho (promis le 9/12) | idée vérifiée (historique.md) |
-| Jeu. 10/12 | 20 h | Game Awards : GTA 6 nommé combien de fois, va-t-il tout rafler ? (nombre de nominations à revérifier) | idée |
-| Ven. 11/12 | 10 h | Game Awards : les résultats | idée |
+| Jeu. 10/12 | 10 h | Secret n°8 : baisser son profil Psycho (promis le 9/12) | programmé, id Metricool 461910877 |
+| Jeu. 10/12 | 20 h | Game Awards : GTA 6 nommé 8 fois, va-t-il tout rafler ? | programmé, id Metricool 461910897 |
+| Ven. 11/12 | 10 h | Game Awards : les résultats (promis par les posts du 10/12 ; cérémonie le 10/12 à 1 h 30 heure de Paris, Peacock Theater) | idée |
 | Dim. 6/12 | 17 h 30 | Mème Trevor « pas sorti sur PC » (avancé du 15/12, demande de Romain ; aucune version PC annoncée au 6/12) | programmé |
 | Sam. 19/12 | 20 h | 1 mois de GTA 6 : ce que tout le monde a raté | idée |
 
@@ -62,7 +62,7 @@ Couple Jason et Lucia :
 - Tenues de couple (18 % des posts sur Jason et Lucia en parlent, radar TikTok du 1/12).
 
 Profil criminel :
-- Baisser son profil Psychopathe : les niveaux, ce qui fait monter et descendre, ce que ça change (noms français à vérifier).
+- ~~Baisser son profil Psychopathe~~ : fait le 10/12 (Secret n°8).
 
 Argent :
 - Nouveau guide chiffré : revente de voitures volées, missions qui paient le plus, BuckMe. Jamais les sujets déjà faits (coffres des banques, glitch 50 000 $, code 250 000 $).
