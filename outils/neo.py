@@ -14,8 +14,9 @@ Spec : {"skin": "choc" | "quiz" | "recherche", "slides": [...]}
 - skin "quiz" (vrai ou faux, la réponse est sur la slide suivante) :
     question : kind "question", label, image, text, hint
     réponse  : kind "reponse", verdict "VRAI" ou "FAUX", image, text, next ("Question 2")
+    fin      : kind "fin", stick ("TON SCORE ?"), image (fond), text, max (3), comment, rdv
 - skin "recherche" (une barre de recherche avec la question que les joueurs tapent, la réponse dessous) :
-    slide : query, image, pos, answer [lignes, crochets = surligné], sub, ring {x, y, r} (cercle sur la capture, en px affichés)
+    slide : query, image, pos, answer [lignes, crochets = surligné], sub, ring {x, y, r, label} (cercle sur la capture, en px affichés)
 Le skin "natif" (astuce au format mème) se fait avec outils/meme.py.
 Règles inchangées : français, pas d'emoji, pas de @, infos vérifiées dans 2 sources, rien d'important sous 1 500 px.
 """
@@ -38,7 +39,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#08080A;color:#f
 .abs{position:absolute}
 .bg{position:absolute;left:-70px;top:-70px;width:1220px;height:2060px;object-fit:cover;filter:blur(36px) brightness(.42) saturate(1.25)}
 .ln{white-space:nowrap}
-.ln+.ln{margin-top:8px}
+.ln+.ln{margin-top:22px}
 .hl{background:#FFD21F;color:#0B0B0D;padding:2px 20px 0;display:inline-block}
 .tag{font:900 26px Inter;letter-spacing:3px;padding:10px 16px 9px;border-radius:8px;text-transform:uppercase;white-space:nowrap}
 .tag.red{background:#FF2D46;color:#fff}
@@ -63,6 +64,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#08080A;color:#f
 .pill{position:absolute;left:60px;width:960px;height:124px;border-radius:62px;background:#fff;display:flex;align-items:center;gap:22px;padding:0 40px;
       box-shadow:0 16px 40px rgba(0,0,0,.5)}
 .pill span{font:800 46px Inter;color:#111;white-space:nowrap}
+.pill svg,.pill .caret{flex:none}
+.fin{flex:1;padding:26px;border-radius:24px;font:900 38px Inter;text-align:center}
 .caret{width:5px;height:58px;background:#FF3D8B;margin-left:-12px}
 .shot{position:absolute;left:0;width:1080px;object-fit:cover;border-top:6px solid #fff;border-bottom:6px solid #fff}
 .ring{position:absolute;border-radius:50%;border:9px solid #FF3D8B;box-shadow:0 0 26px #FF3D8B,inset 0 0 22px rgba(255,61,139,.55)}
@@ -81,10 +84,24 @@ FIT = """() => {
     }
     while (g++ < 90 && [...box.querySelectorAll('.ln')].some(l => l.scrollWidth > max + 1)) { fs -= 2; box.style.fontSize = fs + 'px'; shrunk++; }
   }
+  for (const pl of document.querySelectorAll('.pill')) { const sp = pl.querySelector('span'); let f = 46; while (pl.scrollWidth > pl.clientWidth + 1 && f > 30) { f -= 1; sp.style.fontSize = f + 'px'; } }
   let bottom = 0;
   for (const e of document.querySelectorAll('.chk')) bottom = Math.max(bottom, Math.round(e.getBoundingClientRect().bottom));
   return {bottom, shrunk};
 }"""
+
+
+def typo(o):
+    """Espace insécable avant : ; ? ! et →, pour qu'une ligne ne commence jamais par un signe de ponctuation."""
+    if isinstance(o, str):
+        for c in ":;?!→":
+            o = o.replace(" " + c, "\u00a0" + c)
+        return o
+    if isinstance(o, list):
+        return [typo(x) for x in o]
+    if isinstance(o, dict):
+        return {k: (v if k in ("image", "pos") else typo(v)) for k, v in o.items()}
+    return o
 
 
 def uri(base, src):
@@ -99,7 +116,12 @@ def ring(s, top):
     r = s.get("ring")
     if not r:
         return ""
-    return f'<div class="ring" style="left:{r["x"] - r["r"]}px;top:{top + r["y"] - r["r"]}px;width:{2 * r["r"]}px;height:{2 * r["r"]}px"></div>'
+    out = f'<div class="ring" style="left:{r["x"] - r["r"]}px;top:{top + r["y"] - r["r"]}px;width:{2 * r["r"]}px;height:{2 * r["r"]}px"></div>'
+    if r.get("label"):
+        out += (f'<div style="position:absolute;left:{r["x"] + r["r"] - 30}px;top:{top + r["y"] - r["r"] - 18}px;transform:rotate(-3deg);background:#FF3D8B;color:#fff;'
+                f'font:900 34px Inter;letter-spacing:1px;padding:10px 18px;border-radius:14px;white-space:nowrap;text-transform:uppercase;'
+                f'box-shadow:0 6px 0 rgba(0,0,0,.5)">{r["label"]}</div>')
+    return out
 
 
 def choc(s, i, total, base):
@@ -128,12 +150,23 @@ def quiz(s, i, total, base):
     img = uri(base, s["image"])
     out = f'<img class="bg" src="{img}">'
     out += (f'<div class="abs" style="left:0;right:0;top:176px;text-align:center"><span class="tag line">{s.get("label", "Quiz GTA 6")}</span></div>'
-            '<div class="abs" style="left:0;right:0;top:256px;text-align:center"><span class="stick">VRAI OU FAUX ?</span></div>')
+            f'<div class="abs" style="left:0;right:0;top:256px;text-align:center"><span class="stick">{s.get("stick", "VRAI OU FAUX ?")}</span></div>')
+    if s.get("kind") == "fin":
+        chips = "".join(f'<div style="flex:1;height:150px;border-radius:26px;display:flex;align-items:center;justify-content:center;font:400 96px/1 Anton;padding-top:8px;'
+                        f'{"background:" + Y + ";color:#0B0B0D" if k == s.get("max", 3) else "background:rgba(255,255,255,.12);border:4px solid rgba(255,255,255,.4)"}">{k}</div>'
+                        for k in range(s.get("max", 3) + 1))
+        return out + (f'<div class="qtxt" style="top:520px">{s.get("text", "")}</div>'
+                      f'<div class="abs" style="left:90px;right:90px;top:740px;display:flex;gap:22px">{chips}</div>'
+                      f'<div class="qtxt" style="top:960px;font-size:50px">{s.get("comment", "")}</div>'
+                      '<div class="abs" style="left:90px;right:90px;top:1150px;display:flex;gap:22px">'
+                      '<div class="fin" style="background:rgba(255,255,255,.12);border:3px solid rgba(255,255,255,.35)">Enregistre</div>'
+                      '<div class="fin" style="background:#FF3D8B;box-shadow:0 0 30px rgba(255,61,139,.6)">Abonne-toi</div></div>'
+                      f'<div class="hint chk" style="top:1350px">{s.get("rdv", "")}</div>')
     out += f'<div class="frame" style="top:470px;height:520px"><img src="{img}" style="object-position:{s.get("pos", "50% 50%")}"></div>'
     if s.get("kind") == "reponse":
         col = G if s.get("verdict", "FAUX").upper() == "VRAI" else R
-        out += (f'<div class="stamp" style="right:50px;top:800px;color:{col};border:12px solid {col}">{s.get("verdict", "FAUX")}</div>'
-                f'<div class="qtxt chk" style="top:1090px;font-size:54px">{s.get("text", "")}</div>')
+        out += (f'<div class="stamp" style="right:50px;top:850px;color:{col};border:12px solid {col}">{s.get("verdict", "FAUX")}</div>'
+                f'<div class="qtxt chk" style="top:1130px;font-size:54px">{s.get("text", "")}</div>')
         if s.get("next"):
             out += (f'<div class="abs chk" style="left:0;right:0;top:1380px;text-align:center"><span style="display:inline-block;background:{Y};color:#0B0B0D;'
                     f'font:900 36px Inter;letter-spacing:2px;padding:20px 34px;border-radius:50px;text-transform:uppercase">{s["next"]} →</span></div>')
@@ -163,7 +196,7 @@ def render(spec_path):
     spec_path = pathlib.Path(spec_path).resolve()
     base = spec_path.parent
     spec = json.loads(spec_path.read_text())
-    slides, skin = spec["slides"], SKINS[spec.get("skin", "choc")]
+    slides, skin = [typo(x) for x in spec["slides"]], SKINS[spec.get("skin", "choc")]
     from playwright.sync_api import sync_playwright
     from PIL import Image
     tmp = pathlib.Path("/tmp") / f"neo-{base.name}"

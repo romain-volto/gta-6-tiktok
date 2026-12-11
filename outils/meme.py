@@ -11,6 +11,8 @@ Spec : {"slides": [{"image": "img/x.jpg", "text": "La situation…", "punch": "(
   sans bulle si "text" est vide.
 - contain : img_top et img_height (px, 200 et 1300 par défaut) pour laisser la place à une légende sur 2 lignes (ex. 300 et 1200).
 - punch : petite réplique en bas à droite de la capture (facultatif), punch_top pour la placer (en px, layouts "full" et "center"). text vide = pas de bulle.
+- foot : petite ligne centrée sous la capture (layout "center"), pour une précision ou un rendez-vous ; foot_style "note" (fond sombre, par défaut)
+  ou "cta" (fond rose) ; foot_top pour la placer (1424 px par défaut : elle doit finir au-dessus de 1 500 px).
 Règles : pas d'emoji ni de @ dans nos textes, images de la banque de Romain uniquement (dossier banque/ ou img/ du post).
 """
 import json, pathlib, sys
@@ -28,6 +30,9 @@ html,body{{width:1080px;height:1920px;overflow:hidden;background:#000}}
      -webkit-box-decoration-break:clone;box-decoration-break:clone}}
 .cap{{position:absolute;left:50px;right:50px;text-align:center}}
 .punch{{position:absolute;right:70px;background:#fff;color:#111;font:800 50px Inter;padding:10px 24px;border-radius:16px}}
+.foot{{position:absolute;left:40px;right:40px;text-align:center}}
+.foot span{{display:inline-block;font:800 33px/1.25 Inter;padding:12px 22px;border-radius:14px;color:#fff;background:rgba(8,8,10,.78)}}
+.foot.cta span{{background:#FF3D8B;box-shadow:0 6px 0 rgba(0,0,0,.45)}}
 """
 
 
@@ -47,7 +52,8 @@ def page(s, base):
     else:
         body = (f'<img class="bg" src="{img}"><img class="shot" id="shot" src="{img}" style="top:760px;height:680px;object-position:{focus}">'
                 + cap("bottom:1200px")
-                + (f'<div class="punch" style="top:{s.get("punch_top", 1330)}px">{punch}</div>' if punch else ""))
+                + (f'<div class="punch" style="top:{s.get("punch_top", 1330)}px">{punch}</div>' if punch else "")
+                + (f'<div class="foot {s.get("foot_style", "note")}" id="foot" style="top:{s.get("foot_top", 1424)}px"><span>{s["foot"]}</span></div>' if s.get("foot") else ""))
     return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>'
 
 
@@ -74,7 +80,9 @@ def render(spec_path):
             top = pg.evaluate("() => { const c = document.getElementById('cap'); return c ? Math.round(c.getBoundingClientRect().top) : 0 }")
             pg.screenshot(path=str(tmp / f"s{i}.png"))
             Image.open(tmp / f"s{i}.png").convert("RGB").save(base / f"slide-{i:02d}.jpg", quality=92)
-            print(f"slide {i:02d}: haut de la légende={top}px" + ("  ATTENTION : légende trop longue, raccourcis-la" if top and top < 230 else ""))
+            low = pg.evaluate("() => { const c = document.querySelector('#foot span'); return c ? Math.round(c.getBoundingClientRect().bottom) : 0 }")
+            print(f"slide {i:02d}: haut de la légende={top}px" + ("  ATTENTION : légende trop longue, raccourcis-la" if top and top < 230 else "")
+                  + (f" bas de la ligne du bas={low}px" + ("  ATTENTION : sous 1 500 px, raccourcis-la" if low > 1500 else "") if low else ""))
         br.close()
     ims = [Image.open(base / f"slide-{i:02d}.jpg").resize((360, 640)) for i in range(1, len(slides) + 1)]
     sheet = Image.new("RGB", (len(ims) * 370 + 10, 660), "#111")

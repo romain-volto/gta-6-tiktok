@@ -1,0 +1,69 @@
+{
+ "sujet": "TEST DE DESIGN C « quiz » (mardi 15/12 à 18 h, validé par Romain le 11/12 : « yes envoie les test »). Vrai ou faux en 3 questions, la réponse sur la slide suivante, score à écrire en commentaire. Infos déjà vérifiées dans 2 sources : question 1, nourrir et caresser les chiens et chats errants fait baisser le profil criminel (Vice, dexerto.fr ; Secret n°8 du 10/12) ; question 2, en Psycho on ne peut plus se rendre et Irrécupérable est définitif (allthings.how, dexerto.fr ; Secret n°8) ; question 3, le coffre d'une banque donne 4 étoiles d'un coup (insertfuture, gta6activities, timesaver.gg, Red Bull ; Secret n°6 du 8/12). Images : chien et police = captures du jeu du carrousel de Romain sur la fuite Online (veille/2026-12-03-online-fuite-sans-filigrane-animaux et -raid, haut de l'image sans le texte) ; profil = les 5 icônes du profil criminel (banque/IMG_4640, capture r/GTA6 de u/Jules-Car3499, crédit à faire par Romain).",
+ "titre": "GTA 6 quiz vrai ou faux : police et profil criminel, 3 questions, quel est ton score ?",
+ "description": "Quiz GTA 6 vrai ou faux : 3 questions sur la police et le profil criminel, la réponse est sur la slide suivante. Caresser un chien errant fait-il vraiment baisser ton profil ? Peut-on encore se rendre avec un profil Psycho ? Et combien d'étoiles pour le coffre d'une banque dans GTA VI ? Écris ton score sur 3 en commentaire. Le prochain secret GTA 6 arrive demain à 10 h : abonne-toi pour ne pas le rater.\n\n#gta6 #gtavi #gaming #gta6quiz #quizgaming #vraioufaux #gta6police #gta6secret #gta6astuce #gta6fr #gamingfr",
+ "skin": "quiz",
+ "slides": [
+  {
+   "kind": "question",
+   "label": "Quiz GTA 6 · question 1 sur 3",
+   "image": "img/chien.jpg",
+   "pos": "50% 40%",
+   "text": "Caresser un chien errant fait baisser ton profil criminel."
+  },
+  {
+   "kind": "reponse",
+   "label": "Quiz GTA 6 · réponse 1",
+   "verdict": "VRAI",
+   "image": "img/chien.jpg",
+   "pos": "50% 40%",
+   "text": "Nourrir et caresser les <b>chiens et chats errants</b> fait redescendre ton profil criminel.",
+   "next": "Question 2",
+   "stick": "LA RÉPONSE"
+  },
+  {
+   "kind": "question",
+   "label": "Quiz GTA 6 · question 2 sur 3",
+   "image": "img/profil.jpg",
+   "text": "Avec un profil Psycho, tu peux encore te rendre à la police.",
+   "pos": "50% 100%"
+  },
+  {
+   "kind": "reponse",
+   "label": "Quiz GTA 6 · réponse 2",
+   "verdict": "FAUX",
+   "image": "img/profil.jpg",
+   "text": "En <b>Psycho</b>, tu ne peux plus te rendre. Le niveau d'après, <b>Irrécupérable</b>, est définitif.",
+   "next": "Question 3",
+   "stick": "LA RÉPONSE",
+   "pos": "50% 100%"
+  },
+  {
+   "kind": "question",
+   "label": "Quiz GTA 6 · question 3 sur 3",
+   "image": "img/police.jpg",
+   "pos": "50% 70%",
+   "text": "Braquer le coffre d'une banque te donne 4 étoiles d'un coup."
+  },
+  {
+   "kind": "reponse",
+   "label": "Quiz GTA 6 · réponse 3",
+   "verdict": "VRAI",
+   "image": "img/police.jpg",
+   "pos": "50% 70%",
+   "text": "Le coffre d'une banque, c'est <b>4 étoiles</b> d'un coup. Prévois ta fuite avant d'entrer.",
+   "next": "Ton score",
+   "stick": "LA RÉPONSE"
+  },
+  {
+   "kind": "fin",
+   "label": "Quiz GTA 6 · résultat",
+   "stick": "TON SCORE ?",
+   "image": "img/police.jpg",
+   "text": "Combien de bonnes réponses sur 3 ?",
+   "max": 3,
+   "comment": "Écris ton score en commentaire.",
+   "rdv": "Un secret GTA 6 chaque jour à 10 h"
+  }
+ ]
+}

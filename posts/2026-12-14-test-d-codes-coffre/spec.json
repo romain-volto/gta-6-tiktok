@@ -1,0 +1,79 @@
+{
+ "sujet": "TEST DE DESIGN D « recherche » (lundi 14/12 à 18 h, validé par Romain le 11/12 : « yes envoie les test »). Même sujet que posts/2026-12-03-carte-coffres (Secret n°2, 2 278 vues et 6,4 % de j'aime en design hud) pour comparer les designs à sujet égal. 6 codes repris tels quels du Secret n°2 (vérifiés dans 2 sources le 26/11 et le 1/12 : game8, Sportskeeda, allthings.how, metaforge, theclick, gta-zone, thebestmods, outputlag) : 955214 hôtel Marbelle à Crosstown, 92665 garage de Vanessa à La Perle, 0212 porte du ponton et 0072 coffre de la maison à Pelican Valley, 44017 caravane et 6769 camping Sunrise au lac Cottonmouth. Cartes : recadrages de la carte de Leonida (banque/IMG_4757), cercle sur le quartier seulement (nom lisible sur la carte), pas sur un bâtiment précis. Dernière slide : renvoi vers le Secret n°2 sur le profil.",
+ "titre": "GTA 6 codes de coffre : hôtel Marbelle, garage de Vanessa, Pelican Valley, 6 codes",
+ "description": "Codes de coffre GTA 6 : 6 codes vérifiés, avec leur quartier sur la carte de Leonida. Le 955214 ouvre le coffre de l'hôtel Marbelle, à Crosstown : une montre Crowex et du cash. Sur GTA VI, tu as aussi le garage de Vanessa à La Perle, le ponton de Pelican Valley et la caravane du lac Cottonmouth. Lequel tu n'avais pas encore ouvert ? Le prochain secret GTA 6 arrive demain à 10 h : abonne-toi pour ne pas le rater.\n\n#gta6 #gtavi #gaming #gta6code #gta6codes #gta6coffre #gta6secret #gta6astuce #gta6argent #gta6fr #gamingfr",
+ "skin": "recherche",
+ "slides": [
+  {
+   "query": "code coffre hôtel marbelle gta 6",
+   "image": "img/carte-crosstown.jpg",
+   "ring": {
+    "x": 549,
+    "y": 300,
+    "r": 64,
+    "label": "Crosstown"
+   },
+   "answer": [
+    "[955214]"
+   ],
+   "size": 250,
+   "sub": "Hôtel Marbelle, à <b>Crosstown</b> : montre Crowex et cash. <b>5 autres codes</b> à la suite →"
+  },
+  {
+   "query": "code garage de vanessa gta 6",
+   "image": "img/carte-laperle.jpg",
+   "ring": {
+    "x": 560,
+    "y": 270,
+    "r": 64,
+    "label": "La Perle"
+   },
+   "answer": [
+    "[92665]"
+   ],
+   "size": 250,
+   "sub": "Garage de Vanessa, à <b>La Perle</b> : la Growler rose t'attend."
+  },
+  {
+   "query": "code ponton pelican valley gta 6",
+   "image": "img/carte-pelican.jpg",
+   "ring": {
+    "x": 540,
+    "y": 250,
+    "r": 64,
+    "label": "Pelican Valley"
+   },
+   "answer": [
+    "[0212]"
+   ],
+   "size": 250,
+   "sub": "Pelican Valley, <b>porte du ponton</b> : la mitraillette Crabshack VF5. Coffre de la maison : <b>0072</b>."
+  },
+  {
+   "query": "code caravane cottonmouth gta 6",
+   "image": "img/carte-cottonmouth.jpg",
+   "ring": {
+    "x": 500,
+    "y": 310,
+    "r": 64,
+    "label": "Lac Cottonmouth"
+   },
+   "answer": [
+    "[44017]"
+   ],
+   "size": 250,
+   "sub": "Caravane du <b>lac Cottonmouth</b> : cash et carte Laki Maivia. Camping Sunrise, au même lac : <b>6769</b>."
+  },
+  {
+   "query": "tous les codes de coffre gta 6",
+   "image": "img/carte-zones.jpg",
+   "answer": [
+    "Les 15 codes",
+    "[sur le profil]"
+   ],
+   "size": 150,
+   "sub": "La carte complète, c'est le <b>Secret n°2</b>. <b>Abonne-toi</b> : un secret GTA 6 chaque jour à 10 h.",
+   "shot_height": 520
+  }
+ ]
+}

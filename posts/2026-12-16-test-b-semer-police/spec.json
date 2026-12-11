@@ -1,0 +1,91 @@
+{
+ "sujet": "TEST DE DESIGN B « choc » (mercredi 16/12 à 18 h, validé par Romain le 11/12 : « yes envoie les test »). Même sujet que posts/2026-12-08-secret-6-semer-police (Secret n°6, 1 301 vues en design hud) pour comparer les designs à sujet égal, en 3 réflexes au lieu de 5. Infos vérifiées le 8/12 (gtabase, gtaculture, space4games, insertfuture, gtapilot) : coffre de banque = 4 étoiles d'un coup ; casser la ligne de vue et sortir du cercle de la carte, étoiles grises = ils te cherchent sans te voir ; se baisser dans une voiture garée avec Rond (PS5) ou B (Xbox), les patrouilles passent ; changer de voiture ou la repeindre au Pay 'n' Spray (l'icône voiture saute), changer de tenue ; 6 étoiles impossibles à semer normalement. Images : braqueur = moitié GTA 6 de banque/IMG_4708 (comparaison de u/No_Tomatillo1695 sur r/GTA6, crédit à faire par Romain) ; police et marais = captures du jeu du carrousel de Romain sur la fuite Online (haut de l'image sans le texte) ; fourgon et garage = vidéo de l'ami de Romain (k6mmich, « il m'a dit de l'utiliser »).",
+ "titre": "GTA 6 semer la police : 3 réflexes pour perdre tes 4 étoiles après un braquage",
+ "description": "Semer la police GTA 6 : 3 réflexes pour faire tomber tes étoiles après un braquage. Le coffre d'une banque te met 4 étoiles d'un coup, alors prépare ta fuite avant d'entrer. Tout est sur les slides, du cercle de recherche au Pay 'n' Spray. À 6 étoiles, en revanche, c'est fini. C'est quoi ton record d'étoiles sur GTA VI ? Le prochain secret GTA 6 arrive demain à 10 h : abonne-toi pour ne pas le rater.\n\n#gta6 #gtavi #gaming #gta6police #gta6braquage #gta6etoiles #gta6astuce #gta6secret #gta6guide #gta6fr #gamingfr",
+ "skin": "choc",
+ "slides": [
+  {
+   "image": "img/braqueur.jpg",
+   "pos": "50% 50%",
+   "kickers": [
+    "Astuce GTA 6",
+    "Police"
+   ],
+   "justify": true,
+   "size": 230,
+   "title": [
+    "4 étoiles ?",
+    "[Sème la police]",
+    "en 3 réflexes"
+   ],
+   "sub": "Un coffre de banque, c'est <b>4 étoiles d'un coup</b>. Voici comment les semer →",
+   "image_height": 920,
+   "fade": 330
+  },
+  {
+   "image": "img/marais.jpg",
+   "image_height": 800,
+   "pos": "55% 50%",
+   "kickers": [
+    "Réflexe 1 sur 3"
+   ],
+   "num": "1",
+   "size": 150,
+   "title": [
+    "Casse",
+    "[la vue]"
+   ],
+   "sub": "Ruelles, virages serrés : sors du <b>cercle</b> sur la carte. Étoiles <b>grises</b> : ils te cherchent sans te voir.",
+   "fade": 380
+  },
+  {
+   "image": "img/fourgon.jpg",
+   "image_height": 800,
+   "pos": "60% 50%",
+   "kickers": [
+    "Réflexe 2 sur 3"
+   ],
+   "num": "2",
+   "size": 150,
+   "justify": true,
+   "title": [
+    "Baisse-toi",
+    "[dans une voiture garée]"
+   ],
+   "sub": "<b>Rond</b> sur PS5, <b>B</b> sur Xbox : tu te baisses et les patrouilles passent.",
+   "fade": 380
+  },
+  {
+   "image": "img/garage.jpg",
+   "image_height": 800,
+   "pos": "70% 50%",
+   "kickers": [
+    "Réflexe 3 sur 3"
+   ],
+   "num": "3",
+   "size": 150,
+   "title": [
+    "Change",
+    "[de voiture]"
+   ],
+   "sub": "Ou repeins-la au <b>Pay 'n' Spray</b> : l'icône voiture saute. Pense aussi à <b>changer de tenue</b>.",
+   "fade": 380
+  },
+  {
+   "image": "img/police.jpg",
+   "image_height": 860,
+   "pos": "0% 50%",
+   "kickers": [
+    "Attention"
+   ],
+   "size": 150,
+   "brand": true,
+   "title": [
+    "À 6 étoiles",
+    "[c'est fini]"
+   ],
+   "sub": "Impossible de les semer comme d'habitude. <b>Abonne-toi</b> : un secret GTA 6 chaque jour à 10 h.",
+   "fade": 110
+  }
+ ]
+}

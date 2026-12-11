@@ -1,0 +1,39 @@
+{
+ "sujet": "TEST DE DESIGN A « natif » (dimanche 13/12 à 18 h, validé par Romain le 11/12 : « yes envoie les test »). Même sujet que posts/2026-12-03-voiture-jason-partie-3 (1 228 vues en design hud) pour comparer les designs à sujet égal. Infos vérifiées le 3/12 (veille/2026-12-03-voiture-jason.md) : Ganado de Jason au garage McClane, East Hamlet, à côté de l'armurier Big Shots, au bout de la ruelle (VICE, Fandomwire, gta6.house, KeenGamer, gtaguide.fr) ; seulement après la fin de l'histoire (VICE, gta6.house, KeenGamer, gtaguide.fr) ; garage gratuit (5 sources) ; modifs du chapitre 1 gardées (Sportskeeda, thegameswiki, gtaguide.fr) ; pistolet en or de Brian dans le petit bureau du fond (Sportskeeda, KeenGamer, thegameswiki, gtaguide.fr ; en or : Fandomwire, gta6.house) ; seulement si l'accord de Méndez a été refusé (thegameswiki, gtaguide.fr) : écrit en petit sur la slide 3 avec le mot Spoiler, pas dans la description. Captures de Romain (3/12), pas de crédit.",
+ "titre": "GTA 6 voiture de Jason : sa Ganado t'attend dans un garage gratuit à East Hamlet",
+ "description": "Voiture de Jason GTA 6 : non, sa Ganado n'est pas perdue. Après la fin de l'histoire de GTA VI, elle t'attend au garage McClane, à East Hamlet, collé à l'armurier Big Shots. Le garage est gratuit, la voiture a gardé tes modifs du chapitre 1 et le pistolet en or de Brian est dans le bureau du fond. Tu l'avais déjà retrouvée ? Le prochain secret GTA 6 arrive demain à 10 h : abonne-toi pour ne pas le rater.\n\n#gta6 #gtavi #gaming #gta6secret #gta6astuce #gta6voiture #gta6jason #gta6garage #gta6ganado #gta6fr #gamingfr",
+ "slides": [
+  {
+   "image": "img/ganado.jpg",
+   "text": "Tout le monde croit que la voiture de Jason est perdue",
+   "punch": "(elle t'attend dans ce garage)",
+   "layout": "center",
+   "focus": "0% 50%"
+  },
+  {
+   "image": "img/carte.jpg",
+   "text": "Le garage est collé à l'armurier d'East Hamlet",
+   "punch": "(au bout de la ruelle)",
+   "layout": "center"
+  },
+  {
+   "image": "img/rideau.jpg",
+   "text": "Après la fin de l'histoire, ce garage est à toi",
+   "punch": "(gratuit, avec tes modifs)",
+   "punch_top": 1290,
+   "layout": "center",
+   "foot": "Spoiler : seulement si tu as refusé l'accord de Méndez",
+   "foot_top": 1408
+  },
+  {
+   "image": "img/bureau.jpg",
+   "text": "Et dans le bureau du fond, il y a ça",
+   "punch": "(le pistolet en or de Brian)",
+   "punch_top": 1290,
+   "layout": "center",
+   "foot": "Abonne-toi : un secret GTA 6 chaque jour à 10 h",
+   "foot_style": "cta",
+   "foot_top": 1408
+  }
+ ]
+}
