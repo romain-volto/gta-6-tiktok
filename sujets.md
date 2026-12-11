@@ -44,6 +44,10 @@ Règles qui valent pour tous les sujets :
 | Sam. 12/12 | 20 h | Profil Psycho, partie 2 (partie 2 automatique du Secret n°8, 12 026 vues) | programmé, id Metricool 463458506 |
 | Dim. 13/12 | 10 h | Récap des secrets de la semaine (n°5 à 9) | idée, promis par la partie 2 du 12/12 |
 | Dim. 6/12 | 17 h 30 | Mème Trevor « pas sorti sur PC » (avancé du 15/12, demande de Romain ; aucune version PC annoncée au 6/12) | programmé |
+| Dim. 13/12 | 18 h | TEST design A natif : la voiture de Jason (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769110 |
+| Lun. 14/12 | 18 h | TEST design D recherche : 6 codes de coffre (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769615 |
+| Mar. 15/12 | 18 h | TEST design C quiz : vrai ou faux, police et profil criminel (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769632 |
+| Mer. 16/12 | 18 h | TEST design B choc : sème la police en 3 réflexes (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769656 |
 | Sam. 19/12 | 20 h | 1 mois de GTA 6 : ce que tout le monde a raté | idée |
 
 ## GTA 6 Online (environ un sujet par semaine, dans cet ordre, validé par Romain le 2/12)
@@ -124,13 +128,13 @@ Idées gardées pour le jour où il reprend : retour chez Jason (enveloppe et De
 - GTA 6 Online, la fuite du 1-2/12 (idées envoyées par Romain le 3/12, carrousel d'un autre compte rangé dans veille/2026-12-03-idee-online-fuite-buffermoments-*) : vérifié le 3/12 dans plusieurs sources (bo3.gg, theoptimist.news, cosmicbook.news, gta6track.com, egw.news, mmoexp) : une liste publiée sur X par un compte (florgus / florgusdev) dit venir d'une version de travail d'il y a environ un an et demi : niveau max 250, métiers civils (taxi, guichetier de banque, fast-food, éboueur, mécanicien) en mini-jeux qui rapportent argent et XP, camping-cars aménagés où vivre (bases mobiles), bateaux, hélicos et avions à posséder et personnaliser, animaux de compagnie, maisons attaquables par les autres joueurs et descentes de police selon ton activité criminelle, mode « Chasse 1 contre 1 » (un joueur armé avec vision nocturne traque un joueur sans arme). Rockstar n'a rien confirmé, la source est anonyme. Date : rien d'officiel ; 2027 selon Bloomberg (Dan Clancy, PDG de Twitch) ; d'autres rumeurs disent 1er mai ou mars 2027. À utiliser pour le Secret n°3 du 4/12 (« GTA 6 Online : vrai ou rumeur ? ») : chaque ligne marquée RUMEUR avec la source, sans reprendre les visuels de l'autre compte (artwork officiel).
 - 3/12 à 11 h 21, Romain : « Tu peux tout reprendre, c'est moi qui ai fait » (le carrousel de la fuite Online). Pour le Secret n°3 du 4/12 : reprendre les 8 points et l'idée de la liste à cocher (« Enregistre et coche quand Rockstar le confirme », bon pour les enregistrements), en français et dans notre style, chaque point marqué RUMEUR. Ne pas reposter ses images telles quelles : elles portent les filigranes « buffermoments » et TikTok (TikTok limite les reposts filigranés, et on n'efface jamais une signature) ; utiliser les originaux sans filigrane si Romain les envoie, sinon nos propres visuels.
 
-## Plan de test des designs (proposé à Romain le 11/12, EN ATTENTE de son « oui » : ne rien programmer avant)
-Un design par soir à 18 h, à la place du 20 h ces jours-là (on teste aussi l'heure), sur des sujets déjà vérifiés :
-- Dim. 13/12, 18 h : A natif, « la voiture de Jason » (bon contenu resté à 1 228 vues avec l'ancienne couverture) ; maquette prête dans posts/maquettes-2026-12-11/a-natif.
-- Lun. 14/12, 18 h : D recherche, « codes de coffre GTA 6 » (le sujet le plus cherché du radar du 1/12), avec les codes vérifiés de posts/2026-12-03-carte-coffres.
-- Mar. 15/12, 18 h : C quiz, 3 « vrai ou faux » tirés des secrets vérifiés (voiture de Jason, profil Psycho, relation).
-- Mer. 16/12, 18 h : B choc, un guide en 3 étapes à choisir parmi les secrets vérifiés.
-Mesure : vues et j'aime à J+1 et J+3 dans stats/posts-vues.csv ; on garde le design qui décolle.
+## Plan de test des designs (VALIDÉ par Romain le 11/12 à 11 h 58 : « yes envoie les test » ; les 4 posts sont faits et programmés)
+Un design par soir à 18 h, à la place du 20 h ces jours-là (on teste aussi l'heure), sur des sujets déjà vérifiés. La tâche du matin ne les refait pas et ne crée ces 4 jours-là que le 10 h et le 12 h (détail dans outils/STYLE.md, « Analyse du 11/12 et nouveaux designs » et « Publication ») :
+- Dim. 13/12, 18 h : A natif, « la voiture de Jason » (1 228 vues avec l'ancienne couverture le 3/12), posts/2026-12-13-test-a-voiture-jason, 4 slides, id Metricool 463769110.
+- Lun. 14/12, 18 h : D recherche, « codes de coffre GTA 6 » (2 278 vues en hud le 3/12), 6 codes repris de posts/2026-12-03-carte-coffres, posts/2026-12-14-test-d-codes-coffre, 5 slides, id Metricool 463769615.
+- Mar. 15/12, 18 h : C quiz, 3 « vrai ou faux » (caresser un chien errant, se rendre en profil Psycho, 4 étoiles pour le coffre d'une banque), posts/2026-12-15-test-c-quiz-police, 7 slides, id Metricool 463769632.
+- Mer. 16/12, 18 h : B choc, « Sème la police en 3 réflexes » (1 301 vues en hud le 8/12), posts/2026-12-16-test-b-semer-police, 5 slides, id Metricool 463769656.
+Mesure : vues, j'aime, commentaires et partages à 24 h et à 72 h dans stats/posts-vues.csv (colonne design : A-natif, D-recherche, C-quiz, B-choc), à côté du même sujet en hud et de la médiane de la semaine. Bilan à Romain le jeudi 17/12 puis le dimanche 20/12 ; on garde le design qui décolle, avec son « oui ».
 
 ## Nouveautés proposées le 11/12 (à valider par Romain)
 - Recycler les bons posts mal emballés (beaucoup de j'aime mais vues bloquées) : arbre J+L (6,8 % de j'aime, 785 vues), voiture de Jason (1 228 vues), GTA 6 Online (660 vues).

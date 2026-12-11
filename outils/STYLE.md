@@ -111,6 +111,7 @@ Rendu : `python3 outils/hud.py posts/<dossier>/spec.json`, puis vérifier `/tmp/
 ## Publication (Metricool)
 
 - Heures : **10 h, 12 h et 20 h** (heure de Paris). Le post du soir est passé de 18 h à 20 h le 3/12 (Romain : « Oui décale ») : les stats TikTok Studio montrent un pic des spectateurs tous les jours entre 20 h et 21 h. Si un autre texte (ancienne consigne, historique) parle de 18 h pour le soir, c'est 20 h qui compte.
+- **Du dimanche 13 au mercredi 16/12 : le post du soir part à 18 h, pas à 20 h.** Ce sont les 4 posts de test des nouveaux designs, déjà programmés le 11/12 (voir « Analyse du 11/12 et nouveaux designs »). Ces 4 jours-là, la tâche du matin crée seulement le post de 10 h et celui de 12 h, rien à 20 h : avec le test de 18 h, ça fait 3 posts. Une partie 2 automatique ces jours-là prend le 12 h (le mème passe au prochain 12 h libre). À partir du jeudi 17/12, le soir repasse à 20 h tant que Romain n'a pas choisi après le bilan du test.
 - **Maximum 3 posts par jour au total**, séries comprises. Avant de créer les posts du jour, compter dans historique.md les posts déjà programmés ce jour-là (ex. une partie de série à 15 h) et ne créer que ce qui reste pour arriver à 3. Avec une série à 15 h : seulement 10 h et 20 h. Au-delà de 3 par jour, l'engagement par post baisse.
 - Images : liens publics `https://raw.githubusercontent.com/romain-volto/gta-6-tiktok/<sha du commit>/posts/<dossier>/slide-XX.jpg` (l'identifiant du commit plutôt que `medias`, pour éviter une ancienne version en cache).
 - Titre et description : suivre **obligatoirement** la section « Référencement » ci-dessous.
@@ -256,7 +257,7 @@ Les looks à faire sont déposés par Romain dans looks/a-faire/ (un dossier par
 
 Couverture : toujours UNE info concrète en titre, lisible tout de suite (ex. « La police pourra attaquer ta maison »), jamais un titre vague du genre « ce qui a fuité » ou « 8 infos » (Romain, 3/12 à 11 h 43 : « Il faut que la première image donne envie, envoie direct une info »). Les autres infos en gains (« + Camping-car », « + Animaux »).
 
-## Analyse du 11/12 et nouveaux designs EN TEST (Romain, 11/12 : « propose-moi de nouveaux designs plus attirants et qui retiennent plus l'attention »)
+## Analyse du 11/12 et nouveaux designs EN TEST du 13 au 16/12 (Romain, 11/12 : « propose-moi de nouveaux designs plus attirants et qui retiennent plus l'attention », puis « yes envoie les test »)
 
 Constat (Metricool, relevé du 11/12, détail dans stats/posts-vues.csv) :
 - Du 4 au 10/12 : 38 449 vues sur 23 posts, contre 355 930 sur 21 posts du 27/11 au 3/12 (9 fois moins). 168 abonnés le 10/12 (+33 en 7 jours, contre une centaine la semaine d'avant).
@@ -270,7 +271,17 @@ Designs en test (maquettes dans posts/maquettes-2026-12-11, le même sujet dans 
 - B « choc » (outils/neo.py, skin choc) : une de magazine noir et jaune. Image en haut, très gros titre en bas avec une ligne surlignée en jaune, étapes numérotées en chiffres contour.
 - C « quiz » (neo.py, skin quiz) : « Vrai ou faux ? », deux boutons, la réponse (tampon VRAI ou FAUX) sur la slide suivante. Fait glisser et commenter.
 - D « recherche » (neo.py, skin recherche) : une barre de recherche avec la question que les joueurs tapent (mots-clés en minuscules), la capture, la réponse en très gros. Vise la recherche TikTok (1,4 % des vues).
-Règle tant que Romain n'a pas choisi : ces designs ne servent que pour les posts de test listés dans sujets.md (« Plan de test des designs ») ; tous les autres posts gardent hud.py. Après le test, on garde le ou les gagnants et on met cette section à jour.
+Règle tant que Romain n'a pas choisi : ces designs ne servent que pour les 4 posts de test ci-dessous ; tous les autres posts gardent hud.py. Après le test, on garde le ou les gagnants et on met cette section à jour.
+
+Test validé par Romain le 11/12 à 11 h 58 (« yes envoie les test ») : 4 posts faits et programmés le 11/12, un design par soir à **18 h**, à la place du 20 h :
+- Dim. 13/12, 18 h : A natif, posts/2026-12-13-test-a-voiture-jason (4 slides ; même sujet en hud le 3/12 : 1 228 vues), id Metricool 463769110.
+- Lun. 14/12, 18 h : D recherche, posts/2026-12-14-test-d-codes-coffre (5 slides, 6 codes de coffre ; même sujet en hud le 3/12 : 2 278 vues), id Metricool 463769615.
+- Mar. 15/12, 18 h : C quiz, posts/2026-12-15-test-c-quiz-police (7 slides : 3 questions, 3 réponses, le score à écrire en commentaire), id Metricool 463769632.
+- Mer. 16/12, 18 h : B choc, posts/2026-12-16-test-b-semer-police (5 slides ; même sujet en hud le 8/12 : 1 301 vues), id Metricool 463769656.
+Pour la tâche du matin, du 13 au 16/12 : ne pas refaire ces posts, ne changer ni leur design ni leur heure ; ne créer ces jours-là que le 10 h et le 12 h (voir « Publication ») ; leur appliquer seulement la vérification du matin (la fin de leur description dit « Le prochain secret GTA 6 arrive demain à 10 h » : la corriger si le 10 h du lendemain n'est pas un secret). Les sujets sont repris exprès de posts déjà faits (exception à « un sujet déjà posté ne se refait pas », pour comparer les designs à sujet égal).
+Crédits à rappeler à Romain dans le message du matin : le 15/12, les icônes du profil criminel sont de u/Jules-Car3499 (r/GTA6) ; le 16/12, le braqueur masqué est de u/No_Tomatillo1695 (r/GTA6).
+Lecture du test : chaque post change à la fois de design, de jour et de sujet, donc on ne conclut pas sur un seul chiffre. On compare chaque test au même sujet en hud (chiffres ci-dessus), à la médiane des posts hud de la semaine et aux anciens 20 h (médiane 662 vues), à 24 h puis à 72 h, avec les j'aime, les commentaires et les partages. Bilan dans le message du matin du jeudi 17/12 (24 h pour B, 72 h pour A) puis du dimanche 20/12 (72 h pour les 4), avec une proposition : quel design garder, et 18 h ou 20 h pour le soir. On ne généralise rien sans le « oui » de Romain.
+Outils ajoutés le 11/12 : neo.py (étiquette sur le cercle du skin recherche, slide « fin » du quiz avec le score, autocollant au choix, espaces insécables avant : ? ! et →, barre de recherche qui s'ajuste) ; meme.py (champ foot : une petite ligne en bas de la capture, précision ou rendez-vous). Titre et description de chaque test sont gardés dans son spec.json (champs titre et description).
 
 Suivi : chaque matin, mettre à jour stats/posts-vues.csv (voir stats/README.md) avec le design de chaque post, pour pouvoir comparer les designs et les créneaux.
 
