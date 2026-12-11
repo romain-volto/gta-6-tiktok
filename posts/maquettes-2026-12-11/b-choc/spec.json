@@ -1,0 +1,54 @@
+{
+ "sujet": "MAQUETTE du 11/12 (pas publiée) : même sujet vérifié le 3/12 (voiture de Jason, voir veille/2026-12-03-voiture-jason.md) dans 4 designs, pour que Romain choisisse. Design B « choc » : une de magazine, noir et jaune.",
+ "skin": "choc",
+ "slides": [
+  {
+   "image": "img/ganado.jpg",
+   "pos": "61% 50%",
+   "kickers": [
+    "Secret GTA 6",
+    "Après la fin de l'histoire"
+   ],
+   "justify": true,
+   "size": 230,
+   "title": [
+    "La voiture",
+    "de Jason",
+    "[n'est pas perdue]"
+   ],
+   "sub": "Garage <b>gratuit</b> et <b>pistolet en or</b> : voici où.",
+   "image_height": 1000,
+   "fade": 330
+  },
+  {
+   "image": "img/carte.jpg",
+   "image_height": 800,
+   "pos": "50% 50%",
+   "kickers": [
+    "Étape 1 sur 3"
+   ],
+   "num": "1",
+   "size": 150,
+   "title": [
+    "Va sous",
+    "[l'armurier]"
+   ],
+   "sub": "East Hamlet, à côté du <b>Big Shots</b>. Le garage McClane est <b>au bout de la ruelle</b>."
+  },
+  {
+   "image": "img/rideau.jpg",
+   "image_height": 800,
+   "pos": "55% 50%",
+   "kickers": [
+    "Étape 2 sur 3"
+   ],
+   "num": "2",
+   "size": 150,
+   "title": [
+    "Ouvre",
+    "[le rideau]"
+   ],
+   "sub": "La Ganado est intacte, avec <b>tes modifs du chapitre 1</b>. Le garage devient à toi, <b>gratuitement</b>."
+  }
+ ]
+}

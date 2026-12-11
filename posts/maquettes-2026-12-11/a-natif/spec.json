@@ -1,0 +1,24 @@
+{
+ "sujet": "MAQUETTE du 11/12 (pas publiée) : même sujet vérifié le 3/12 (voiture de Jason, voir veille/2026-12-03-voiture-jason.md) dans 4 designs, pour que Romain choisisse. Design A « natif » : l'astuce au format de nos mèmes à 68-122 K vues.",
+ "slides": [
+  {
+   "image": "img/ganado.jpg",
+   "text": "Tout le monde croit que la voiture de Jason est perdue",
+   "punch": "(elle t'attend dans ce garage)",
+   "layout": "center",
+   "focus": "55% 50%"
+  },
+  {
+   "image": "img/carte.jpg",
+   "text": "Le garage est juste sous l'armurier de Hamlet",
+   "punch": "(seulement après la fin de l'histoire)",
+   "layout": "center"
+  },
+  {
+   "image": "img/bureau.jpg",
+   "text": "Et dans le bureau du fond, il y a ça",
+   "punch": "(le pistolet en or de Brian)",
+   "layout": "center"
+  }
+ ]
+}

@@ -255,3 +255,22 @@ Toujours créditer le créateur du look (pseudo du site) et « via gtafits.com �
 Les looks à faire sont déposés par Romain dans looks/a-faire/ (un dossier par look, voir looks/README.md). Format validé par Romain le 3/12 à 10 h 58 (« Reste comme ça ») : garder exactement le modèle du Look 1.
 
 Couverture : toujours UNE info concrète en titre, lisible tout de suite (ex. « La police pourra attaquer ta maison »), jamais un titre vague du genre « ce qui a fuité » ou « 8 infos » (Romain, 3/12 à 11 h 43 : « Il faut que la première image donne envie, envoie direct une info »). Les autres infos en gains (« + Camping-car », « + Animaux »).
+
+## Analyse du 11/12 et nouveaux designs EN TEST (Romain, 11/12 : « propose-moi de nouveaux designs plus attirants et qui retiennent plus l'attention »)
+
+Constat (Metricool, relevé du 11/12, détail dans stats/posts-vues.csv) :
+- Du 4 au 10/12 : 38 449 vues sur 23 posts, contre 355 930 sur 21 posts du 27/11 au 3/12 (9 fois moins). 168 abonnés le 10/12 (+33 en 7 jours, contre une centaine la semaine d'avant).
+- Du 3 au 10/12 : médiane 746 vues, 17 posts sur 26 sous 1 000 vues, 2 seulement au-dessus de 5 000 (Secret n°8 profil Psycho 12 026, Secret n°4 véhicules 9 210).
+- 4 posts font 81 % des vues depuis le 24/11 : mème muscu 122 K, tendance Lucia 71,7 K, Ce qui déçoit 68,8 K, mème Delores 68,4 K. Aucun n'a la couverture violette à cadre : une image du jeu presque brute et une phrase, ou un avis qui fait débat (221 commentaires).
+- Les posts bloqués plaisent pourtant à ceux qui les voient (j'aime / vues : arbre J+L 6,8 %, carte des coffres 6,4 %, récap 5,5 %) : le contenu est bon, c'est la première image qui ne fait pas s'arrêter. Depuis le 3/12, toutes les couvertures se ressemblent (violet, cadre, pastilles).
+- Créneaux du 3 au 10/12 : 10 h médiane 1 043 (max 12 026), 12 h médiane 789 (max 1 670), 20 h médiane 662 (max 1 622). Les 3 derniers cartons (29/11, 30/11, 1/12) étaient partis à 18 h. Signal à tester, pas une preuve (les sujets ne sont pas les mêmes).
+
+Designs en test (maquettes dans posts/maquettes-2026-12-11, le même sujet dans les 4 : la voiture de Jason) :
+- A « natif » (outils/meme.py) : l'astuce au format de nos mèmes à 68-122 K. Capture du jeu au centre sur fond flouté, une phrase en bulles blanches au-dessus, la chute entre parenthèses en bas. 3 slides, une idée par slide.
+- B « choc » (outils/neo.py, skin choc) : une de magazine noir et jaune. Image en haut, très gros titre en bas avec une ligne surlignée en jaune, étapes numérotées en chiffres contour.
+- C « quiz » (neo.py, skin quiz) : « Vrai ou faux ? », deux boutons, la réponse (tampon VRAI ou FAUX) sur la slide suivante. Fait glisser et commenter.
+- D « recherche » (neo.py, skin recherche) : une barre de recherche avec la question que les joueurs tapent (mots-clés en minuscules), la capture, la réponse en très gros. Vise la recherche TikTok (1,4 % des vues).
+Règle tant que Romain n'a pas choisi : ces designs ne servent que pour les posts de test listés dans sujets.md (« Plan de test des designs ») ; tous les autres posts gardent hud.py. Après le test, on garde le ou les gagnants et on met cette section à jour.
+
+Suivi : chaque matin, mettre à jour stats/posts-vues.csv (voir stats/README.md) avec le design de chaque post, pour pouvoir comparer les designs et les créneaux.
+

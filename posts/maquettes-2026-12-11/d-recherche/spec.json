@@ -1,0 +1,41 @@
+{
+ "sujet": "MAQUETTE du 11/12 (pas publiée) : même sujet vérifié le 3/12 (voiture de Jason, voir veille/2026-12-03-voiture-jason.md) dans 4 designs, pour que Romain choisisse. Design D « recherche » : la question que les joueurs tapent dans la recherche TikTok, et la réponse en image.",
+ "skin": "recherche",
+ "slides": [
+  {
+   "query": "voiture de jason gta 6 perdue",
+   "image": "img/ganado.jpg",
+   "ring": {
+    "x": 562,
+    "y": 254,
+    "r": 140
+   },
+   "answer": [
+    "Non.",
+    "[Elle est ici]"
+   ],
+   "size": 150,
+   "sub": "Après la fin de l'histoire, dans un garage <b>gratuit</b>."
+  },
+  {
+   "query": "garage mcclane gta 6 où",
+   "image": "img/carte.jpg",
+   "answer": [
+    "Sous",
+    "[l'armurier]"
+   ],
+   "size": 150,
+   "sub": "East Hamlet, au bout de la ruelle à côté du <b>Big Shots</b>."
+  },
+  {
+   "query": "pistolet en or gta 6",
+   "image": "img/bureau.jpg",
+   "answer": [
+    "Dans",
+    "[le bureau]"
+   ],
+   "size": 150,
+   "sub": "Le <b>pistolet 1922 de Brian</b>, au fond du même garage."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "sujet": "MAQUETTE du 11/12 (pas publiée) : même sujet vérifié le 3/12 (voiture de Jason, voir veille/2026-12-03-voiture-jason.md) dans 4 designs, pour que Romain choisisse. Design C « quiz » : vrai ou faux, la réponse est sur la slide suivante.",
+ "skin": "quiz",
+ "slides": [
+  {
+   "kind": "question",
+   "label": "Quiz GTA 6 · question 1 sur 2",
+   "image": "img/rideau.jpg",
+   "pos": "55% 50%",
+   "text": "Après le chapitre 1, la voiture de Jason est perdue pour toujours."
+  },
+  {
+   "kind": "reponse",
+   "label": "Quiz GTA 6 · réponse 1",
+   "verdict": "FAUX",
+   "image": "img/ganado.jpg",
+   "pos": "60% 50%",
+   "text": "Elle t'attend au <b>garage McClane</b>, à East Hamlet, après la fin de l'histoire.",
+   "next": "Question 2"
+  },
+  {
+   "kind": "question",
+   "label": "Quiz GTA 6 · question 2 sur 2",
+   "image": "img/ganado.jpg",
+   "pos": "60% 50%",
+   "text": "Dans ce garage, il y a aussi une arme en or."
+  }
+ ]
+}
