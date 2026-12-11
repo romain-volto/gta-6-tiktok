@@ -1,0 +1,90 @@
+{
+ "sujet": "Look 4 de Lucia (20 h du vendredi 11/12, promis par le Look 3 : « Le prochain look vendredi à 20 h ») : haut dos nu torsadé blanc, jupe longue fendue en satin noir, escarpins à brides torsadées, cheveux longs ondulés. Look déposé par Romain dans looks/a-faire/look-blanc (IMG_4899 photo, IMG_4900 liste gtafits.com, total 2 795 $). Photo recadrée sur Lucia seule (les corps à terre et le sang de la photo d'origine sont hors cadre ; on voit Lucia jusqu'aux mollets, pistolet doré à la main). Prix : gtafits.com (IMG_4900) ; 2e source Dexerto wiki (11/12) : High Split Maxi Skirt Black Satin 539 $ chez Nola, Twisted Strap Stilettos Black Patent Crocodile 2 149 $ chez Nola. Haut (18 $, garde-robe, récompense de la mission Ocean Beach) et coiffure (89 $, Lori Scott Hair & Beauty) : gtafits seulement. Créateur du look inconnu : crédit « via gtafits.com ».",
+ "slides": [
+  {
+   "type": "look_photo",
+   "serie": "Looks de Lucia · GTA 6",
+   "image": "img/photo.jpg",
+   "look": "Look 4",
+   "price": [
+    "Le look de Lucia",
+    "2 795 $"
+   ],
+   "note": "dont 2 149 $ de talons",
+   "tags": [
+    {
+     "x": 575,
+     "y": 830,
+     "name": "Haut",
+     "price": "18 $",
+     "side": "right",
+     "dist": 120,
+     "rot": -2
+    },
+    {
+     "x": 400,
+     "y": 1290,
+     "name": "Jupe",
+     "price": "539 $",
+     "side": "right",
+     "dist": 220,
+     "rot": 2
+    }
+   ],
+   "credit": "gtafits.com",
+   "hint": "Les pièces et les prix →"
+  },
+  {
+   "type": "look_pieces",
+   "serie": "Looks de Lucia · GTA 6",
+   "bg": "img/photo.jpg",
+   "title": "Look 4 · Lucia",
+   "sub": "Look : via gtafits.com",
+   "items": [
+    {
+     "img": "img/pieces/escarpins.png",
+     "name": "Escarpins à brides torsadées",
+     "store": "Nola · croco noir verni",
+     "price": "2 149 $"
+    },
+    {
+     "img": "img/pieces/jupe.png",
+     "name": "Jupe longue fendue",
+     "store": "Nola · satin noir",
+     "price": "539 $"
+    },
+    {
+     "img": "img/pieces/coiffure.png",
+     "name": "Longs cheveux ondulés",
+     "store": "Lori Scott Hair & Beauty",
+     "price": "89 $"
+    },
+    {
+     "img": "img/pieces/haut.png",
+     "name": "Haut dos nu torsadé blanc",
+     "store": "Garde-robe · mission Ocean Beach",
+     "price": "18 $"
+    }
+   ],
+   "lines": [
+    [
+     "Astuce",
+     "les talons coûtent 4 fois le prix de la jupe"
+    ]
+   ],
+   "total": [
+    "Lucia",
+    "2 795 $"
+   ]
+  },
+  {
+   "type": "look_fin",
+   "serie": "Looks de Lucia · GTA 6",
+   "bg": "img/photo.jpg",
+   "title": "Tu notes ce look<br><g>combien</g> ?",
+   "comment": "Réponds de 1 à 10 en commentaire",
+   "rdv": "Profil Psycho, partie 2 demain à 20 h",
+   "credit": "Look : via gtafits.com"
+  }
+ ]
+}

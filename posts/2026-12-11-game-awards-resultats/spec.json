@@ -1,0 +1,153 @@
+{
+ "sujet": "10 h du vendredi 11/12 (promis par les posts du 10/12 : « Les résultats des Game Awards demain à 10 h ») : les résultats des Game Awards 2026 (cérémonie du 10/12 à Los Angeles). Sources lues le 11/12 : VideoGamesChronicle (liste complète : jeu de l'année, réalisation, narration, musique, son, action-aventure, performance Manni L. Perez ; direction artistique à Zelda Ocarina of Time ; aucune annonce GTA), RTBF (8 récompenses dont le vote du public), GameDirect (8 au total, Player's Voice, Zelda direction artistique), LibertyCity FR (huit récompenses, 7 catégories + Players' Voice, seule défaite en direction artistique), GamesRadar (9 catégories, toutes gagnées sauf une ; jeu de l'année reçu par Rob Nelson, Rockstar North ; Manni L. Perez meilleure performance ; pas de version PC). Record de Clair Obscur (9 trophées en 2025) et RDR2 (4 trophées en 2018) : sources du 10/12. Pas de record battu. Pas de capture adaptée dans banque/ : fiche mémo en slide 1 (pas de numéro de secret, c'est une actu).",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "Game Awards 2026",
+   "sub": "Les résultats de cette nuit",
+   "hud": {
+    "plus": "JEU DE L'ANNÉE",
+    "stars": 5
+   },
+   "chip": "Résultats",
+   "title": "GTA 6 élu<br><g>jeu de l'année</g>",
+   "title_size": 128,
+   "memo": {
+    "points": [
+     "<b>8 trophées</b> en une seule nuit",
+     "Lucia : <b>meilleure performance</b>",
+     "<b>1 seule défaite</b>, face à Zelda",
+     "<b>2 fois plus</b> que Red Dead 2"
+    ],
+    "warn": {
+     "title": "Pas de record",
+     "text": "Clair Obscur garde ses 9 trophées de 2025."
+    }
+   },
+   "pill": "LES 8 TROPHÉES EN SLIDE 2 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Game Awards",
+   "step": "Les 8 trophées",
+   "title": "Il a <g>tout pris</g>",
+   "rows": [
+    {
+     "k": "1",
+     "v": "<b>Jeu de l'année</b>"
+    },
+    {
+     "k": "2",
+     "v": "Meilleure réalisation"
+    },
+    {
+     "k": "3",
+     "v": "Meilleure histoire"
+    },
+    {
+     "k": "4",
+     "v": "Meilleure musique"
+    },
+    {
+     "k": "5",
+     "v": "Meilleur son"
+    },
+    {
+     "k": "6",
+     "v": "Meilleur jeu d'action-aventure"
+    },
+    {
+     "k": "7",
+     "v": "Meilleure performance : <b>Lucia</b> (Manni L. Perez)"
+    },
+    {
+     "k": "8",
+     "v": "<b>Prix du public</b>, le vote des joueurs"
+    }
+   ],
+   "k_width": 90,
+   "row_size": 34,
+   "row_pad": 14,
+   "top": 470,
+   "next": "ABONNE-TOI · LA SEULE DÉFAITE EN SLIDE 3 →"
+  },
+  {
+   "type": "rows",
+   "tag": "La surprise",
+   "step": "Sa seule défaite",
+   "title": "Battu par <g>Zelda</g>",
+   "rows": [
+    {
+     "k": "Perdu",
+     "v": "Meilleure <b>direction artistique</b>"
+    },
+    {
+     "k": "Gagnant",
+     "v": "<b>Zelda : Ocarina of Time</b>, son seul trophée de la soirée"
+    },
+    {
+     "k": "Bilan",
+     "v": "GTA 6 gagne <b>8 trophées sur 9</b> catégories"
+    }
+   ],
+   "k_width": 200,
+   "row_size": 38,
+   "next": "LUCIA RÉCOMPENSÉE EN SLIDE 4 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Meilleure performance",
+   "step": "Lucia sur scène",
+   "title": "Lucia <g>récompensée</g>",
+   "points": [
+    {
+     "icon": "trophy",
+     "text": "<b>Manni L. Perez</b>, l'actrice de Lucia, gagne la <b>meilleure performance</b> de l'année."
+    },
+    {
+     "icon": "star",
+     "text": "Face aux acteurs de <b>Resident Evil Requiem</b>, <b>Wolverine</b>, <b>007 First Light</b> et <b>Saros</b>."
+    },
+    {
+     "icon": "flame",
+     "text": "Le jeu de l'année est reçu par <b>Rob Nelson</b>, patron de Rockstar North."
+    }
+   ],
+   "next": "LE RECORD EN SLIDE 5 →",
+   "warn": {
+    "title": "Aucune annonce",
+    "text": "Pas de GTA 6 Online, de DLC ni de version PC cette nuit."
+   }
+  },
+  {
+   "type": "rows",
+   "tag": "Le record",
+   "step": "Les chiffres",
+   "title": "Pas de <g>record</g>",
+   "rows": [
+    {
+     "k": "2025",
+     "v": "Clair Obscur : <b>9 trophées</b>, le record tient"
+    },
+    {
+     "k": "2026",
+     "v": "GTA 6 : <b>8 trophées</b>"
+    },
+    {
+     "k": "2018",
+     "v": "Red Dead Redemption 2 : <b>4 trophées</b>"
+    }
+   ],
+   "k_width": 150,
+   "row_size": 38,
+   "next": "TON AVIS EN SLIDE 6 →"
+  },
+  {
+   "type": "cta",
+   "title": "Mérité ou <g>pas</g> ?",
+   "comment": "Réponds MÉRITÉ ou VOLÉ en commentaire.",
+   "share": "Envoie-le à ton pote qui pariait sur Resident Evil",
+   "rdv": "Le secret n°9 demain à 10 h"
+  }
+ ]
+}

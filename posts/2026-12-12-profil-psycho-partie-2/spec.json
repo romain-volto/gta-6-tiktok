@@ -1,0 +1,129 @@
+{
+ "sujet": "Partie 2 automatique (règle du 6/12) du Secret n°8 profil Psycho (10/12 à 10 h : 12 026 vues selon Metricool le 11/12 à 6 h 50, médiane des 23 posts des 7 derniers jours 709 vues, soit 17 fois la médiane). Prend le 20 h du samedi 12/12 (libre). Nouvel angle : les gestes qui font monter le profil sans qu'on le sache, la police selon le profil, les deux profils séparés. Sources lues le 11/12 : Red Bull (24/11), GameSpot (19/11), GameLeap (4/12), BisectHosting (30/11), ConquestCapped (3/12). Tombes du cimetière = Psycho : Red Bull, GameLeap, ConquestCapped. Piéton écrasé, même par accident : GameSpot, ConquestCapped (BisectHosting dit que les accidents sont pris en compte : formulé « compte comme un civil tué »). Achever un ennemi à terre : Red Bull, ConquestCapped, BisectHosting. Tirs dans les bras et jambes = Endurci, pas Professionnel : GameSpot, ConquestCapped, GameLeap ; neutralisations discrètes et braquages propres pour Professionnel : Red Bull, GameSpot, ConquestCapped. Profils séparés : les 5 sources. Police plus rapide à tirer en Violent : ConquestCapped, BisectHosting ; tire tout de suite en Psycho et Irrécupérable : Red Bull, GameLeap, ConquestCapped. Sauvegarde manuelle avant un carnage : GameSpot, ConquestCapped. Profil et fin : Red Bull (selon Rockstar), BisectHosting, GameLeap, ConquestCapped, conditions exactes en désaccord : « selon les joueurs ». Pas de capture adaptée (IMG_4640 déjà sur la couverture de la partie 1) : fiche mémo en slide 1.",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · Profil criminel",
+   "sub": "Partie 2",
+   "chip": "Profil Psycho",
+   "badge": "Partie 2",
+   "title": "Ça te rend <g>Psycho</g>",
+   "title_size": 130,
+   "memo": {
+    "points": [
+     "Rouler sur les <b>tombes</b> d'un cimetière",
+     "Écraser un <b>piéton</b>, même sans faire exprès",
+     "<b>Achever</b> un ennemi déjà à terre",
+     "Tirer dans les jambes <b>ne suffit pas</b>"
+    ],
+    "warn": {
+     "title": "Jason et Lucia",
+     "text": "Chacun a son propre profil."
+    }
+   },
+   "pill": "ABONNE-TOI · LES PIÈGES EN SLIDE 2 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Attention",
+   "step": "Les pièges",
+   "title": "Sans le <g>savoir</g>",
+   "points": [
+    {
+     "icon": "car",
+     "text": "Prendre le <b>cimetière</b> en voiture et rouler sur les <b>tombes</b> te pousse vers Psycho."
+    },
+    {
+     "icon": "car",
+     "text": "Écraser un <b>piéton</b> en voiture compte comme un <b>civil tué</b>."
+    },
+    {
+     "icon": "smg",
+     "text": "<b>Achever</b> quelqu'un que tu as déjà mis à terre compte comme un acte violent."
+    }
+   ],
+   "next": "COMMENT PASSER PRO EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Remonter",
+   "title": "Passer <g>Pro</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "Tirer dans les <b>bras et les jambes</b> te garde en <b>Endurci</b>, pas plus."
+    },
+    {
+     "icon": "lock",
+     "text": "Pour <b>Professionnel</b> : neutralisations <b>discrètes</b> et braquages <b>propres</b>."
+    },
+    {
+     "icon": "key",
+     "text": "Garde une <b>sauvegarde manuelle</b> avant de tout casser."
+    }
+   ],
+   "warn": {
+    "title": "Irrécupérable",
+    "text": "Définitif : seule une vieille sauvegarde te sauve."
+   },
+   "next": "LA POLICE SELON TON PROFIL EN SLIDE 4 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Police",
+   "step": "Selon ton profil",
+   "title": "Les flics <g>changent</g>",
+   "rows": [
+    {
+     "k": "Pro, Endurci",
+     "v": "tu peux encore <b>te rendre</b>"
+    },
+    {
+     "k": "Violent",
+     "v": "ils sortent les <b>armes</b> plus vite"
+    },
+    {
+     "k": "Psycho",
+     "v": "plus de reddition, ils <b>tirent</b> vite"
+    },
+    {
+     "k": "Irrécupérable",
+     "v": "<b>pour toujours</b> sur ta sauvegarde"
+    }
+   ],
+   "k_width": 330,
+   "row_size": 36,
+   "row_pad": 20,
+   "next": "LES DEUX PROFILS EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "À vérifier",
+   "step": "Jason et Lucia",
+   "title": "Deux <g>profils</g>",
+   "points": [
+    {
+     "icon": "phone",
+     "text": "Jason et Lucia ont <b>chacun leur profil</b> : l'un peut être Psycho, l'autre Pro."
+    },
+    {
+     "icon": "eye",
+     "text": "Change de perso et vérifie les deux : <b>flèche droite</b> de la croix."
+    },
+    {
+     "icon": "trophy",
+     "text": "Pour la <b>fin du jeu</b>, les deux profils comptent, selon les joueurs."
+    }
+   ],
+   "next": "TON AVEU EN SLIDE 6 →"
+  },
+  {
+   "type": "cta",
+   "title": "Tu l'as fait <g>sans le savoir</g> ?",
+   "comment": "Réponds TOMBES, PIÉTON ou JAMAIS.",
+   "share": "Envoie-le à ton pote qui coupe par le cimetière",
+   "rdv": "Le récap des secrets demain à 10 h"
+  }
+ ]
+}
