@@ -40,7 +40,8 @@ Règles qui valent pour tous les sujets :
 | Ven. 11/12 | 10 h | Game Awards : les résultats (8 trophées dont jeu de l'année) | programmé, id Metricool 463458488 |
 | Ven. 11/12 | 12 h | Mème « Selon ton premier GTA » | programmé, id Metricool 463458511 |
 | Ven. 11/12 | 20 h | Look 4 de Lucia (look blanc, 2 795 $, photo recadrée sur Lucia) | programmé, id Metricool 463458500 |
-| Sam. 12/12 | 10 h | Secret n°9 : les améliorations permanentes (OVNI, Satan, chasse d'eau, champignon, fraise de Kyle, Project Rumba) | idée, promis par le 10 h du 11/12 |
+| Sam. 12/12 | 10 h | Secret n°9 : les améliorations permanentes (OVNI, Satan, chasse d'eau, champignon, fraise de Kyle, Project Rumba, stands de tir) | programmé le 12/12, id Metricool 464868889 |
+| Sam. 12/12 | 12 h | Mème « les 5 000 $ sous le plancher de Jason » (réserve du 6/12) | programmé le 12/12, id Metricool 464868896 |
 | Sam. 12/12 | 20 h | Profil Psycho, partie 2 (partie 2 automatique du Secret n°8, 12 026 vues) | programmé, id Metricool 463458506 |
 | Dim. 13/12 | 10 h | Récap des secrets de la semaine (n°5 à 9) | idée, promis par la partie 2 du 12/12 |
 | Dim. 6/12 | 17 h 30 | Mème Trevor « pas sorti sur PC » (avancé du 15/12, demande de Romain ; aucune version PC annoncée au 6/12) | programmé |
