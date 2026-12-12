@@ -1,0 +1,154 @@
+{
+ "sujet": "Secret GTA 6 n°9 (promis par le 10 h du 11/12) : les améliorations permanentes de santé, d'endurance et de Focus. Vérifié le 12/12 dans GameRiv (3/12), GameLeap (3/12), gta6.house (27/11), ConquestCapped (3/12) et GTABoss (25/11). OVNI (3 jauges) : chapitre 2, la nuit, route à l'ouest du Starlet Motel (Kelly County), voiture aux phares qui clignotent, suivre les vêtements, rêve puis base secrète, trophée The Truth Is Out There (GR, GL, H, CC, GB ; seul : GL et H ; partenaire en désaccord, non écrit). Satan / Circles of Hell (santé) : chapitre 2 ou plus (H : parfois milieu du chapitre 3), garage aux lumières rouges au nord de Port Gellhorn, la nuit, seul sinon le garage reste fermé (les 5), fusil Hellspawn (les 5). Chasse d'eau / The Final Flush (endurance) : chapitre 1 (4 sources), affiche QR des toilettes de Corsair Key (GR, GL, H, CC), appli WAiNK, répondre TRUTH (les 5), Dr Merle au Frank's Waffles (GL, H, CC, GB), station d'épuration de Gloriana Key (GL, H, CC, GB), seul celui qui entre dans la cuve gagne le bonus (les 5). Champignon (endurance) : conteneur orange, sud-est du lac Tallaloko, nord de Millport (GR, GL, H, CC), labyrinthe. Fraise de Kyle (endurance) : chapitre 2, annonce Pilot Wanted au Starlet Motel (GR, H, CC, GB), manger la fraise (les 5). Project Rumba (Focus) : chapitre 3 (GL, H, GB), homme au mémorial Joe S Russo dans un parc de Downtown (GL, H, GB), sauvegarde avant la chaise du 2e bunker (GL, H, GB). Stands de tir : or à Griffin puis à Rodgers Ranch (GL, H, GB). Écartés : drogue expérimentale (non confirmée), iguanes (mise en désaccord), méditation (effet en désaccord), pourcentages (une seule source). Pas de capture adaptée dans banque/ (les images IMG_4960 à 4970 sont le carrousel filigrané de Playzone_pro) : fiche mémo en slide 1.",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · Améliorations permanentes",
+   "sub": "Santé, endurance, Focus",
+   "chip": "7 bonus cachés",
+   "title": "Stats au max <g>pour toujours</g>",
+   "title_size": 124,
+   "memo": {
+    "points": [
+     "<b>OVNI</b> : santé, endurance et Focus",
+     "<b>Battre Satan</b> : plus de santé",
+     "<b>Chasse d'eau</b>, champignon, fraise : endurance",
+     "<b>Stands de tir</b> en or : plus de Focus"
+    ],
+    "warn": {
+     "title": "OVNI et Satan",
+     "text": "Vas-y seul, et la nuit."
+    }
+   },
+   "pill": "ABONNE-TOI · L'OVNI EN SLIDE 2 →",
+   "badge": "Secret n°9",
+   "hud": {
+    "plus": "+ SANTÉ",
+    "amount": "MAX"
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Santé + endurance + Focus",
+   "step": "1/5",
+   "title": "L'<g>OVNI</g>",
+   "points": [
+    {
+     "icon": "moon",
+     "text": "Dès le <b>chapitre 2</b>, la nuit : route à l'ouest du <b>Starlet Motel</b>, Kelly County."
+    },
+    {
+     "icon": "car",
+     "text": "Une voiture abandonnée, <b>phares qui clignotent</b> : suis les vêtements dans les bois."
+    },
+    {
+     "icon": "eye",
+     "text": "Laisse-toi enlever, dors, puis va sauver l'alien dans la <b>base secrète</b>."
+    }
+   ],
+   "warn": {
+    "title": "Le seul triple bonus",
+    "text": "Les 3 jauges d'un coup, plus un trophée."
+   },
+   "next": "SATAN EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Santé",
+   "step": "2/5",
+   "title": "Battre <g>Satan</g>",
+   "points": [
+    {
+     "icon": "flame",
+     "text": "La nuit, garage aux <b>lumières rouges</b> au nord de <b>Port Gellhorn</b>."
+    },
+    {
+     "icon": "car",
+     "text": "Parle aux gars à l'intérieur et monte dans leur <b>van</b>."
+    },
+    {
+     "icon": "trophy",
+     "text": "Bats Satan en Enfer : <b>santé max</b> et le fusil <b>Hellspawn</b>."
+    }
+   ],
+   "warn": {
+    "title": "Seul",
+    "text": "Avec ton partenaire, le garage reste fermé."
+   },
+   "next": "LA CHASSE D'EAU EN SLIDE 4 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Endurance",
+   "step": "3/5",
+   "title": "La <g>chasse d'eau</g>",
+   "points": [
+    {
+     "icon": "phone",
+     "text": "Chapitre 1 : affiche à <b>QR code</b> dans les toilettes de <b>Corsair Key</b>. Réponds <b>TRUTH</b>."
+    },
+    {
+     "icon": "pin",
+     "text": "Retrouve le <b>Dr Merle</b> au Frank's Waffles, puis la station d'épuration de <b>Gloriana Key</b>."
+    },
+    {
+     "icon": "key",
+     "text": "Résous le panneau des <b>lumières</b>."
+    }
+   ],
+   "warn": {
+    "title": "Attention",
+    "text": "Le bonus va à celui qui entre dans la cuve."
+   },
+   "next": "2 AUTRES BONUS EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Endurance",
+   "step": "4/5",
+   "title": "Encore de l'<g>endurance</g>",
+   "points": [
+    {
+     "icon": "map",
+     "text": "<b>Champignon</b> : conteneur orange au sud-est du lac <b>Tallaloko</b>, au nord de Millport. Finis le labyrinthe."
+    },
+    {
+     "icon": "heli",
+     "text": "<b>Fraise de Kyle</b> : chapitre 2, annonce « Pilot Wanted » au <b>Starlet Motel</b>."
+    },
+    {
+     "icon": "star",
+     "text": "À la fin, choisis de <b>manger</b> la fraise."
+    }
+   ],
+   "next": "LE FOCUS EN SLIDE 6 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Focus",
+   "step": "5/5",
+   "title": "Plus de <g>Focus</g>",
+   "points": [
+    {
+     "icon": "lock",
+     "text": "<b>Project Rumba</b>, chapitre 3 : l'homme au mémorial <b>Joe S Russo</b>, dans un parc de Downtown."
+    },
+    {
+     "icon": "key",
+     "text": "<b>Sauvegarde</b> avant de t'asseoir sur la chaise du 2e bunker."
+    },
+    {
+     "icon": "smg",
+     "text": "Stands de tir : <b>médaille d'or</b> partout à Griffin, puis à Rodgers Ranch."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tu en as fait <g>combien</g> ?",
+   "comment": "Écris ton score sur 7 en commentaire.",
+   "share": "Envoie-le à ton pote qui meurt en 3 balles",
+   "rdv": "Le récap des secrets demain à 10 h"
+  }
+ ]
+}
