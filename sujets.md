@@ -43,7 +43,9 @@ Règles qui valent pour tous les sujets :
 | Sam. 12/12 | 10 h | Secret n°9 : les améliorations permanentes (OVNI, Satan, chasse d'eau, champignon, fraise de Kyle, Project Rumba, stands de tir) | programmé le 12/12, id Metricool 464868889 |
 | Sam. 12/12 | 12 h | Mème « les 5 000 $ sous le plancher de Jason » (réserve du 6/12) | programmé le 12/12, id Metricool 464868896 |
 | Sam. 12/12 | 20 h | Profil Psycho, partie 2 (partie 2 automatique du Secret n°8, 12 026 vues) | programmé, id Metricool 463458506 |
-| Dim. 13/12 | 10 h | Récap des secrets de la semaine (n°5 à 9) | idée, promis par la partie 2 du 12/12 |
+| Dim. 13/12 | 10 h | Récap des secrets de la semaine (n°5 à 9), couverture « Le secret vu 124 000 fois » | programmé le 13/12, id Metricool 465910221 |
+| Dim. 13/12 | 12 h | Mème « L'agent immobilier qui me fait visiter un 9 m² à Paris » | programmé le 13/12, id Metricool 465910236 |
+| Lun. 14/12 | 10 h | Secret n°10 (promis par le récap du 13/12) | idée, sujet à choisir le 14/12 (problème vécu par le joueur, comme le n°8) |
 | Dim. 6/12 | 17 h 30 | Mème Trevor « pas sorti sur PC » (avancé du 15/12, demande de Romain ; aucune version PC annoncée au 6/12) | programmé |
 | Dim. 13/12 | 18 h | TEST design A natif : la voiture de Jason (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769110 |
 | Lun. 14/12 | 18 h | TEST design D recherche : 6 codes de coffre (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769615 |
@@ -112,7 +114,7 @@ Fin du jeu (aucun spoiler sur les fins) :
 ## Mèmes de 12 h
 
 - Style validé par Romain : Lucia ou Jason en image, une situation de la vraie vie, une chute courte entre parenthèses. Priorité aux mèmes déjà viraux de la banque.
-- Prêts et non publiés : posts/2026-12-02-meme-chambre-jour-13, posts/2026-12-02-meme-arret-maladie-lucia.
+- Prêts et non publiés : posts/2026-12-02-meme-chambre-jour-13 (même image que le mème du 13/12 : à ne plus proposer), posts/2026-12-02-meme-arret-maladie-lucia, posts/2026-12-12-meme-salle-de-sport, posts/2026-12-12-meme-ovni-3h, posts/2026-12-13-meme-profil-gentil, posts/2026-12-13-meme-pieton-psycho.
 - Banque utilisable : IMG_4767 (« Types de maux de tête », Race and Chase 7), IMG_4770 (crampes). IMG_4778 seulement si Romain le valide.
 - ~~File d'attente des mèmes du lot du 2/12~~ : les 4 sont programmés (7, 8, 9 et 15/12 à 12 h). Le 10/12 : mème copine / Lucia (IMG_4807). Le 11/12 : mème « Selon ton premier GTA » (décalé du 3/12). Prochains 12 h libres : samedi 12/12 à lundi 14/12.
 - Quand possible, un mème sur GTA 6 Online (l'attente), sans refaire « Moi qui appelle Rockstar » (posté le 2/12).
