@@ -1,0 +1,158 @@
+{
+ "sujet": "Récap du dimanche 13/12 (fiche mémo, sans numéro) : les secrets GTA 6 n°5 à 9 de la semaine, repris des posts de 10 h déjà vérifiés (n°5 arbre J+L, 7/12 ; n°6 semer la police, 8/12 ; n°7 mise à jour du 8/12, 9/12 ; n°8 profil Psycho, 10/12 ; n°9 améliorations permanentes, 12/12). Sources dans les spec.json de ces posts. Mise à jour revérifiée le 13/12 : la dernière reste celle du 8/12 (1.003.001 PS5 / 1.0.3.1 Xbox, tbreak et Insider Gaming), aucune annonce de Rockstar depuis. Couverture : le Secret n°8, 124 158 vues selon Metricool le 13/12 à 6 h 40 (record du compte devant le mème muscu) ; capture IMG_4640 de u/Jules-Car3499 (r/GTA6), déjà recadrée pour le Secret n°8, crédit à faire par Romain.",
+ "titre": "GTA 6 secrets : le récap de la semaine, profil Psycho, OVNI, arbre J+L",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "Récap des secrets",
+   "badge": "Secrets 5 à 9",
+   "title_lines": [
+    "Le secret vu",
+    "<g>124 000 fois</g>"
+   ],
+   "title_size": 118,
+   "image": "img/couverture-profil.jpg",
+   "image_top": 520,
+   "image_height": 700,
+   "photo_tag": "Secret n°8 · Profil criminel",
+   "ring": {
+    "x": 104,
+    "y": 297,
+    "r": 105,
+    "label": "Vise ici"
+   },
+   "rewards": [
+    "+ Profil Pro",
+    "+ Stats au max"
+   ],
+   "pill": "LES 5 SECRETS EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Récap de la semaine",
+   "sub": "Les secrets n°5 à 9",
+   "hud": {
+    "plus": "+ 5 SECRETS",
+    "stars": 5
+   },
+   "chip": "À enregistrer",
+   "title": "Les 5 <g>secrets</g>",
+   "title_size": 150,
+   "memo": {
+    "points": [
+     "Psycho : <b>neutralise</b>, ne tue pas",
+     "Stats au max : l'<b>OVNI</b>, seul, la nuit",
+     "Couple : gravez <b>J+L</b> sur l'Old Goliath",
+     "Police : <b>tenue et voiture</b> de rechange",
+     "Mission bloquée : <b>mets ton jeu à jour</b>"
+    ],
+    "warn": {
+     "title": "Irrécupérable = définitif",
+     "text": "Ton profil ne redescend plus."
+    }
+   },
+   "pill": "ABONNE-TOI · LE N°8 EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Secret n°8",
+   "step": "Profil criminel",
+   "title": "Sors de <g>Psycho</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "En <b>Focus</b>, vise les <b>bras et les jambes</b> : tu neutralises sans tuer."
+    },
+    {
+     "icon": "cash",
+     "text": "Braquages <b>sans victime</b> : vise les bonus <b>Non-Lethal</b> et <b>Clean Getaway</b>."
+    },
+    {
+     "icon": "fox",
+     "text": "<b>Nourris et caresse</b> chiens et chats, <b>aide</b> les gens en panne."
+    }
+   ],
+   "warn": {
+    "title": "En Psycho",
+    "text": "Tu ne peux plus te rendre à la police."
+   },
+   "next": "L'OVNI EN SLIDE 4 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Secret n°9",
+   "step": "Bonus pour toujours",
+   "title": "Stats au <g>max</g>",
+   "points": [
+    {
+     "icon": "moon",
+     "text": "<b>OVNI</b> : dès le chapitre 2, la nuit, à l'ouest du <b>Starlet Motel</b>. Santé, endurance et Focus."
+    },
+    {
+     "icon": "flame",
+     "text": "<b>Bats Satan</b> : garage aux lumières rouges au nord de <b>Port Gellhorn</b>. Plus de santé."
+    },
+    {
+     "icon": "smg",
+     "text": "<b>Médaille d'or</b> aux stands de tir : plus de <b>Focus</b>."
+    }
+   ],
+   "warn": {
+    "title": "OVNI et Satan",
+    "text": "Vas-y seul, et la nuit."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Secret n°5",
+   "step": "Relation partie 2",
+   "title": "Gravez <g>J+L</g>",
+   "points": [
+    {
+     "icon": "map",
+     "text": "L'arbre <b>Old Goliath</b>, nord-ouest d'Ambrosia : carrefour <b>Magnolia Road</b> et Sycamore Avenue."
+    },
+    {
+     "icon": "key",
+     "text": "Viens avec <b>Jason et Lucia</b>, à pied, avec <b>un couteau</b> sur toi."
+    },
+    {
+     "icon": "flame",
+     "text": "<b>Triangle</b> ou <b>Y</b> au pied du tronc : <b>gros bonus</b> de relation, selon les joueurs."
+    }
+   ],
+   "next": "LA POLICE EN SLIDE 6 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Secret n°6",
+   "step": "Braquages partie 2",
+   "title": "Sème les <g>flics</g>",
+   "points": [
+    {
+     "icon": "map",
+     "text": "Casse la <b>ligne de vue</b> et sors du <b>cercle</b> de la carte."
+    },
+    {
+     "icon": "key",
+     "text": "<b>Tenue de rechange</b> dans ton coffre, <b>change de voiture</b> ou repeins-la."
+    },
+    {
+     "icon": "smg",
+     "text": "<b>Range ton arme</b> et sépare Jason et Lucia."
+    }
+   ],
+   "warn": {
+    "title": "Secret n°7 : mission bloquée ?",
+    "text": "Fully Catered, Power Play, Cartel Heist : réparées le 8/12."
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Lequel t'as<br><g>raté</g>&nbsp;?",
+   "comment": "Réponds avec son numéro : 5, 6, 7, 8 ou 9.",
+   "share": "Envoie-le à ton pote qui est encore Psycho",
+   "rdv": "Le secret n°10 demain à 10 h"
+  }
+ ]
+}

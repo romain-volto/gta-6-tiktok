@@ -40,3 +40,5 @@ IMG_4640.png : posts/2026-12-10-secret-8-profil-psycho (couverture : bande des 5
 IMG_4708.png : réutilisée pour posts/2026-12-16-test-b-semer-police (test du design B, couverture : braqueur masqué recadré depuis l'original, visage entier, sans l'étiquette « GTA 6 » ; crédit u/No_Tomatillo1695 à faire par Romain)
 IMG_4640.png : réutilisée pour posts/2026-12-15-test-c-quiz-police (test du design C, question 2 : les 5 icônes du profil criminel ; crédit u/Jules-Car3499 à faire par Romain)
 IMG_4638.png : posts/2026-12-12-meme-plancher-jason (mème réserve du 6/12 « Moi qui trouve les 5 000 $ sous le plancher de Jason », programmé le 12/12 à 12 h ; image de la banque de Romain, sans crédit connu)
+7dcf5849-29b7-4586-a9b7-fff6a74fcaf8.png : posts/2026-12-13-meme-studio-paris (mème vraie vie « L'agent immobilier qui me fait visiter un 9 m² à Paris » / « Parfait pour un grand bureau », programmé le 13/12 à 12 h ; recadré sans le sous-titre du jeu ; origine toujours à confirmer avec Romain)
+IMG_4640.png : réutilisée pour posts/2026-12-13-recap-secrets-5-a-9 (couverture du récap, recadrage du Secret n°8, cercle sur PRO ; crédit u/Jules-Car3499 à faire par Romain)
