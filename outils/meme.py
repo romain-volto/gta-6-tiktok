@@ -9,7 +9,8 @@ Spec : {"slides": [{"image": "img/x.jpg", "text": "La situation…", "punch": "(
 - layout "full" (captures en portrait) : capture plein écran, légende en haut.
 - layout "contain" (mème déjà légendé, ex. repost d'un mème en français) : image entière centrée sur fond flouté,
   sans bulle si "text" est vide.
-- contain : img_top et img_height (px, 200 et 1300 par défaut) pour laisser la place à une légende sur 2 lignes (ex. 300 et 1200).
+- contain : img_top et img_height (px, 200 et 1300 par défaut) pour laisser la place à une légende sur 2 lignes (ex. 300 et 1200) ;
+  cap_top (120 par défaut) et punch_top (1380) pour descendre la légende dans la zone visible de la grille du profil (300 px et plus).
 - punch : petite réplique en bas à droite de la capture (facultatif), punch_top pour la placer (en px, layouts "full" et "center"). text vide = pas de bulle.
 - foot : petite ligne centrée sous la capture (layout "center"), pour une précision ou un rendez-vous ; foot_style "note" (fond sombre, par défaut)
   ou "cta" (fond rose) ; foot_top pour la placer (1424 px par défaut : elle doit finir au-dessus de 1 500 px).
@@ -44,7 +45,7 @@ def page(s, base):
     if s.get("layout") == "contain":
         # Mème déjà légendé (repost d'un mème en français) : image entière, centrée dans la zone sûre, sans bulle ajoutée
         body = (f'<img class="bg" src="{img}"><img src="{img}" style="position:absolute;left:0;top:{s.get("img_top", 200)}px;width:1080px;height:{s.get("img_height", 1300)}px;object-fit:contain">'
-                + cap("top:120px") + (f'<div class="punch" style="top:1380px">{punch}</div>' if punch else ""))
+                + cap(f"top:{s.get('cap_top', 120)}px") + (f'<div class="punch" style="top:{s.get('punch_top', 1380)}px">{punch}</div>' if punch else ""))
     elif s.get("layout") == "full":
         body = (f'<img class="shot" src="{img}" style="top:0;height:1920px;object-position:{focus}">'
                 + cap("top:300px")

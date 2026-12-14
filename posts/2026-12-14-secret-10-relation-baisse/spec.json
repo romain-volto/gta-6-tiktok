@@ -1,0 +1,133 @@
+{
+ "sujet": "Secret GTA 6 n°10 (lundi 14/12 à 10 h, promis par le récap du 13/12) : ta relation Jason et Lucia baisse toute seule, et le cadenas. Filtre du Secret n°8 : un problème que le joueur vit dans sa partie, en question sur la couverture. Sources lues le 14/12 : GameSpot (9/12 : environ 18 minutes seul peuvent faire perdre un niveau, chiffre venu de Reddit ; maintenir droite sur la croix puis Check In au lieu de Meet Up, message, appel ou selfie ; activités hors-la-loi et gestes ; niveau figé au point de non-retour du chapitre 5, cadenas sur le coeur après la finale ; le niveau est un des facteurs de la fin), xboxplay.games (11/12 : environ 18 minutes, Check In ou photo toutes les 10 à 15 minutes, jouer les deux, arbre Old Goliath, figé au point de non-retour du chapitre 5, cadenas après la fin, sauvegarde manuelle avant), GameRiv (11/12 : baisse en jouant seul, Check In avant et après les longues sessions solo, WhatUp, braquages, salle de sport, basket, billard, mini-golf, repas, dormir ensemble, les deux doivent participer ; des joueurs perdent quand même un niveau ; pas de durée confirmée), GameBrief (26/11 : baisse sur une journée de jeu en solo, Check In après chaque mission solo, BuckMe, câlins, repas, dormir à la maison ; effet sur la fin non confirmé), GamerShorts / Game Rant (5/12 : figé au point de non-retour du chapitre 5, cadenas après la finale, compte pour la fin), TheGamer (29/11 : cadenas dans la partie après la fin), gta6bugs (bug 0461 : bloqué sous 4/4, baisse après 18 minutes en solo, changer de personnage, non confirmé). Durée de 18 minutes et effet sur la fin écrits « selon les joueurs ». Astuce Quick Buck écartée (peut-être corrigée le 8/12). Noms français des niveaux repris du Secret n°1 (Gameblog). Pas de capture du menu de relation dans banque/ (IMG_4670 : origine à demander ; IMG_4787 : tenue qui ferait débat) : fiche mémo en slide 1, capture demandée à Romain.",
+ "titre": "GTA 6 relation Jason Lucia : pourquoi elle baisse toute seule et le piège du cadenas",
+ "slides": [
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°10",
+   "sub": "Relation Jason et Lucia",
+   "chip": "Jason et Lucia",
+   "badge": "Secret n°10",
+   "title": "Ta relation <g>baisse</g> toute seule ?",
+   "title_size": 118,
+   "memo": {
+    "points": [
+     "Joue <b>Jason ET Lucia</b>, pas un seul",
+     "Croix droite : <b>Check In</b> (message ou selfie)",
+     "Braquages, sport, repas <b>à deux</b>",
+     "Grave <b>J+L</b> sur l'arbre Old Goliath"
+    ],
+    "warn": {
+     "title": "Chapitre 5",
+     "text": "Au point de non-retour, elle est figée."
+    }
+   },
+   "pill": "ABONNE-TOI · POURQUOI ELLE BAISSE EN SLIDE 2 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Alerte",
+   "step": "Étape 1/4 · Comprendre",
+   "title": "Pourquoi elle <g>baisse</g>",
+   "points": [
+    {
+     "icon": "car",
+     "text": "Tu joues <b>un seul personnage</b> trop longtemps : l'autre se sent seul."
+    },
+    {
+     "icon": "eye",
+     "text": "Selon les joueurs, environ <b>18 minutes</b> en solo peuvent coûter <b>un niveau</b>."
+    },
+    {
+     "icon": "flame",
+     "text": "Exemple : de <b>À la vie, à la mort</b> (4/4) à <b>Follement amoureux</b> (3/4)."
+    }
+   ],
+   "warn": {
+    "title": "Pas toujours ta faute",
+    "text": "Certaines baisses viennent de l'histoire, selon les joueurs."
+   },
+   "next": "LE RÉFLEXE QUI SAUVE EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 2/4 · Prendre des nouvelles",
+   "title": "Le réflexe <g>Check In</g>",
+   "points": [
+    {
+     "icon": "phone",
+     "text": "<b>Maintiens droite</b> sur la croix, puis choisis <b>Check In</b> au lieu de Meet Up."
+    },
+    {
+     "icon": "star",
+     "text": "Ton perso <b>écrit</b> ou <b>appelle</b> l'autre. Tu peux aussi envoyer un <b>selfie</b>."
+    },
+    {
+     "icon": "key",
+     "text": "Fais-le <b>avant et après</b> chaque longue session en solo."
+    }
+   ],
+   "warn": {
+    "title": "Pas magique",
+    "text": "Des joueurs perdent quand même un niveau."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 3/4 · Remonter",
+   "title": "Ce qui la fait <g>monter</g>",
+   "points": [
+    {
+     "icon": "cash",
+     "text": "<b>Braquages</b> et <b>fuites de police</b> à deux."
+    },
+    {
+     "icon": "trophy",
+     "text": "Sorties : <b>salle de sport</b>, basket, billard, mini-golf."
+    },
+    {
+     "icon": "moon",
+     "text": "<b>Offrir</b> à manger ou à boire, et <b>dormir</b> à la maison."
+    }
+   ],
+   "warn": {
+    "title": "Le gros bonus",
+    "text": "Graver J+L sur l'arbre Old Goliath (Secret n°5)."
+   },
+   "next": "LE PIÈGE DU CADENAS EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Attention",
+   "step": "Étape 4/4 · Le cadenas",
+   "title": "Le piège du <g>chapitre 5</g>",
+   "points": [
+    {
+     "icon": "lock",
+     "text": "Au <b>point de non-retour</b> du chapitre 5, ton niveau est <b>figé pour de bon</b>."
+    },
+    {
+     "icon": "eye",
+     "text": "Après la finale, un <b>cadenas</b> s'affiche à côté du coeur."
+    },
+    {
+     "icon": "flame",
+     "text": "Selon les joueurs, le niveau <b>compte pour la fin</b>."
+    }
+   ],
+   "warn": {
+    "title": "Avant de confirmer",
+    "text": "Vise 4/4 et fais une sauvegarde manuelle."
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Ta relation<br>en ce <g>moment</g> ?",
+   "comment": "Réponds 1, 2, 3 ou 4 sur 4. Cadenas ou pas ?",
+   "share": "Envoie-le à ton pote qui ne joue que Jason",
+   "rdv": "Le secret n°11 demain à 10 h"
+  }
+ ]
+}

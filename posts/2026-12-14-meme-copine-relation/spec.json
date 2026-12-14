@@ -1,0 +1,16 @@
+{
+ "sujet": "Mème maison (hud.py, variante notifs) du 14/12, rechange : la copine et Lucia, même combat ; renvoie au Secret n°10 du jour (la relation qui baisse quand on joue seul, vérifié : GameSpot, GameRiv, GameBrief, xboxplay).",
+ "titre": "GTA 6 mème : 2 h sans répondre à ma copine, même Lucia fait la tête",
+ "slides": [
+  {
+   "type": "meme",
+   "variant": "notifs",
+   "setup": "Moi qui joue 2 h à GTA 6 sans répondre à ma copine",
+   "notifs": [
+    {"app": "Ma copine", "icon": "phone", "text": "Tu es où ?"},
+    {"app": "Ma copine", "icon": "phone", "text": "Ok."},
+    {"app": "GTA 6", "icon": "flame", "text": "Lucia : votre relation a baissé."}
+   ]
+  }
+ ]
+}
