@@ -14,6 +14,13 @@ Créateur : Romain. Public : 76 % d'hommes, francophones, joueurs de GTA 6 (sort
 - Jamais de personnage, logo ou pochette protégés dessinés ou copiés. Pas de photo de personne réelle.
 - Chaque info de jeu doit être vérifiée dans au moins deux sources récentes. Si une info vient seulement de joueurs, l'écrire (« selon les joueurs »).
 
+## Suppression TikTok du 14/12 : précautions tant qu'on ne connaît pas la règle
+Le Secret n°10 (posts/2026-12-14-secret-10-relation-baisse, publié le 14/12 à 10 h 03) a été supprimé par TikTok le jour même : « Cette publication enfreint nos Règles de la communauté » (capture de Romain, 14/12 à 18 h 15). La règle précise n'est pas encore connue (elle est sur l'écran suivant de la notification) ; Romain doit la lire et faire appel. D'après l'aide de TikTok (support.tiktok.com, lue le 14/12) : une première suppression donne un avertissement ; chaque suppression suivante ajoute une sanction, elles s'additionnent jusqu'au bannissement et expirent au bout de 90 jours ; un appel accepté remet le post en ligne et efface la sanction.
+En attendant de connaître la règle :
+- Ne pas republier ce post, ni le même texte sous une autre forme. Ne plus renvoyer vers le « Secret n°10 » dans les descriptions (il n'est plus sur le profil) et ne pas le compter dans les récaps. La numérotation continue : le 15/12, c'est le n°11.
+- C'était le seul post récent sans aucune image du jeu (fiche mémo en slide 1, faute de capture). Hypothèse, pas une certitude : lu hors contexte, un texte comme « braquages et fuites de police à deux », « à la vie, à la mort » ou « point de non-retour » peut être pris pour du réel par le contrôle automatique. Donc, jusqu'à nouvel ordre : la règle du 3/12 s'applique sans exception (couverture avec une vraie capture du jeu, jamais de carrousel 100 % texte) ; s'il n'y a pas de capture du sujet exact, prendre une capture du jeu en rapport ou changer de sujet ; « GTA 6 » lisible en gros sur la couverture.
+- Dans le message du matin : demander à Romain la règle citée par TikTok et le résultat de l'appel tant qu'on ne les a pas, puis mettre cette section à jour avec la vraie règle et retirer ce qui ne sert plus.
+
 ## Stratégie (27/11) : devenir le compte GTA 6 de référence en France
 
 Document complet pour Romain (plan, chiffres, routine) : https://claude.ai/artifact/6jyPMDFwSJeUyH4trJ8mBk
