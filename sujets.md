@@ -45,7 +45,9 @@ Règles qui valent pour tous les sujets :
 | Sam. 12/12 | 20 h | Profil Psycho, partie 2 (partie 2 automatique du Secret n°8, 12 026 vues) | programmé, id Metricool 463458506 |
 | Dim. 13/12 | 10 h | Récap des secrets de la semaine (n°5 à 9), couverture « Le secret vu 124 000 fois » | programmé le 13/12, id Metricool 465910221 |
 | Dim. 13/12 | 12 h | Mème « L'agent immobilier qui me fait visiter un 9 m² à Paris » | programmé le 13/12, id Metricool 465910236 |
-| Lun. 14/12 | 10 h | Secret n°10 (promis par le récap du 13/12) | idée, sujet à choisir le 14/12 (problème vécu par le joueur, comme le n°8) |
+| Lun. 14/12 | 10 h | Secret n°10 : ta relation Jason et Lucia baisse toute seule (Check In, activités à deux, cadenas du chapitre 5) | programmé le 14/12, id Metricool 467130830 |
+| Lun. 14/12 | 12 h | Mème « Mon Airbnb piscine à débordement » (partie 2 automatique de l'agent immobilier, IMG_4633) | programmé le 14/12, id Metricool 467130841 |
+| Mar. 15/12 | 10 h | Secret n°11 (promis par le n°10) | idée, sujet à choisir le 15/12 (problème vécu par le joueur) |
 | Dim. 6/12 | 17 h 30 | Mème Trevor « pas sorti sur PC » (avancé du 15/12, demande de Romain ; aucune version PC annoncée au 6/12) | programmé |
 | Dim. 13/12 | 18 h | TEST design A natif : la voiture de Jason (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769110 |
 | Lun. 14/12 | 18 h | TEST design D recherche : 6 codes de coffre (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769615 |
@@ -70,7 +72,7 @@ Radar TikTok du 2/12 (« Données de création IA », recherche « Gta 6 online 
 Les thèmes qui marchent selon Romain (30/11) : le couple, le profil psychopathe, l'argent. Tourner entre ces thèmes, les voitures secrètes et GTA 6 Online.
 
 Couple Jason et Lucia :
-- Relation, partie 2 : le cadenas qui bloque la relation en 3/4 (vécu par Romain ; Gameblog parle du chapitre 5, à recouper).
+- ~~Relation, partie 2 : le cadenas qui bloque la relation en 3/4~~ : fait le 14/12 (Secret n°10 : la relation qui baisse et le cadenas du chapitre 5).
 - Tenues de couple (18 % des posts sur Jason et Lucia en parlent, radar TikTok du 1/12).
 
 Profil criminel :
@@ -114,7 +116,7 @@ Fin du jeu (aucun spoiler sur les fins) :
 ## Mèmes de 12 h
 
 - Style validé par Romain : Lucia ou Jason en image, une situation de la vraie vie, une chute courte entre parenthèses. Priorité aux mèmes déjà viraux de la banque.
-- Prêts et non publiés : posts/2026-12-02-meme-chambre-jour-13 (même image que le mème du 13/12 : à ne plus proposer), posts/2026-12-02-meme-arret-maladie-lucia, posts/2026-12-12-meme-salle-de-sport, posts/2026-12-12-meme-ovni-3h, posts/2026-12-13-meme-profil-gentil, posts/2026-12-13-meme-pieton-psycho.
+- Prêts et non publiés : posts/2026-12-14-meme-copine-relation (notifs, la copine et Lucia qui font la tête), posts/2026-12-02-meme-chambre-jour-13 (même image que le mème du 13/12 : à ne plus proposer), posts/2026-12-02-meme-arret-maladie-lucia, posts/2026-12-12-meme-salle-de-sport, posts/2026-12-12-meme-ovni-3h, posts/2026-12-13-meme-profil-gentil, posts/2026-12-13-meme-pieton-psycho.
 - Banque utilisable : IMG_4767 (« Types de maux de tête », Race and Chase 7), IMG_4770 (crampes). IMG_4778 seulement si Romain le valide.
 - ~~File d'attente des mèmes du lot du 2/12~~ : les 4 sont programmés (7, 8, 9 et 15/12 à 12 h). Le 10/12 : mème copine / Lucia (IMG_4807). Le 11/12 : mème « Selon ton premier GTA » (décalé du 3/12). Prochains 12 h libres : samedi 12/12 à lundi 14/12.
 - Quand possible, un mème sur GTA 6 Online (l'attente), sans refaire « Moi qui appelle Rockstar » (posté le 2/12).
