@@ -1,0 +1,141 @@
+{
+ "sujet": "Secret GTA 6 n°11 (mardi 15/12 à 10 h, promis par le Secret n°10 du 14/12) : la voiture de Paul Walker (Maibatsu '97 Penumbra FF, l'Eclipse de Fast & Furious) et 2 autres voitures rares. Sources lues le 15/12 : Penumbra FF : rarethief.com (2/12, maj 3/12 : maison grise de Vespucci Island juste au nord de la chaussée, porte vitrée ou ouverture de force qui déclenche l'alarme, alarme à couper, bouton du garage, Slim Jim ou vitre cassée, revient au bout d'un jour, enregistrement 6 750 $, Moses : première fois offerte avec peinture forcée, couleur d'origine 185 $, Terada Tires, plaque HAD YOU), gtaculture.com (maj 9/12 : villa grise de Vespucci Island au nord de la chaussée, panneau Neptune Cir, porte de garage soulevée accroupi ou porte vitrée avec alarme, Slim Jim ou vitre, sans mission dès qu'on peut voler des voitures, garage parfois vide selon des joueurs, Moses 6 750 $ ou première fois offerte, 185 $ pour la couleur d'origine, Terada Tires, plaque HAD YOU), traxion.gg (25/11 : Neptune Cir, Vespucci Island, plus grande maison, porte à côté du rideau du garage, alarme, Slim Jim ou vitre). Big Cat Furia léopard : gta6motors.com, viceexplorer.app, gtaculture.com, gtascoop.com, thetab.com (Starfish Island, villa du nord-est, allée près de la fontaine, cloneur de clés, traceur avancé, enregistrement 66 250 $ selon viceexplorer et gtaculture ; garage voisin avec d'autres supercars selon gtascoop, viceexplorer et gtaculture). Lustrous Toros doré : gtascoop.com et gtaculture.com (sud de Casanova Island, garage d'une villa claire derrière un portail noir, cloneur de clés, alarme et traceur avancé). Écarté (une seule source ou sources en désaccord) : le nom du garage de tuning (Vice Vinyl ou Vice Auto Customs), le chapitre de l'enregistrement, les prix de revente. Images : banque/IMG_4976, IMG_4979, IMG_4980 (lot déposé par Romain le 10/12, sans message : origine à lui demander), recadrées sans la carte (sauf la carte de Vespucci Island). Précautions du 14/12 : vraie capture du jeu en couverture, GTA 6 lisible en gros, aucun mot de vol au sens réel.",
+ "titre": "GTA 6 voiture Paul Walker : l'Eclipse de Fast & Furious gratuite à Vespucci Island",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "SECRET N°11 · VOITURE RARE",
+   "badge": "Secret n°11",
+   "title_lines": [
+    "La voiture de <g>Paul Walker</g>",
+    "est dans GTA 6"
+   ],
+   "title_size": 104,
+   "image": "img/penumbra.jpg",
+   "image_top": 520,
+   "image_height": 700,
+   "photo_tag": "Secret n°11 · Vespucci Island",
+   "ring": {
+    "x": 520,
+    "y": 400,
+    "r": 250,
+    "label": "Gratuite"
+   },
+   "rewards": [
+    "+ Voiture gratuite",
+    "+ 2 caisses rares"
+   ],
+   "pill": "OÙ LA TROUVER EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°11",
+   "sub": "Voitures rares",
+   "chip": "À enregistrer",
+   "title": "3 <g>caisses</g> rares",
+   "title_size": 140,
+   "memo": {
+    "points": [
+     "<b>Fast & Furious</b> : garage à Vespucci Island",
+     "Pas de clé : <b>Slim Jim</b> ou vitre cassée",
+     "<b>Léopard</b> : villa nord-est de Starfish Island",
+     "<b>SUV doré</b> : sud de Casanova Island",
+     "Les deux dernières : <b>cloneur de clés</b>"
+    ],
+    "warn": {
+     "title": "Traceur avancé",
+     "text": "Sur la léopard et le SUV doré."
+    }
+   },
+   "pill": "ABONNE-TOI · L'ADRESSE EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Voiture n°1",
+   "step": "Penumbra FF",
+   "title": "Vespucci <g>Island</g>",
+   "image": "img/carte-vespucci.jpg",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Maison grise <b>juste au nord de la chaussée</b>, rue <b>Neptune Cir</b>."
+    },
+    {
+     "icon": "key",
+     "text": "Entre dans le garage, <b>coupe l'alarme</b>, ouvre la porte, puis <b>Slim Jim</b> ou vitre cassée."
+    }
+   ],
+   "warn": {
+    "title": "Garage vide ?",
+    "text": "Repars et reviens plus tard, selon les joueurs."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Voiture n°1",
+   "step": "La garder",
+   "title": "Comme dans le <g>film</g>",
+   "points": [
+    {
+     "icon": "car",
+     "text": "Verte, stickers <b>Terada Tires</b>, plaque <b>HAD YOU</b> : la copie de la voiture du film."
+    },
+    {
+     "icon": "cash",
+     "text": "Enregistre-la chez <b>Moses</b> pour la garder : <b>6 750 $</b>, ou gratuit la première fois."
+    },
+    {
+     "icon": "flame",
+     "text": "Repeinte ? La couleur d'origine revient pour <b>185 $</b> au garage de tuning."
+    }
+   ],
+   "next": "LA LÉOPARD EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Voiture n°2",
+   "step": "Big Cat Furia",
+   "title": "La <g>léopard</g>",
+   "image": "img/furia.jpg",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "<b>Starfish Island</b>, villa du <b>nord-est</b>, dans l'allée près de la fontaine."
+    },
+    {
+     "icon": "key",
+     "text": "Il te faut le <b>cloneur de clés</b>. Enregistrement : <b>66 250 $</b>."
+    }
+   ],
+   "warn": {
+    "title": "Bonus",
+    "text": "Le garage d'à côté cache d'autres supercars."
+   },
+   "next": "LE SUV DORÉ EN SLIDE 6 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Voiture n°3",
+   "step": "Lustrous Toros",
+   "title": "Le SUV <g>doré</g>",
+   "image": "img/toros.jpg",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Sud de <b>Casanova Island</b> : garage d'une villa claire, derrière un <b>portail noir</b>."
+    },
+    {
+     "icon": "key",
+     "text": "<b>Cloneur de clés</b> obligatoire : il a une alarme et un <b>traceur avancé</b>."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tu l'avais<br><g>trouvée</g> ?",
+   "comment": "Réponds OUI ou NON, et dis laquelle tu vas chercher en premier.",
+   "share": "Envoie-le à ton pote fan de Fast & Furious",
+   "rdv": "Le secret n°12 demain à 10 h"
+  }
+ ]
+}
