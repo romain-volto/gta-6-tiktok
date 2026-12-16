@@ -48,3 +48,5 @@ IMG_4980.jpeg : réutilisée pour posts/2026-12-15-meme-tante-leopard (mème de 
 # Déposées par Romain le 15/12 à 7 h 45 (pas encore utilisées) :
 # IMG_5029.jpeg : capture de l'écran Jason & Lucia (HOT TOGETHER 4/4), pour un sujet relation (couverture photo).
 # IMG_5030.jpeg : fiche « How to find Dom's Charger » faite par Romain (confirmé le 15/12, pas de crédit) : piste du Secret n°12, photos à recadrer sans le logo GTA VI.
+IMG_5030.jpeg : posts/2026-12-16-secret-12-charger-dom (Secret n°12 : photo de la Charger recadrée sans le logo GTA VI pour la couverture, carte de Grayson en slide 3 ; photo de l'abri non utilisée, la voiture y est noire alors que les guides la décrivent bleue et rouillée ; fiche faite par Romain, pas de crédit)
+IMG_4983.jpeg : posts/2026-12-16-meme-carrossier-noir-mat (mème de 12 h du 16/12 « Moi qui avais demandé au carrossier « un noir mat, tout sobre » » / « (il a fait de son mieux) » ; capture de Romain, pas de crédit)

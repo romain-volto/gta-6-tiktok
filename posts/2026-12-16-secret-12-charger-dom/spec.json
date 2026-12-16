@@ -1,0 +1,126 @@
+{
+ "sujet": "Secret GTA 6 n°12 (mercredi 16/12 à 10 h, promis par le Secret n°11 et le mème du 15/12) : la voiture de Dom Toretto (Bravado DriveShaft Gauntlet, la Charger de Fast & Furious) gratuite à Grayson. Sources lues le 16/12 : beebom.com (23/11), gta6bugs.com (maj 27/11), alcasthq.com (1/12), heistatlas.com (maj 6/12), gtaculture.com (maj 9/12). D'accord dans au moins 2 sources : Bravado DriveShaft Gauntlet bleu délavé et rouillé avec compresseur sur le capot ; Grayson, Lummox County, au nord-est du marqueur de Grayson, près de la voie ferrée qui longe San Malo Bay, derrière la vieille maison en bois de Sid Thompson ; gratuite, sans mission, sans cloneur de clés ; pas de traceur (gtaculture, gta6bugs, heistatlas) ; peinture noire au Pay 'n' Spray de Grayson (alcasthq, heistatlas, beebom) ; à enregistrer chez Moses (Watkins Auto Parts, Port Gellhorn) après la mission Moses du chapitre 2, première immatriculation gratuite ; pas enregistrée, elle peut disparaître si on s'éloigne (gta6bugs, heistatlas, alcasthq). Désaccord : portière ouverte (beebom, heistatlas) ou verrouillée avec vitre à casser (gtaculture) : écrit au conditionnel. Écarté (une seule source) : prix de la peinture (100 $), plaque, Declasse Vamos de Capri. Images : banque/IMG_5030.jpeg (fiche faite par Romain, pas de crédit), photo de la voiture recadrée sans le logo GTA VI, carte de Grayson ; la photo de l'abri n'est pas utilisée (la voiture y est noire alors que les sources la décrivent bleue et rouillée). Précautions du 14/12 : vraie image en couverture, GTA 6 en gros, aucun mot de vol au sens réel.",
+ "titre": "GTA 6 voiture de Dom Toretto : la Charger de Fast & Furious gratuite à Grayson",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "SECRET N°12 · VOITURE RARE",
+   "badge": "Secret n°12",
+   "title_lines": [
+    "La Charger de <g>Dom</g>",
+    "t'attend dans GTA 6"
+   ],
+   "title_size": 108,
+   "image": "img/charger.jpg",
+   "image_top": 530,
+   "image_height": 604,
+   "photo_tag": "Secret n°12 · Grayson",
+   "ring": {
+    "x": 380,
+    "y": 250,
+    "r": 165,
+    "label": "Repeinte en noir"
+   },
+   "rewards": [
+    "+ Voiture gratuite",
+    "+ Sans cloneur"
+   ],
+   "pill": "OÙ LA TROUVER EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°12",
+   "sub": "Fast & Furious",
+   "chip": "À enregistrer",
+   "title": "La Charger de <g>Dom</g>",
+   "title_size": 130,
+   "memo": {
+    "points": [
+     "<b>Grayson</b>, au bord de San Malo Bay",
+     "Derrière la <b>maison en bois</b> de Sid Thompson",
+     "Gratuite, <b>sans cloneur</b> de clés",
+     "Peinture <b>noire</b> au Pay 'n' Spray",
+     "La garder : enregistre-la chez <b>Moses</b>"
+    ],
+    "warn": {
+     "title": "Pas enregistrée ?",
+     "text": "Elle peut disparaître."
+    }
+   },
+   "pill": "ABONNE-TOI · LA CARTE EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Étape 1",
+   "step": "Le lieu",
+   "title": "Direction <g>Grayson</g>",
+   "image": "img/carte-grayson.jpg",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Nord-est de <b>Grayson</b>, près de la voie ferrée de San Malo Bay."
+    },
+    {
+     "icon": "car",
+     "text": "Derrière la <b>maison en bois</b> de Sid Thompson."
+    }
+   ],
+   "warn": {
+    "title": "Pas en noir",
+    "text": "Elle est bleu délavé et rouillée."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Étape 2",
+   "step": "La récupérer",
+   "title": "Pas besoin de <g>clé</g>",
+   "points": [
+    {
+     "icon": "key",
+     "text": "Pas de <b>cloneur de clés</b> : monte et démarre (Triangle ou Y)."
+    },
+    {
+     "icon": "lock",
+     "text": "Portière verrouillée chez toi ? <b>Casse la vitre</b>, selon certains joueurs."
+    },
+    {
+     "icon": "eye",
+     "text": "Aucun <b>traceur</b> repéré dessus : pas de police à tes trousses."
+    }
+   ],
+   "next": "LA VERSION DU FILM EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Étape 3",
+   "step": "Comme Dom",
+   "title": "Repeinte en <g>noir</g>",
+   "points": [
+    {
+     "icon": "flame",
+     "text": "Le <b>Pay 'n' Spray</b> de Grayson est tout près : choisis le <b>noir</b>, comme dans le film."
+    },
+    {
+     "icon": "cash",
+     "text": "Enregistre-la chez <b>Moses</b> (Watkins Auto Parts, Port Gellhorn), après sa mission du <b>chapitre 2</b>."
+    },
+    {
+     "icon": "trophy",
+     "text": "Ta <b>première</b> immatriculation chez Moses est <b>gratuite</b>."
+    }
+   ],
+   "warn": {
+    "title": "Déjà utilisée ?",
+    "text": "Les immatriculations suivantes sont payantes."
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Charger ou<br><g>Eclipse</g> ?",
+   "comment": "Dom ou Brian : laquelle tu gardes dans ton garage ?",
+   "share": "Envoie-le à ton pote qui connaît Fast & Furious par cœur",
+   "rdv": "Le secret n°13 demain à 10 h"
+  }
+ ]
+}
