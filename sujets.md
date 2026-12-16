@@ -49,7 +49,9 @@ Règles qui valent pour tous les sujets :
 | Lun. 14/12 | 12 h | Mème « Mon Airbnb piscine à débordement » (partie 2 automatique de l'agent immobilier, IMG_4633) | programmé le 14/12, id Metricool 467130841 |
 | Mar. 15/12 | 10 h | Secret n°11 : la voiture de Paul Walker (Penumbra FF) + la léopard + le SUV doré | programmé le 15/12, id Metricool 468914194 |
 | Mar. 15/12 | 12 h | Mème « Ma tante devant la voiture léopard » | programmé le 15/12, id Metricool 468914215 |
-| Mer. 16/12 | 10 h | Secret n°12 (promis par le n°11) | idée, pistes dans historique.md (voitures secrètes partie 2, GTA+, Abe) |
+| Mer. 16/12 | 10 h | Secret n°12 : la Charger de Dom gratuite à Grayson | programmé le 16/12, id Metricool 470621448 |
+| Mer. 16/12 | 12 h | Mème « le carrossier et mon noir mat tout sobre » | programmé le 16/12, id Metricool 470621459 |
+| Jeu. 17/12 | 10 h | Secret n°13 (promis par le n°12) | idée, pistes dans historique.md (Infernus '96, Vamos de Dom à Capri, GTA+, Abe) |
 | Dim. 6/12 | 17 h 30 | Mème Trevor « pas sorti sur PC » (avancé du 15/12, demande de Romain ; aucune version PC annoncée au 6/12) | programmé |
 | Dim. 13/12 | 18 h | TEST design A natif : la voiture de Jason (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769110 |
 | Lun. 14/12 | 18 h | TEST design D recherche : 6 codes de coffre (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769615 |
@@ -85,7 +87,8 @@ Argent :
 - Le code argent de 250 000 $ et son piège (plus de sauvegarde ni de succès), en « Partie 2 » des codes de triche.
 
 Voitures secrètes (chacune à recouper dans 2 sources) :
-- La Charger de Dom (DriveShaft Gauntlet), abri derrière une maison en bois à Grayson, Lummox County.
+- ~~La Charger de Dom (DriveShaft Gauntlet), abri derrière une maison en bois à Grayson, Lummox County.~~ : fait le 16/12 (Secret n°12)
+- La Declasse '74 Vamos de Dom dans un garage de Capri (une seule source le 16/12, heistatlas : à recouper).
 - ~~La Penumbra de Paul Walker, garage de Vespucci Island.~~ : fait le 15/12 (Secret n°11)
 - La Pegassi Infernus '96, niveau 7 du parking du commissariat de Crosstown.
 - La Tempesta dorée Gold Rush (Washington Beach / Ocean Beach, Key Cloner).
@@ -118,7 +121,7 @@ Fin du jeu (aucun spoiler sur les fins) :
 ## Mèmes de 12 h
 
 - Style validé par Romain : Lucia ou Jason en image, une situation de la vraie vie, une chute courte entre parenthèses. Priorité aux mèmes déjà viraux de la banque.
-- Prêts et non publiés : posts/2026-12-15-meme-fast-furious-2001 (même image que la couverture du Secret n°11 : pas le même jour), posts/2026-12-15-meme-garage-plein, posts/2026-12-14-meme-copine-relation (notifs, la copine et Lucia qui font la tête), posts/2026-12-02-meme-chambre-jour-13 (même image que le mème du 13/12 : à ne plus proposer), posts/2026-12-02-meme-arret-maladie-lucia, posts/2026-12-12-meme-salle-de-sport, posts/2026-12-12-meme-ovni-3h, posts/2026-12-13-meme-profil-gentil, posts/2026-12-13-meme-pieton-psycho.
+- Prêts et non publiés : posts/2026-12-16-meme-garage-papa, posts/2026-12-16-meme-reveillon (Noël : à poster avant le 24/12), posts/2026-12-15-meme-fast-furious-2001 (même image que la couverture du Secret n°11 : pas le même jour), posts/2026-12-15-meme-garage-plein, posts/2026-12-14-meme-copine-relation (notifs, la copine et Lucia qui font la tête), posts/2026-12-02-meme-chambre-jour-13 (même image que le mème du 13/12 : à ne plus proposer), posts/2026-12-02-meme-arret-maladie-lucia, posts/2026-12-12-meme-salle-de-sport, posts/2026-12-12-meme-ovni-3h, posts/2026-12-13-meme-profil-gentil, posts/2026-12-13-meme-pieton-psycho.
 - Banque utilisable : IMG_4767 (« Types de maux de tête », Race and Chase 7), IMG_4770 (crampes). IMG_4778 seulement si Romain le valide.
 - ~~File d'attente des mèmes du lot du 2/12~~ : les 4 sont programmés (7, 8, 9 et 15/12 à 12 h). Le 10/12 : mème copine / Lucia (IMG_4807). Le 11/12 : mème « Selon ton premier GTA » (décalé du 3/12). Prochains 12 h libres : samedi 12/12 à lundi 14/12.
 - Quand possible, un mème sur GTA 6 Online (l'attente), sans refaire « Moi qui appelle Rockstar » (posté le 2/12).
