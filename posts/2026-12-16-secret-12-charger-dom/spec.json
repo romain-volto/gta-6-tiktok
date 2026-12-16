@@ -1,5 +1,5 @@
 {
- "sujet": "Secret GTA 6 n°12 (mercredi 16/12 à 10 h, promis par le Secret n°11 et le mème du 15/12) : la voiture de Dom Toretto (Bravado DriveShaft Gauntlet, la Charger de Fast & Furious) gratuite à Grayson. Sources lues le 16/12 : beebom.com (23/11), gta6bugs.com (maj 27/11), alcasthq.com (1/12), heistatlas.com (maj 6/12), gtaculture.com (maj 9/12). D'accord dans au moins 2 sources : Bravado DriveShaft Gauntlet bleu délavé et rouillé avec compresseur sur le capot ; Grayson, Lummox County, au nord-est du marqueur de Grayson, près de la voie ferrée qui longe San Malo Bay, derrière la vieille maison en bois de Sid Thompson ; gratuite, sans mission, sans cloneur de clés ; pas de traceur (gtaculture, gta6bugs, heistatlas) ; peinture noire au Pay 'n' Spray de Grayson (alcasthq, heistatlas, beebom) ; à enregistrer chez Moses (Watkins Auto Parts, Port Gellhorn) après la mission Moses du chapitre 2, première immatriculation gratuite ; pas enregistrée, elle peut disparaître si on s'éloigne (gta6bugs, heistatlas, alcasthq). Désaccord : portière ouverte (beebom, heistatlas) ou verrouillée avec vitre à casser (gtaculture) : écrit au conditionnel. Écarté (une seule source) : prix de la peinture (100 $), plaque, Declasse Vamos de Capri. Images : banque/IMG_5030.jpeg (fiche faite par Romain, pas de crédit), photo de la voiture recadrée sans le logo GTA VI, carte de Grayson ; la photo de l'abri n'est pas utilisée (la voiture y est noire alors que les sources la décrivent bleue et rouillée). Précautions du 14/12 : vraie image en couverture, GTA 6 en gros, aucun mot de vol au sens réel.",
+ "sujet": "Secret GTA 6 n°12 (mercredi 16/12 à 10 h, promis par le Secret n°11 et le mème du 15/12) : la voiture de Dom Toretto (Bravado DriveShaft Gauntlet, la Charger de Fast & Furious) gratuite à Grayson. Sources lues le 16/12 : beebom.com (23/11), gta6bugs.com (maj 27/11), alcasthq.com (1/12), heistatlas.com (maj 6/12), gtaculture.com (maj 9/12). D'accord dans au moins 2 sources : Bravado DriveShaft Gauntlet bleu délavé et rouillé avec compresseur sur le capot ; Grayson, Lummox County, au nord-est du marqueur de Grayson, près de la voie ferrée qui longe San Malo Bay, derrière la vieille maison en bois de Sid Thompson ; gratuite, sans mission, sans cloneur de clés ; pas de traceur (gtaculture, gta6bugs, heistatlas) ; peinture noire au Pay 'n' Spray de Grayson (alcasthq, heistatlas, beebom) ; à enregistrer chez Moses (Watkins Auto Parts, Port Gellhorn) après la mission Moses du chapitre 2, première immatriculation gratuite ; pas enregistrée, elle peut disparaître si on s'éloigne (gta6bugs, heistatlas, alcasthq). Désaccord : portière ouverte (beebom, heistatlas) ou verrouillée avec vitre à casser (gtaculture) : écrit au conditionnel. Écarté (une seule source) : prix de la peinture (100 $), plaque, Declasse Vamos de Capri. Images : banque/IMG_5030.jpeg (fiche faite par Romain, pas de crédit), photo de la voiture recadrée sans le logo GTA VI, carte de Grayson ; photo de l'abri en slide 4, ajoutée à la demande de Romain le 16/12 même si la voiture y est noire (les sources la décrivent bleue et rouillée). Précautions du 14/12 : vraie image en couverture, GTA 6 en gros, aucun mot de vol au sens réel.",
  "titre": "GTA 6 voiture de Dom Toretto : la Charger de Fast & Furious gratuite à Grayson",
  "slides": [
   {
@@ -75,6 +75,7 @@
    "tag": "Étape 2",
    "step": "La récupérer",
    "title": "Pas besoin de <g>clé</g>",
+   "image": "img/abri.jpg",
    "points": [
     {
      "icon": "key",
@@ -82,13 +83,13 @@
     },
     {
      "icon": "lock",
-     "text": "Portière verrouillée chez toi ? <b>Casse la vitre</b>, selon certains joueurs."
-    },
-    {
-     "icon": "eye",
-     "text": "Aucun <b>traceur</b> repéré dessus : pas de police à tes trousses."
+     "text": "Portière verrouillée ? <b>Casse la vitre</b>, selon certains joueurs."
     }
    ],
+   "warn": {
+    "title": "Aucun traceur",
+    "text": "Pas de police à tes trousses."
+   },
    "next": "LA VERSION DU FILM EN SLIDE 5 →"
   },
   {
