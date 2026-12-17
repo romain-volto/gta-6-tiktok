@@ -1,0 +1,105 @@
+{
+ "sujet": "Secret GTA 6 n°13 (jeudi 17/12 à 10 h, promis par le Secret n°12, le mème et le test B du 16/12) : RydeMe Standard ou Premium. Image : banque/IMG_5038.jpeg déposée par Romain le 16/12 à 17 h 07 (capture d'un article « RydeMe Standard vs Premium – Quelle est la véritable différence ? », recadrée sur l'image du téléphone, titre de l'article retiré ; origine à demander à Romain). Sources lues le 17/12 : gta6.house (11/12), showgamer.com (11/12), allthings.how (maj 15/12). D'accord dans au moins 2 sources : Premium environ 30 % plus cher (gta6.house, showgamer) ; Premium n'arrive pas plus vite et ne roule pas plus vite, seulement une voiture de luxe et un chauffeur plus poli (gta6.house, showgamer) ; voitures Standard Dinka Chavos XS et Karin Allander, Premium Albany Cavalcade XL, Benefactor Schafter V12 et Benefactor XLS (gta6.house, showgamer, d'après les tests de Game Rant, d'autres peuvent sortir) ; Hurry up 5 $ (Rond / B) et Skip 100 $ (Triangle / Y) (les 3) ; saut impossible après un délit (allthings, showgamer) ; payé avec BuckMe, appli qui arrive avec le compte BuckMe au chapitre 1 (allthings, showgamer) ; Standard par défaut (gta6.house, showgamer). Écarté (une seule source) : remise de 20 % du compte Silver de BuckMe, insultes du chauffeur Standard, tarifs précis par distance, menu L2, sortie en route payante. GTA+ (abonnement premium RydeMe selon la page de Rockstar) : une seule source, non utilisé. Précautions du 14/12 : vraie image en couverture, GTA 6 en gros, rien qui puisse se lire comme du réel.",
+ "titre": "GTA 6 RydeMe : Standard ou Premium ? Le secret pour payer 30 % moins cher",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "SECRET N°13 · RYDEME",
+   "badge": "Secret n°13",
+   "title_lines": [
+    "<g>+30 %</g> pour rien",
+    "sur RydeMe dans GTA 6"
+   ],
+   "title_size": 108,
+   "image": "img/rydeme.jpg",
+   "image_top": 540,
+   "image_height": 590,
+   "photo_tag": "Secret n°13 · Appli RydeMe",
+   "ring": {
+    "x": 540,
+    "y": 285,
+    "r": 150,
+    "label": "Lequel ?"
+   },
+   "rewards": [
+    "+ 30 % économisés",
+    "+ 5 $ pour aller vite"
+   ],
+   "pill": "LE BON CHOIX EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°13",
+   "sub": "Appli RydeMe",
+   "chip": "À enregistrer",
+   "title": "Prends le <g>Standard</g>",
+   "title_size": 124,
+   "memo": {
+    "points": [
+     "Premium = environ <b>30 % plus cher</b>",
+     "Il n'arrive <b>pas plus vite</b> et ne roule pas plus vite",
+     "Pressé ? <b>Hurry up : 5 $</b> (Rond / B)",
+     "Très loin ? <b>Saute le trajet : 100 $</b> (Triangle / Y)"
+    ],
+    "warn": {
+     "title": "Saut bloqué",
+     "text": "Juste après une infraction dans le jeu."
+    }
+   },
+   "pill": "ABONNE-TOI · LES VOITURES EN SLIDE 3 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Comparatif",
+   "step": "Standard ou Premium",
+   "title": "Ce que tu <g>paies</g>",
+   "k_width": 250,
+   "row_size": 36,
+   "rows": [
+    {"k": "Standard", "v": "<b>Dinka Chavos XS</b> ou <b>Karin Allander</b>"},
+    {"k": "Premium", "v": "<b>Albany Cavalcade XL</b>, <b>Benefactor Schafter V12</b> ou <b>XLS</b>"},
+    {"k": "Prix", "v": "Premium : environ <b>+30 %</b>"},
+    {"k": "Vitesse", "v": "<b>La même</b> dans les deux cas"},
+    {"k": "Chauffeur", "v": "Plus <b>poli</b> en Premium"}
+   ],
+   "next": "COMMENT RÉSERVER EN SLIDE 4 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mode d'emploi",
+   "step": "Étape 1/2",
+   "title": "Réserve en <g>Standard</g>",
+   "points": [
+    {"icon": "map", "text": "Pose ton <b>point sur la carte</b>, puis ouvre <b>RydeMe</b> sur le téléphone."},
+    {"icon": "car", "text": "<b>Standard</b> est choisi par défaut : ne touche à rien, appuie sur <b>Réserver</b>."},
+    {"icon": "cash", "text": "Le prix s'affiche avant. Il est payé avec ton compte <b>BuckMe</b>."}
+   ],
+   "warn": {
+    "title": "Pas encore l'appli ?",
+    "text": "Elle arrive au chapitre 1, avec ton compte BuckMe."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Mode d'emploi",
+   "step": "Étape 2/2",
+   "title": "Gagne du <g>temps</g>",
+   "points": [
+    {"icon": "flame", "text": "Pressé ? <b>Hurry up</b> pour <b>5 $</b> : le chauffeur accélère."},
+    {"icon": "star", "text": "Très loin ? <b>Saute le trajet</b> pour <b>100 $</b> de plus."},
+    {"icon": "eye", "text": "Le Premium, c'est seulement pour le <b>style</b> : grosse voiture, chauffeur poli."}
+   ],
+   "warn": {
+    "title": "Voitures",
+    "text": "D'après les tests des joueurs : d'autres modèles peuvent venir."
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Standard ou<br><g>Premium</g> ?",
+   "comment": "RydeMe ou tu conduis toujours toi-même ?",
+   "share": "Envoie-le à ton pote qui paie toujours le Premium",
+   "rdv": "Le secret n°14 demain à 10 h"
+  }
+ ]
+}

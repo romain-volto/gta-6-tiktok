@@ -1,0 +1,109 @@
+{
+ "sujet": "Soir du jeudi 17/12, 20 h (format 4, personnage qui fait débat) : Boobie Ike et la théorie de l'histoire coupée. Débat des joueurs sur r/GTA6 relayé par la presse le 10/12 : ARY News, Notebookcheck (et sa version française), Tildee. D'accord dans les sources : Boobie Ike sur la jaquette, une des rares fiches de personnage avant la sortie, patron de boîte de nuit de Vice City, son rôle s'efface après le chapitre 3, tensions avec Jason et Lucia et conflit annoncé avec le producteur Dre'Quan Priest sans affrontement ; le capitaine Aldo Méndez apparaît si peu que des joueurs l'oublient ; dans la mission Bricked Up, la fuite en hélico par le toit évite de le croiser ; Raymond, Cal et Vicky peu exploités ; d'autres joueurs disent que Boobie pèse sur l'histoire hors écran ; les anciens GTA aussi ; aucune confirmation de contenu coupé, aucune réponse de Rockstar. Spoilers légers (milieu du jeu), rien sur la fin. Couverture : banque/IMG_5029.jpeg (écran Jason & Lucia, capture de Romain du 15/12, pas de crédit), aucune capture de Boobie Ike dans banque/.",
+ "titre": "GTA 6 Boobie Ike : Rockstar a-t-il coupé une partie de l'histoire ?",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "THÉORIE · BOOBIE IKE",
+   "title_lines": [
+    "Rockstar a coupé",
+    "l'histoire de <g>GTA 6</g> ?"
+   ],
+   "title_size": 108,
+   "image": "img/duo.jpg",
+   "image_top": 540,
+   "image_height": 574,
+   "photo_tag": "Selon les joueurs",
+   "rewards": [
+    "+ Boobie Ike disparu ?",
+    "+ Rien sur la fin"
+   ],
+   "pill": "LES INDICES EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Théorie des joueurs",
+   "sub": "Spoilers légers",
+   "chip": "Personnage qui fait débat",
+   "title": "Boobie <g>Ike</g>",
+   "title_size": 140,
+   "memo": {
+    "points": [
+     "Sur la <b>jaquette</b> du jeu",
+     "Une des rares <b>fiches perso</b> avant la sortie",
+     "Patron de <b>boîte de nuit</b> à Vice City",
+     "Presque <b>disparu après le chapitre 3</b>"
+    ],
+    "warn": {
+     "title": "Aucune preuve",
+     "text": "Rockstar n'a rien confirmé."
+    }
+   },
+   "pill": "ABONNE-TOI · LES INDICES EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Indice 1",
+   "step": "Le conflit oublié",
+   "title": "Et <g>Dre'Quan</g> ?",
+   "points": [
+    {
+     "icon": "flame",
+     "text": "Au début, Boobie est en <b>tension</b> avec Jason et Lucia, et avec le producteur <b>Dre'Quan Priest</b>."
+    },
+    {
+     "icon": "eye",
+     "text": "Les joueurs attendaient le <b>face-à-face</b>. Il n'arrive <b>jamais</b>."
+    }
+   ],
+   "next": "LE PERSONNAGE OUBLIÉ EN SLIDE 4 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Indice 2",
+   "step": "Les oubliés",
+   "title": "<g>Méndez</g>, où es-tu ?",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "Le capitaine <b>Aldo Méndez</b> apparaît si peu que des joueurs l'ont <b>oublié</b>."
+    },
+    {
+     "icon": "heli",
+     "text": "Mission <b>Bricked Up</b> : en fuyant en hélico par le toit, tu ne le croises <b>même pas</b>."
+    },
+    {
+     "icon": "star",
+     "text": "<b>Raymond</b>, <b>Cal</b> et <b>Vicky</b> : présentés, puis presque plus rien."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "L'autre camp",
+   "step": "Rien de coupé ?",
+   "title": "Ou c'est <g>voulu</g>",
+   "points": [
+    {
+     "icon": "trophy",
+     "text": "Pour d'autres joueurs, Boobie <b>pèse sur l'histoire</b>, même hors écran."
+    },
+    {
+     "icon": "star",
+     "text": "Les anciens GTA aussi avaient des persos <b>mis en avant</b> puis peu vus."
+    },
+    {
+     "icon": "lock",
+     "text": "Aucune preuve de scènes coupées : <b>Rockstar n'a rien dit</b>."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Coupé ou<br><g>voulu</g> ?",
+   "comment": "Rockstar a coupé l'histoire : oui ou non ?",
+   "share": "Envoie-le à ton pote qui a fini GTA 6",
+   "rdv": "Le secret n°14 demain à 10 h"
+  }
+ ]
+}
