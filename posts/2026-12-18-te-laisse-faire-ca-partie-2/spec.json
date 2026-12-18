@@ -1,0 +1,142 @@
+{
+ "sujet": "GTA 6 te laisse faire ça ? Partie 2 (format 2, découvertes, vendredi 18/12 à 20 h, carrousel de secours d'un jour de vidéo, vidéos en pause ; veille : format 4, demain : format 3). Sources lues le 18/12 : lisier : Dexerto (15/12), Notebookcheck (14/12), games.gg (14/12), The Tab (15/12), Xboxygen (14/12) ; rencontre Tractor Revenge entre le Starlet Motel et Frogswater au chapitre 2 (Notebookcheck, games.gg, Dexerto), ferme au nord de Belville (Dexerto, games.gg, The Tab), Manure Spray dans la roue des armes (Notebookcheck, games.gg), tout le monde s'enfuit (tous), pas d'étoiles pour le lisier seul (Dexerto, games.gg), gardes qui restent ou reviennent (Notebookcheck, games.gg), caméras et alarme (games.gg, The Tab). Platypus IV à Millport avec « Liberty City » et 290428 (Dexerto 9/12, PlayStation LifeStyle 10/12), aucune annonce de Rockstar (les deux). Electric Fang Tattoo : salon éphémère à Stockyard dans le bâtiment de la Hub Gallery, tatouages de FAILE, édition Ultimate ou sa mise à niveau (allthings.how, GTA BOOM, PlayStation LifeStyle) ; la surprise de la borne d'arcade n'a qu'une source : écartée. Neige : déjà dans les fichiers, désactivée, rallumée avec un menu de mods par le moddeur Nima, traces de pas et de pneus (Dexerto 7/12, FandomWire 9/12, Xboxygen 6/12, GTA BOOM 6/12), rien d'annoncé par Rockstar (tous). Atlantis écarté (une seule source pour les ruines). Couverture : banque/IMG_4978 (capture de Romain à Stockyard, de nuit), recadrée sans la carte.",
+ "titre": "GTA 6 te laisse faire ça ? Le braquage au lisier, Liberty City et la neige cachée",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "PARTIE 2 · DÉCOUVERTES",
+   "badge": "Partie 2",
+   "title_lines": [
+    "Du <g>lisier</g> pour vider",
+    "une bijouterie dans GTA 6"
+   ],
+   "title_size": 104,
+   "image": "img/stockyard.jpg",
+   "image_top": 540,
+   "image_height": 620,
+   "photo_tag": "Stockyard, Vice City",
+   "rewards": [
+    "+ Tatoueur caché",
+    "+ Neige cachée"
+   ],
+   "pill": "LES 4 FOLIES EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Découvertes",
+   "sub": "Partie 2",
+   "chip": "4 folies du jeu",
+   "title": "GTA 6 te laisse<br><g>faire ça</g> ?",
+   "title_size": 118,
+   "memo": {
+    "points": [
+     "Un <b>tracteur à lisier</b> fait fuir toute une bijouterie",
+     "Un cargo de <b>Millport</b> porte « Liberty City »",
+     "Un <b>salon de tatouage</b> caché à Stockyard",
+     "La <b>neige</b> est déjà dans les fichiers du jeu"
+    ],
+    "warn": {
+     "title": "Attention",
+     "text": "Cargo et neige : rien de confirmé."
+    }
+   },
+   "pill": "ABONNE-TOI · LE LISIER EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Folie n°1",
+   "step": "1/4 · Dès le chapitre 2",
+   "title": "Le braquage au <g>lisier</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Un <b>tracteur à épandeur</b> : route du <b>Starlet Motel</b> ou ferme au nord de <b>Belville</b>."
+    },
+    {
+     "icon": "flame",
+     "text": "Devant une bijouterie : <b>Manure Spray</b> dans la roue des armes. Tout le monde <b>s'enfuit</b>."
+    },
+    {
+     "icon": "star",
+     "text": "Le lisier seul ne donne <b>pas d'étoiles</b>, selon les joueurs."
+    }
+   ],
+   "warn": {
+    "title": "Pas infaillible",
+    "text": "Des gardes reviennent, l'alarme marche toujours."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Folie n°2",
+   "step": "2/4 · Millport",
+   "title": "Le bateau de <g>Niko</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "À <b>Millport</b>, un cargo à quai s'appelle le <b>Platypus IV</b>."
+    },
+    {
+     "icon": "eye",
+     "text": "À l'arrière : « <b>Liberty City</b> » et le nombre <b>290428</b>."
+    },
+    {
+     "icon": "star",
+     "text": "Le Platypus amène Niko à Liberty City dans <b>GTA 4</b>. Pour les joueurs, 290428 = 29/04/2028, les <b>20 ans</b> de GTA 4."
+    }
+   ],
+   "warn": {
+    "title": "Théorie",
+    "text": "Rockstar n'a annoncé ni Liberty City ni remake de GTA 4."
+   },
+   "next": "LE TATOUEUR CACHÉ EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Folie n°3",
+   "step": "3/4 · Stockyard",
+   "title": "Le tatoueur <g>caché</g>",
+   "points": [
+    {
+     "icon": "map",
+     "text": "À <b>Stockyard</b>, dans le bâtiment de la <b>Hub Gallery</b> : un salon éphémère, <b>Electric Fang Tattoo</b>."
+    },
+    {
+     "icon": "star",
+     "text": "Ses tatouages sont signés <b>FAILE</b>, des artistes de la vraie vie."
+    },
+    {
+     "icon": "lock",
+     "text": "Seulement avec l'<b>édition Ultimate</b>, ou sa mise à niveau."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Folie n°4",
+   "step": "4/4 · Pas encore",
+   "title": "La <g>neige</g> cachée",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "La neige est déjà dans les <b>fichiers</b> du jeu, mais <b>désactivée</b>."
+    },
+    {
+     "icon": "moon",
+     "text": "Le moddeur Nima l'a rallumée : <b>traces de pas</b> et <b>traces de pneus</b> dans Vice City."
+    },
+    {
+     "icon": "lock",
+     "text": "Sur console, impossible pour l'instant : <b>Rockstar n'a rien annoncé</b> pour Noël."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Laquelle tu <g>testes</g> ce soir ?",
+   "comment": "Réponds avec son numéro : 1, 2, 3 ou 4",
+   "share": "Envoie-le à ton pote qui a un tracteur dans GTA 6",
+   "rdv": "Un secret GTA 6 chaque jour à 10 h"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "sujet": "Secret GTA 6 n°14 (vendredi 18/12 à 10 h, promis par le Secret n°13, le mème et le soir Boobie Ike du 17/12) : la Pegassi '96 Infernus (inspirée de la Lamborghini Diablo) au parking du commissariat de Crosstown. Sources lues le 18/12 : allthings.how (maj 26/11), beebom (29/11), leonidabuddy, gta6aid (déc. 2026), gta-xtreme (23/11), GamesRadar (maj 3/12). Dans au moins 2 sources : liste de Randy (Randy's Wish List) au chapitre 3 (allthings, leonidabuddy, gta-xtreme, gta6aid) ; 7e étage (allthings, beebom, leonidabuddy, gta-xtreme ; 8e selon GamesRadar, 7 ou 8 selon gta6aid : dit sur la slide) ; près de l'hôpital Rockridge (leonidabuddy, gta6aid) ; nacelle ou élévateur jaune vers le 4e étage (allthings, beebom, GamesRadar) ; cloneur de clés (allthings, beebom, GamesRadar, leonidabuddy, gta-xtreme) ; scan WAiNK (allthings, gta6aid, gta-xtreme) ; traceur avancé (allthings, beebom, leonidabuddy, gta6aid) ; tremplin du toit (gta-xtreme, leonidabuddy) ou rampes (allthings, beebom) ; livrer à Randy, Leonida Auto World, les dégâts baissent la paie (allthings, gta-xtreme) ; Lamborghini Diablo (beebom, leonidabuddy) ; valeur 15 600 $ et immatriculation 34 750 $ (beebom, leonidabuddy) ; version dorée Gold Rope devant une maison d'Ambrosia (allthings, beebom, gta6aid). Écarté (une seule source ou désaccord) : code 5270, nombre d'étoiles, prime de 10 000 $, retrait du traceur, autres emplacements (Capri, Starfish Island). Couverture : carte officielle de Leonida (banque/IMG_4757, déjà utilisée le 3/12), recadrée sur Vice City : aucune capture de l'Infernus dans banque/. Précautions du 14/12 : tout est dit dans le jeu, « GTA 6 » en gros.",
+ "titre": "GTA 6 voiture rare : la Lambo des années 90 cachée au commissariat de Crosstown",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "SECRET N°14 · VOITURE RARE",
+   "badge": "Secret n°14",
+   "title_lines": [
+    "La <g>Lambo</g> des années 90",
+    "cachée dans GTA 6"
+   ],
+   "title_size": 108,
+   "image": "img/carte.jpg",
+   "image_top": 540,
+   "image_height": 600,
+   "photo_tag": "Secret n°14 · Crosstown, Vice City",
+   "ring": {
+    "x": 600,
+    "y": 330,
+    "r": 135,
+    "label": "Au 7e étage"
+   },
+   "rewards": [
+    "+ Infernus '96",
+    "+ Version en or"
+   ],
+   "pill": "OÙ ET COMMENT EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°14",
+   "sub": "Liste de Randy",
+   "chip": "À enregistrer",
+   "title": "L'<g>Infernus '96</g>",
+   "title_size": 128,
+   "memo": {
+    "points": [
+     "Dès le <b>chapitre 3</b> : 1re voiture de la <b>liste de Randy</b>",
+     "<b>7e étage</b> du parking du commissariat de <b>Crosstown</b>",
+     "Monte par la <b>nacelle jaune</b>, sur le côté du bâtiment",
+     "Ouvre-la au <b>cloneur de clés</b>, puis file chez <b>Randy</b>"
+    ],
+    "warn": {
+     "title": "Traceur avancé",
+     "text": "Ne traîne pas en route, et pas une égratignure."
+    }
+   },
+   "pill": "ABONNE-TOI · L'ENTRÉE EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 1/2 · Chapitre 3",
+   "title": "Entre <g>sans bruit</g>",
+   "points": [
+    {"icon": "pin", "text": "Commissariat de <b>Crosstown</b>, à Vice City, près de l'<b>hôpital Rockridge</b>."},
+    {"icon": "map", "text": "Fais le tour : une <b>nacelle jaune</b> monte au <b>4e étage</b>, puis les escaliers jusqu'au <b>7e</b>."},
+    {"icon": "eye", "text": "Passe <b>discrètement</b> près des agents du parking."}
+   ],
+   "warn": {
+    "title": "7e ou 8e ?",
+    "text": "La plupart des guides disent le 7e, un guide dit le 8e."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 2/2",
+   "title": "Ressors <g>vite</g>",
+   "points": [
+    {"icon": "phone", "text": "<b>Scanne</b> la voiture avec WAiNK, puis <b>clone la clé</b> à la portière."},
+    {"icon": "flame", "text": "Sortie express : le <b>tremplin du toit</b>, ou redescends par les <b>rampes</b>."},
+    {"icon": "car", "text": "Livre-la à <b>Randy</b>, chez Leonida Auto World : chaque <b>dégât</b> baisse ce qu'il te paie."}
+   ],
+   "next": "LA VERSION EN OR EN SLIDE 5 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Fiche",
+   "step": "Pegassi '96 Infernus",
+   "title": "Ce qu'elle <g>vaut</g>",
+   "k_width": 250,
+   "row_size": 36,
+   "rows": [
+    {"k": "Modèle", "v": "Inspirée de la <b>Lamborghini Diablo</b>"},
+    {"k": "Valeur", "v": "<b>15 600 $</b> selon les guides"},
+    {"k": "Papiers", "v": "Immatriculation : <b>34 750 $</b>"},
+    {"k": "Traceur", "v": "<b>Avancé</b> : elle est pistée"},
+    {"k": "En or", "v": "La <b>Gold Rope</b>, devant une maison d'<b>Ambrosia</b>"}
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Randy ou<br>ton <g>garage</g> ?",
+   "comment": "Tu la livres ou tu la gardes ? Réponds RANDY ou GARAGE",
+   "share": "Envoie-le à ton pote fan de Lambo",
+   "rdv": "Le secret n°15 demain à 10 h"
+  }
+ ]
+}
