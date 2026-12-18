@@ -54,7 +54,10 @@ Règles qui valent pour tous les sujets :
 | Jeu. 17/12 | 10 h | Secret n°13 : RydeMe Standard ou Premium (+30 % pour rien) | programmé le 17/12, id Metricool 472306679 |
 | Jeu. 17/12 | 12 h | Mème « Mon père et la Lamborghini dans le garage » | programmé le 17/12, id Metricool 472306689 |
 | Jeu. 17/12 | 20 h | Boobie Ike : Rockstar a-t-il coupé l'histoire ? (format 4) | programmé le 17/12, id Metricool 472306699 |
-| Ven. 18/12 | 10 h | Secret n°14 (promis par le n°13) | idée, pistes dans historique.md (Infernus '96 vérifiée dans 5 guides, Vamos, GTA+, Abe) |
+| Ven. 18/12 | 10 h | Secret n°14 : l'Infernus '96 au commissariat de Crosstown (liste de Randy) | programmé le 18/12, id Metricool 473969347 |
+| Ven. 18/12 | 12 h | Mème « la Twingo de ma mère, le lendemain du permis » | programmé le 18/12, id Metricool 473969357 |
+| Ven. 18/12 | 20 h | GTA 6 te laisse faire ça ? Partie 2 (lisier, Platypus IV, tatoueur caché, neige) | programmé le 18/12, id Metricool 473969371 |
+| Sam. 19/12 | 10 h | Secret n°15 (promis par les 3 posts du 18/12) | idée, pistes dans historique.md |
 | Dim. 6/12 | 17 h 30 | Mème Trevor « pas sorti sur PC » (avancé du 15/12, demande de Romain ; aucune version PC annoncée au 6/12) | programmé |
 | Dim. 13/12 | 18 h | TEST design A natif : la voiture de Jason (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769110 |
 | Lun. 14/12 | 18 h | TEST design D recherche : 6 codes de coffre (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769615 |
@@ -93,7 +96,7 @@ Voitures secrètes (chacune à recouper dans 2 sources) :
 - ~~La Charger de Dom (DriveShaft Gauntlet), abri derrière une maison en bois à Grayson, Lummox County.~~ : fait le 16/12 (Secret n°12)
 - La Declasse '74 Vamos de Dom dans un garage de Capri (une seule source le 16/12, heistatlas : à recouper).
 - ~~La Penumbra de Paul Walker, garage de Vespucci Island.~~ : fait le 15/12 (Secret n°11)
-- La Pegassi Infernus '96, niveau 7 du parking du commissariat de Crosstown.
+- ~~La Pegassi Infernus '96, niveau 7 du parking du commissariat de Crosstown.~~ : fait le 18/12 (Secret n°14)
 - La Tempesta dorée Gold Rush (Washington Beach / Ocean Beach, Key Cloner).
 - ~~La Big Cat Furia léopard de Starfish Island.~~ : fait le 15/12 (Secret n°11, avec le Lustrous Toros doré de Casanova Island)
 - Voiture gratuite chez Moses (vérifier ce que cherchent les joueurs).
@@ -116,7 +119,7 @@ Fin du jeu (aucun spoiler sur les fins) :
 
 - Tout savoir sur Delores, le serpent de Jason (suite du mème record du compte).
 - ~~« Ce que GTA 6 fait mieux que tous les autres GTA » (suite de « Ce qui déçoit », 35 K vues), question finale « Déçu ou conquis ? ».~~ : fait le 9/12 à 20 h
-- ~~GTA 6 te laisse faire ça ? (découvertes inattendues)~~ : fait le 5/12 à 20 h
+- ~~GTA 6 te laisse faire ça ? (découvertes inattendues)~~ : fait le 5/12 à 20 h ; partie 2 faite le 18/12 à 20 h (lisier, Platypus IV, tatoueur caché, neige)
 - ~~Ce que tu ne savais pas sur GTA 6 (détails cachés)~~ : fait le 7/12 à 20 h
 - Vice City contre le vrai Miami (seulement quand Romain aura mis des photos du vrai Miami dans la banque)
 - Série « Les mèmes cachés dans le téléphone de GTA 6 », parties 1 à 4 : au plus tôt la semaine du 7/12 (pas le lundi 7/12), dès que Romain envoie environ 10 captures propres.
@@ -124,7 +127,7 @@ Fin du jeu (aucun spoiler sur les fins) :
 ## Mèmes de 12 h
 
 - Style validé par Romain : Lucia ou Jason en image, une situation de la vraie vie, une chute courte entre parenthèses. Priorité aux mèmes déjà viraux de la banque.
-- Prêts et non publiés : posts/2026-12-17-meme-rydeme-premium, posts/2026-12-16-meme-garage-papa, posts/2026-12-16-meme-reveillon (Noël : à poster avant le 24/12), posts/2026-12-15-meme-fast-furious-2001 (même image que la couverture du Secret n°11 : pas le même jour), posts/2026-12-15-meme-garage-plein, posts/2026-12-14-meme-copine-relation (notifs, la copine et Lucia qui font la tête), posts/2026-12-02-meme-chambre-jour-13 (même image que le mème du 13/12 : à ne plus proposer), posts/2026-12-02-meme-arret-maladie-lucia, posts/2026-12-12-meme-salle-de-sport, posts/2026-12-12-meme-ovni-3h, posts/2026-12-13-meme-profil-gentil, posts/2026-12-13-meme-pieton-psycho.
+- Prêts et non publiés : posts/2026-12-18-meme-reveillon-infernus (Noël, version Infernus : à poster avant le 24/12), posts/2026-11-28-meme-pnj-quete, posts/2026-12-17-meme-rydeme-premium, posts/2026-12-16-meme-garage-papa, posts/2026-12-16-meme-reveillon (Noël : à poster avant le 24/12), posts/2026-12-15-meme-fast-furious-2001 (même image que la couverture du Secret n°11 : pas le même jour), posts/2026-12-15-meme-garage-plein, posts/2026-12-14-meme-copine-relation (notifs, la copine et Lucia qui font la tête), posts/2026-12-02-meme-chambre-jour-13 (même image que le mème du 13/12 : à ne plus proposer), posts/2026-12-02-meme-arret-maladie-lucia, posts/2026-12-12-meme-salle-de-sport, posts/2026-12-12-meme-ovni-3h, posts/2026-12-13-meme-profil-gentil, posts/2026-12-13-meme-pieton-psycho.
 - Banque utilisable : IMG_4767 (« Types de maux de tête », Race and Chase 7), IMG_4770 (crampes). IMG_4778 seulement si Romain le valide.
 - ~~File d'attente des mèmes du lot du 2/12~~ : les 4 sont programmés (7, 8, 9 et 15/12 à 12 h). Le 10/12 : mème copine / Lucia (IMG_4807). Le 11/12 : mème « Selon ton premier GTA » (décalé du 3/12). Prochains 12 h libres : samedi 12/12 à lundi 14/12.
 - Quand possible, un mème sur GTA 6 Online (l'attente), sans refaire « Moi qui appelle Rockstar » (posté le 2/12).
