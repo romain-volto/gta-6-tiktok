@@ -57,13 +57,16 @@ Règles qui valent pour tous les sujets :
 | Ven. 18/12 | 10 h | Secret n°14 : l'Infernus '96 au commissariat de Crosstown (liste de Randy) | programmé le 18/12, id Metricool 473969347 |
 | Ven. 18/12 | 12 h | Mème « la Twingo de ma mère, le lendemain du permis » | programmé le 18/12, id Metricool 473969357 |
 | Ven. 18/12 | 20 h | GTA 6 te laisse faire ça ? Partie 2 (lisier, Platypus IV, tatoueur caché, neige) | programmé le 18/12, id Metricool 473969371 |
-| Sam. 19/12 | 10 h | Secret n°15 (promis par les 3 posts du 18/12) | idée, pistes dans historique.md |
+| Sam. 19/12 | 10 h | Secret n°15 : la conduite auto et les touches cachées au volant | programmé le 19/12, id Metricool 475521148 |
+| Sam. 19/12 | 12 h | Mème « mon pote et l'aileron sur sa Clio » | programmé le 19/12, id Metricool 475521153 |
 | Dim. 6/12 | 17 h 30 | Mème Trevor « pas sorti sur PC » (avancé du 15/12, demande de Romain ; aucune version PC annoncée au 6/12) | programmé |
 | Dim. 13/12 | 18 h | TEST design A natif : la voiture de Jason (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769110 |
 | Lun. 14/12 | 18 h | TEST design D recherche : 6 codes de coffre (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769615 |
 | Mar. 15/12 | 18 h | TEST design C quiz : vrai ou faux, police et profil criminel (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769632 |
 | Mer. 16/12 | 18 h | TEST design B choc : sème la police en 3 réflexes (pas de 20 h ce jour-là) | programmé le 11/12, id Metricool 463769656 |
-| Sam. 19/12 | 20 h | 1 mois de GTA 6 : ce que tout le monde a raté | idée |
+| Sam. 19/12 | 20 h | 1 mois de GTA 6 : ce que tout le monde a raté (chat fantôme, maison de l'OVNI, message de la radio, radios secrètes, méditation) | programmé le 19/12, id Metricool 475521160 |
+| Dim. 20/12 | 10 h | Récap des secrets n°11 à 15 (promis par les 3 posts du 19/12) | idée |
+| Lun. 21/12 | 10 h | Secret n°16 (promis par le récap du 20/12) | idée, pistes dans historique.md |
 
 ## GTA 6 Online (environ un sujet par semaine, dans cet ordre, validé par Romain le 2/12)
 
@@ -127,7 +130,7 @@ Fin du jeu (aucun spoiler sur les fins) :
 ## Mèmes de 12 h
 
 - Style validé par Romain : Lucia ou Jason en image, une situation de la vraie vie, une chute courte entre parenthèses. Priorité aux mèmes déjà viraux de la banque.
-- Prêts et non publiés : posts/2026-12-18-meme-reveillon-infernus (Noël, version Infernus : à poster avant le 24/12), posts/2026-11-28-meme-pnj-quete, posts/2026-12-17-meme-rydeme-premium, posts/2026-12-16-meme-garage-papa, posts/2026-12-16-meme-reveillon (Noël : à poster avant le 24/12), posts/2026-12-15-meme-fast-furious-2001 (même image que la couverture du Secret n°11 : pas le même jour), posts/2026-12-15-meme-garage-plein, posts/2026-12-14-meme-copine-relation (notifs, la copine et Lucia qui font la tête), posts/2026-12-02-meme-chambre-jour-13 (même image que le mème du 13/12 : à ne plus proposer), posts/2026-12-02-meme-arret-maladie-lucia, posts/2026-12-12-meme-salle-de-sport, posts/2026-12-12-meme-ovni-3h, posts/2026-12-13-meme-profil-gentil, posts/2026-12-13-meme-pieton-psycho.
+- Prêts et non publiés : posts/2026-12-19-meme-permis-conduite-auto, posts/2026-12-18-meme-reveillon-infernus (Noël, version Infernus : à poster avant le 24/12), posts/2026-11-28-meme-pnj-quete, posts/2026-12-17-meme-rydeme-premium, posts/2026-12-16-meme-garage-papa, posts/2026-12-16-meme-reveillon (Noël : à poster avant le 24/12), posts/2026-12-15-meme-fast-furious-2001 (même image que la couverture du Secret n°11 : pas le même jour), posts/2026-12-15-meme-garage-plein, posts/2026-12-14-meme-copine-relation (notifs, la copine et Lucia qui font la tête), posts/2026-12-02-meme-chambre-jour-13 (même image que le mème du 13/12 : à ne plus proposer), posts/2026-12-02-meme-arret-maladie-lucia, posts/2026-12-12-meme-salle-de-sport, posts/2026-12-12-meme-ovni-3h, posts/2026-12-13-meme-profil-gentil, posts/2026-12-13-meme-pieton-psycho.
 - Banque utilisable : IMG_4767 (« Types de maux de tête », Race and Chase 7), IMG_4770 (crampes). IMG_4778 seulement si Romain le valide.
 - ~~File d'attente des mèmes du lot du 2/12~~ : les 4 sont programmés (7, 8, 9 et 15/12 à 12 h). Le 10/12 : mème copine / Lucia (IMG_4807). Le 11/12 : mème « Selon ton premier GTA » (décalé du 3/12). Prochains 12 h libres : samedi 12/12 à lundi 14/12.
 - Quand possible, un mème sur GTA 6 Online (l'attente), sans refaire « Moi qui appelle Rockstar » (posté le 2/12).
