@@ -1,0 +1,135 @@
+{
+ "sujet": "Secret GTA 6 n°15 (samedi 19/12 à 10 h, promis par les 3 posts du 18/12) : la conduite automatique et les commandes cachées au volant. Sources lues le 19/12 : GTA BOOM (auto-drive, 29/11), Player.One (27/11), Beebom (secret controls, 25/11), MP1st (22/11), AllThingsHow (moteur allumé, maj 16/12, cite l'aide du jeu), Gfinity (maj 8/12), Of Zen and Computing (10/12). Dans au moins 2 sources : conduite auto = point sur la carte, véhicule, maintenir Bas sur la croix + Options / Menu, puis maintenir Rond / B (GTA BOOM, Player.One, Beebom) ; gratuite, contrairement au taxi et à RydeMe (GTA BOOM, Player.One) ; respecte les feux et le code, 3 vitesses avec L2 / R2 (GTA BOOM, Player.One, MP1st) ; voiture, moto ou bateau (GTA BOOM, Player.One) ; s'arrête à destination, ou si la police t'arrête ou un imprévu (GTA BOOM, MP1st) ; double appui Triangle / Y en sortant = moteur allumé, s'arrêter d'abord (Beebom, MP1st, AllThingsHow, Gfinity) ; bateau qui continue tout droit (Beebom, AllThingsHow) ; maintenir Gauche = menu véhicule, vitres, phares, warnings, toit (Beebom, MP1st, AllThingsHow) ; Gauche / Droite = clignotants et double Gauche = radio (Beebom, Gfinity) ; maintenir Rond / B = se baisser (Beebom, MP1st, Gfinity) ; à pied, maintenir Carré / X = pousser ou remettre une voiture retournée (Beebom, MP1st, Gfinity). Écarté (une seule source ou désaccord) : avions et hélicos exclus, réglage Restreint / Sans restriction, passer le volant à son partenaire, vue à la première personne (glitch corrigé par la 1.003 selon gtaguide.fr). Couverture : rendu de la Toros jaune (banque/IMG_4821, rendu de Romain, déjà en slide le 5/12). Carte « Destination » : banque/IMG_4980 (capture de Romain), moitié basse.",
+ "titre": "GTA 6 conduite automatique : ta voiture roule toute seule jusqu'à ton point",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "SECRET N°15 · CONDUITE AUTO",
+   "badge": "Secret n°15",
+   "title_lines": [
+    "Ta voiture <g>roule seule</g>",
+    "dans GTA 6"
+   ],
+   "title_size": 108,
+   "image": "img/toros.jpg",
+   "image_top": 540,
+   "image_height": 600,
+   "photo_tag": "Secret n°15 · PS5 et Xbox",
+   "ring": {
+    "x": 555,
+    "y": 320,
+    "r": 240,
+    "label": "Pilote auto"
+   },
+   "rewards": [
+    "+ Conduite auto",
+    "+ 0 $ de taxi"
+   ],
+   "pill": "LES TOUCHES EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°15",
+   "sub": "PS5 et Xbox",
+   "chip": "À enregistrer",
+   "title": "La <g>conduite auto</g>",
+   "title_size": 128,
+   "memo": {
+    "points": [
+     "Pose un <b>point</b> sur la carte et monte dans ton véhicule",
+     "Maintiens <b>Bas</b> sur la croix, puis <b>Options</b> (Menu sur Xbox)",
+     "Maintiens <b>Rond</b> (B sur Xbox) : elle part toute seule",
+     "<b>L2 / R2</b> (LT / RT) pour changer de vitesse"
+    ],
+    "warn": {
+     "title": "Gratuit",
+     "text": "Pas comme le taxi ou RydeMe. Mais elle respecte les feux rouges."
+    }
+   },
+   "pill": "ABONNE-TOI · LA SUITE EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 1/2",
+   "title": "Pose ton <g>point</g>",
+   "image": "img/carte-destination.jpg",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Sur la carte, place ta <b>destination</b>, puis monte à bord."
+    },
+    {
+     "icon": "car",
+     "text": "Marche en <b>voiture</b>, à <b>moto</b> et même en <b>bateau</b>."
+    }
+   ],
+   "warn": {
+    "title": "Ça s'arrête si…",
+    "text": "La police t'arrête ou un imprévu surgit : refais la manip."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 2/2",
+   "title": "Moteur <g>allumé</g>",
+   "points": [
+    {
+     "icon": "key",
+     "text": "En sortant, <b>double appui</b> sur <b>Triangle</b> (Y) : le moteur reste allumé."
+    },
+    {
+     "icon": "map",
+     "text": "En <b>bateau</b>, même geste : il continue tout droit pendant que tu marches à bord."
+    },
+    {
+     "icon": "flame",
+     "text": "Pratique pour <b>repartir vite</b> sans perdre une seconde."
+    }
+   ],
+   "warn": {
+    "title": "Arrête-toi d'abord",
+    "text": "Sinon la voiture repart toute seule devant toi."
+   },
+   "next": "5 TOUCHES CACHÉES EN SLIDE 5 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Fiche",
+   "step": "Au volant · PS5 (Xbox)",
+   "title": "Les touches <g>cachées</g>",
+   "k_width": 290,
+   "row_size": 34,
+   "rows": [
+    {
+     "k": "Gauche maintenu",
+     "v": "Menu : <b>vitres</b>, <b>phares</b>, <b>warnings</b>, toit"
+    },
+    {
+     "k": "Gauche / Droite",
+     "v": "Les <b>clignotants</b>"
+    },
+    {
+     "k": "Gauche x2",
+     "v": "Allumer ou couper la <b>radio</b>"
+    },
+    {
+     "k": "Rond (B) maintenu",
+     "v": "Te <b>baisser</b> dans la voiture"
+    },
+    {
+     "k": "Carré (X) maintenu",
+     "v": "À pied : <b>remettre</b> une voiture sur ses roues"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tu la <g>connaissais</g> ?",
+   "comment": "Tu connaissais la conduite auto ? Réponds OUI ou NON",
+   "share": "Envoie-le à ton pote qui conduit comme un pied dans GTA 6",
+   "rdv": "Le récap des secrets demain à 10 h"
+  }
+ ]
+}

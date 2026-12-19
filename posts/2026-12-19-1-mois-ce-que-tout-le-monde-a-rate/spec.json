@@ -1,0 +1,151 @@
+{
+ "sujet": "Samedi 19/12 à 20 h, idée datée (1 mois de GTA 6, sorti le 19/11) : « 1 mois de GTA 6 : ce que tout le monde a raté » (format 3). Sources lues le 19/12 : chat fantôme Gomez et cimetière des animaux de Grayson : VICE (17/12), GTA BOOM (13/12, maj 17/12), gta6.house (10/12) ; maison de l'OVNI à Belville (photo cachée dans GTA San Andreas Definitive Edition en 2021) : PC Gamer (20/11), Dexerto (19/11), jeuxvideo.com (25/11) ; message caché de la radio CircoLoco (Rhythm of the Night, Michael Bibi), non résolu : jeuxvideo.com (12/12), Journal du Geek (10/12, maj 11/12), Player.One (9/12) ; radio secrète The Vault et playlist The Sniper of La Perle de Kodak Black : VGC (26/11, maj 9/12), GTABase ; méditation (9 spots, Jason et Lucia, 18 séances, Focus, trophée Positive Mental Attitude) : VGC (maj 23/11), Beebom (19/11), PowerPyx (maj 29/11). Écarté (une seule source ou désaccord) : caresser Gomez = bonus de Focus, argent dans l'agence, minute exacte du message (1:40 ou 1:48), nom français du trophée. Rien de déjà posté (Ce que tu ne savais pas du 7/12, Te laisse faire ça 1 et 2, Secret n°9). Couverture : carte de Grayson tirée de la fiche de Romain (banque/IMG_5030, déjà en slide le 16/12) : aucune capture du chat dans banque/.",
+ "titre": "GTA 6 easter egg : le chat fantôme de Grayson et 5 secrets que tout le monde a ratés",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "1 MOIS DE GTA 6 · EASTER EGGS",
+   "badge": "1 mois",
+   "title_lines": [
+    "Un <g>chat fantôme</g>",
+    "hante GTA 6"
+   ],
+   "title_size": 112,
+   "image": "img/carte-grayson.jpg",
+   "image_top": 540,
+   "image_height": 600,
+   "photo_tag": "Grayson, Lummox County",
+   "ring": {
+    "x": 420,
+    "y": 300,
+    "r": 150,
+    "label": "Le chat rôde ici"
+   },
+   "rewards": [
+    "+ 6 secrets ratés",
+    "+ 1 mystère non résolu"
+   ],
+   "pill": "TOUS LES SECRETS EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · 1 mois de jeu",
+   "sub": "Sorti le 19 novembre",
+   "chip": "Tu as raté ça ?",
+   "title": "Ce que <g>tout le monde</g> a raté",
+   "title_size": 112,
+   "memo": {
+    "points": [
+     "Le <b>chat fantôme</b> de Grayson",
+     "La <b>maison de l'OVNI</b> de San Andreas",
+     "Le <b>message caché</b> d'une radio",
+     "2 <b>radios secrètes</b> à débloquer",
+     "18 <b>méditations</b> pour un trophée"
+    ],
+    "warn": {
+     "title": "Personne ne l'a résolu",
+     "text": "Le message de la radio reste un mystère."
+    }
+   },
+   "pill": "ABONNE-TOI · LE CHAT EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Secret 1",
+   "step": "Grayson, Lummox County",
+   "title": "Le chat <g>Gomez</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "Croise le <b>chat noir fantôme</b> 2 jours différents à <b>Grayson</b> (vers le Pay 'n' Spray, le magasin d'appâts)."
+    },
+    {
+     "icon": "phone",
+     "text": "L'agence <b>Benson</b> ouvre : scanne le <b>magazine</b> avec WAiNK, tu gagnes le tatouage <b>cerf zombie</b>."
+    },
+    {
+     "icon": "flame",
+     "text": "Suis le chat au <b>cimetière des animaux</b> et allume la <b>dernière bougie</b>, la nuit."
+    }
+   ],
+   "warn": {
+    "title": "Il revient à la vie",
+    "text": "Le chat ressuscite : il s'appelle Gomez."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Secret 2",
+   "step": "Belville, Leonard County",
+   "title": "La maison de l'<g>OVNI</g>",
+   "points": [
+    {
+     "icon": "star",
+     "text": "En 2021, une photo cachée dans <b>GTA San Andreas</b> montrait une maison sous un <b>OVNI</b>."
+    },
+    {
+     "icon": "pin",
+     "text": "Elle existe dans GTA 6, à <b>Belville</b>. Entre par le <b>garage</b>."
+    },
+    {
+     "icon": "eye",
+     "text": "Au mur : « <b>C'est une simulation</b> » et « Qui est <b>J</b>, qui est <b>L</b> ? »"
+    }
+   ],
+   "next": "LE MYSTÈRE NON RÉSOLU EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Secret 3",
+   "step": "Radio CircoLoco Records",
+   "title": "Le <g>message</g> caché",
+   "points": [
+    {
+     "icon": "phone",
+     "text": "Morceau <b>Rhythm of the Night</b> de <b>Michael Bibi</b>, sur la radio CircoLoco Records."
+    },
+    {
+     "icon": "eye",
+     "text": "Au milieu, une <b>voix déformée</b> parle d'une <b>route qui ne devrait pas exister</b> et d'une ville sous l'herbe."
+    }
+   ],
+   "warn": {
+    "title": "Toujours pas résolu",
+    "text": "Rockstar n'a rien expliqué. Les joueurs cherchent encore."
+   }
+  },
+  {
+   "type": "rows",
+   "tag": "Secrets 4 à 6",
+   "step": "À débloquer",
+   "title": "Radios et <g>trophée</g>",
+   "k_width": 250,
+   "row_size": 33,
+   "rows": [
+    {
+     "k": "The Vault",
+     "v": "Radio secrète : scanne l'<b>affiche</b> du club The Vault (Vice City) avec WAiNK"
+    },
+    {
+     "k": "Kodak Black",
+     "v": "Playlist <b>The Sniper of La Perle</b> : 4 affiches à scanner (dont Jack of Hearts, chapitre 3)"
+    },
+    {
+     "k": "Méditation",
+     "v": "<b>9 spots</b> à faire avec Jason <b>et</b> Lucia : 18 séances"
+    },
+    {
+     "k": "Récompense",
+     "v": "Plus de <b>Focus</b> et un <b>trophée</b>"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tu en avais <g>raté</g> combien ?",
+   "comment": "Tu en connaissais combien sur 6 ? Réponds en chiffre",
+   "share": "Envoie-le à ton pote qui croit avoir tout fait dans GTA 6",
+   "rdv": "Le récap des secrets demain à 10 h"
+  }
+ ]
+}
