@@ -1,0 +1,154 @@
+{
+ "sujet": "Récap du dimanche 20/12 (fiche mémo, sans numéro, promis par les 3 posts du 19/12) : les secrets GTA 6 n°11 à 15 de la semaine, repris des posts de 10 h déjà vérifiés (n°11 voiture de Paul Walker, Big Cat Furia léopard et Lustrous Toros doré, 15/12 ; n°12 Charger de Dom à Grayson, 16/12 ; n°13 RydeMe Standard ou Premium, 17/12 ; n°14 Infernus '96 du commissariat de Crosstown, 18/12 ; n°15 conduite automatique, 19/12). Sources dans les spec.json de ces posts. Le n°10 supprimé par TikTok le 14/12 n'y est pas. Mise à jour revérifiée le 20/12 : la dernière reste celle du 8/12 (01.003.001 PS5 / 1.0.3.1 Xbox ; Insider Gaming et EsportsDriven du 17/12), aucune annonce de Rockstar depuis. Couverture : capture de la Penumbra de Romain (IMG_4976, déjà recadrée pour le Secret n°11, pas de crédit) ; slide 3 : la Charger de la fiche de Romain (IMG_5030, pas de crédit).",
+ "titre": "GTA 6 secrets : le récap de la semaine, 5 voitures rares et la conduite auto",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "Récap des secrets",
+   "badge": "Secrets 11 à 15",
+   "title_lines": [
+    "<g>5 voitures rares</g>",
+    "à prendre dans GTA 6"
+   ],
+   "title_size": 108,
+   "image": "img/penumbra.jpg",
+   "image_top": 520,
+   "image_height": 700,
+   "photo_tag": "Récap · Secrets 11 à 15",
+   "ring": {
+    "x": 520,
+    "y": 400,
+    "r": 250,
+    "label": "Gratuite"
+   },
+   "rewards": [
+    "+ Fast & Furious",
+    "+ Conduite auto"
+   ],
+   "pill": "LES 5 SECRETS EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Récap de la semaine",
+   "sub": "Les secrets n°11 à 15",
+   "hud": {
+    "plus": "+ 5 SECRETS",
+    "stars": 5
+   },
+   "chip": "À enregistrer",
+   "title": "Les 5 <g>secrets</g>",
+   "title_size": 150,
+   "memo": {
+    "points": [
+     "Paul Walker : <b>Vespucci Island</b>",
+     "Charger de Dom : <b>Grayson</b>",
+     "Infernus '96 : commissariat de <b>Crosstown</b>",
+     "Conduite auto : <b>Bas + Options</b>",
+     "RydeMe : prends le <b>Standard</b>"
+    ],
+    "warn": {
+     "title": "Enregistre-la chez Moses",
+     "text": "Sinon la Charger peut disparaître."
+    }
+   },
+   "pill": "ABONNE-TOI · FAST & FURIOUS EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Secrets n°11 et 12",
+   "step": "Voitures gratuites",
+   "title": "Fast & <g>Furious</g>",
+   "image": "img/charger.jpg",
+   "points": [
+    {
+     "icon": "key",
+     "text": "<b>Paul Walker</b> : garage de <b>Vespucci Island</b>, au nord de la chaussée. <b>Slim Jim</b> ou vitre cassée."
+    },
+    {
+     "icon": "car",
+     "text": "<b>Dom</b> : derrière la maison en bois de <b>Grayson</b>, <b>sans cloneur</b>."
+    }
+   ],
+   "warn": {
+    "title": "Bonus du n°11",
+    "text": "Léopard et SUV doré : cloneur de clés."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Secret n°14",
+   "step": "Liste de Randy · Chapitre 3",
+   "title": "L'<g>Infernus '96</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Parking du <b>commissariat de Crosstown</b>, au <b>7e étage</b> (8e selon un guide)."
+    },
+    {
+     "icon": "map",
+     "text": "Monte par la <b>nacelle jaune</b> sur le côté, puis les escaliers."
+    },
+    {
+     "icon": "key",
+     "text": "Ouvre-la au <b>cloneur de clés</b> et livre-la à <b>Randy</b> sans une égratignure."
+    }
+   ],
+   "warn": {
+    "title": "Traceur avancé",
+    "text": "Ne traîne pas en route."
+   },
+   "next": "LA CONDUITE AUTO EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Secret n°15",
+   "step": "PS5 et Xbox",
+   "title": "Roule <g>tout seul</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Pose un <b>point</b> sur la carte et monte à bord."
+    },
+    {
+     "icon": "car",
+     "text": "Maintiens <b>Bas</b> sur la croix, puis <b>Options</b> (Menu sur Xbox), puis <b>Rond</b> (B)."
+    },
+    {
+     "icon": "star",
+     "text": "<b>L2 / R2</b> (LT / RT) pour la vitesse. Gratuit, contrairement au taxi."
+    }
+   ],
+   "warn": {
+    "title": "Ça s'arrête si…",
+    "text": "La police t'arrête : refais la manip."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Secret n°13",
+   "step": "Appli RydeMe",
+   "title": "Prends le <g>Standard</g>",
+   "points": [
+    {
+     "icon": "cash",
+     "text": "Le <b>Premium</b> coûte environ <b>30 % de plus</b>."
+    },
+    {
+     "icon": "car",
+     "text": "Il n'arrive <b>pas plus vite</b> : seul le chauffeur est plus poli."
+    },
+    {
+     "icon": "phone",
+     "text": "Pressé ? <b>Hurry up : 5 $</b> avec Rond (B)."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Laquelle tu vas<br><g>chercher</g>&nbsp;?",
+   "comment": "Réponds avec son numéro : 11, 12, 13, 14 ou 15.",
+   "share": "Envoie-le à ton pote qui roule encore en taxi",
+   "rdv": "Le secret n°16 demain à 10 h"
+  }
+ ]
+}

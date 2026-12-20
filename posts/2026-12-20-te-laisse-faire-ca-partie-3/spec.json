@@ -1,0 +1,125 @@
+{
+ "sujet": "GTA 6 te laisse faire ça ? Partie 3 (format 2, découvertes, dimanche 20/12 à 20 h, carrousel de secours d'un jour de vidéo, vidéos en pause ; veille : format 3). Sources lues le 20/12. Bisou : Power Up Gaming (19/12) et VGTimes (19/12, qui reprend Power Up Gaming) : relation de niveau 3 ou 4, bisou dans le menu d'action, hors de vue de la police (VGTimes), maintenir la touche, les policiers finissent par abandonner ; aucune vidéo précise ni réponse de Rockstar : écrit « selon les joueurs » partout ; l'idée des magasins vidés sans témoin est écartée (prudence après la suppression du 14/12). Tank : Rare Thief (29/11, mis à jour le 16/12) et 6cheats (9/12) : bunker de Sharktooth Island au nord de Waning Sands (porte 010317, coffre 2975 avec le pistolet 1922 de Russo), bunker du tank près de Big Pine (trappe 085355), tank Hauners Ridgway, impossible de l'enregistrer ou de le vendre ; quête du président Russo = Project Rumba du Secret n°9 (chapitre 3, mémorial Joe S Russo à Downtown : GameLeap, gta6.house, GTABoss). Bateau fantôme : Vice (24/11) et gta6.house (19/12) : phare de St. Lucia sur Little Hardin Island, la nuit (22 h-4 h selon Vice, minuit-3 h conseillé par gta6.house), deux fantômes au sommet, journal dans la cheminée de la maison en ruine sur l'îlot à l'ouest, bateau à l'est du phare, brouillard, moteur qui cale, plongée, couteau maudit ; détails en désaccord (type de couteau, bateau à prendre) laissés de côté. Écarté : l'appli Scooter Bros. et le mème de GTA 4 (une seule source, Kotaku). Couverture : banque/IMG_5029.jpeg (écran Jason & Lucia, HOT TOGETHER 4/4, capture de Romain, pas de crédit).",
+ "titre": "GTA 6 te laisse faire ça ? Le bisou anti-police, un tank gratuit et un bateau fantôme",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "PARTIE 3 · DÉCOUVERTES",
+   "badge": "Partie 3",
+   "title_lines": [
+    "Un <g>bisou</g> et la police",
+    "lâche l'affaire dans GTA 6 ?"
+   ],
+   "title_size": 100,
+   "image": "img/couple.jpg",
+   "image_top": 520,
+   "image_height": 700,
+   "photo_tag": "Partie 3 · Relation 3 ou 4, selon les joueurs",
+   "rewards": [
+    "+ Tank gratuit",
+    "+ Bateau fantôme"
+   ],
+   "pill": "LES 3 FOLIES EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Découvertes",
+   "sub": "Partie 3",
+   "chip": "3 folies du jeu",
+   "title": "GTA 6 te laisse<br><g>faire ça</g> ?",
+   "title_size": 118,
+   "memo": {
+    "points": [
+     "Un <b>bisou</b> de Jason et Lucia fait lâcher la police",
+     "Un <b>tank gratuit</b> dort dans un bunker secret",
+     "Un <b>bateau fantôme</b> apparaît la nuit près d'un phare"
+    ],
+    "warn": {
+     "title": "Le bisou",
+     "text": "Selon les joueurs : Rockstar n'a rien dit."
+    }
+   },
+   "pill": "ABONNE-TOI · LE BISOU EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Folie n°1",
+   "step": "1/3 · Relation 3 ou 4",
+   "title": "Le bisou <g>anti-flics</g>",
+   "points": [
+    {
+     "icon": "flame",
+     "text": "Relation de niveau <b>3 ou 4</b> : le <b>bisou</b> apparaît dans le menu d'action."
+    },
+    {
+     "icon": "eye",
+     "text": "Casse la <b>ligne de vue</b> des policiers, lance le bisou et <b>maintiens</b> la touche."
+    },
+    {
+     "icon": "star",
+     "text": "Assez longtemps, et les policiers <b>finissent par abandonner</b>, selon les joueurs."
+    }
+   ],
+   "warn": {
+    "title": "Bug ou astuce ?",
+    "text": "Rien d'officiel : teste-le avant de compter dessus."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Folie n°2",
+   "step": "2/3 · Bunkers du président Russo",
+   "title": "Le tank <g>gratuit</g>",
+   "points": [
+    {
+     "icon": "map",
+     "text": "La quête du <b>secret n°9</b> (bonus de Focus) : l'homme du <b>mémorial Joe S Russo</b>, chapitre 3."
+    },
+    {
+     "icon": "key",
+     "text": "Bunker de <b>Sharktooth Island</b> : porte <b>010317</b>, coffre <b>2975</b>."
+    },
+    {
+     "icon": "lock",
+     "text": "Bunker près de <b>Big Pine</b>, trappe <b>085355</b> : le tank <b>Hauners Ridgway</b>."
+    }
+   ],
+   "warn": {
+    "title": "Pas pour ton garage",
+    "text": "Impossible de l'enregistrer ou de le vendre."
+   },
+   "next": "LE BATEAU FANTÔME EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Folie n°3",
+   "step": "3/3 · Little Hardin Island",
+   "title": "Le bateau <g>fantôme</g>",
+   "points": [
+    {
+     "icon": "moon",
+     "text": "La <b>nuit</b>, monte en haut du <b>phare de St. Lucia</b> : deux fantômes se battent."
+    },
+    {
+     "icon": "map",
+     "text": "Prends le <b>journal</b> dans la cheminée de la maison en ruine, sur l'îlot <b>à l'ouest</b>."
+    },
+    {
+     "icon": "eye",
+     "text": "En bateau <b>à l'est du phare</b> : brouillard, moteur qui cale. Plonge : un <b>couteau maudit</b>."
+    }
+   ],
+   "warn": {
+    "title": "L'heure",
+    "text": "Vise entre minuit et 3 h du jeu."
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Laquelle tu <g>testes</g> ce soir ?",
+   "comment": "Réponds avec son numéro : 1, 2 ou 3",
+   "share": "Envoie-le à ton pote qui se fait toujours attraper",
+   "rdv": "Un secret GTA 6 chaque jour à 10 h"
+  }
+ ]
+}
