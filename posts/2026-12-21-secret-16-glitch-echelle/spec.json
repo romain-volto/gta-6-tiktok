@@ -1,0 +1,135 @@
+{
+ "sujet": "Secret GTA 6 n°16 (lundi 21/12 à 10 h, promis par les 3 posts du 20/12) : le glitch argent de l'échelle, le sac de butin qui double de valeur à chaque montée. Sujet argent (thème qui marche selon Romain), découvert le 17-18/12, encore actif le 21/12 (aucune mise à jour depuis celle du 8/12 : Game Rant du 18/12, Playfront du 17/12, Playday du 19/12). Sources lues le 21/12 : Vice (18/12, testé), Beebom (18/12, testé), Game Rant (18/12), VGTimes (18/12), LibertyCity (18/12), ComicBook (18/12), Playday (19/12), Begeek (20/12). Dans au moins 2 sources : sac avec les 3 types de butin, drogue, bijoux, billets marqués (VGTimes, LibertyCity, ComicBook, Game Rant, Begeek) ; butin d'un repère de gang ou planque criminelle (ComicBook, Beebom, Game Rant, Begeek) ; devant une échelle, de profil, lâcher le sac depuis l'inventaire, le ramasser et grimper tout de suite, avant la fin de l'animation (VGTimes, LibertyCity, Beebom, ComicBook, Game Rant) ; valeur doublée à chaque montée (toutes) ; en solo, Jason ou Lucia (Vice, Game Rant, VGTimes, LibertyCity, ComicBook) ; n'importe quelle échelle, exemple la tour près de Crosstown (Vice, Beebom, VGTimes, LibertyCity) ; revente chez Tyrone ou Yasmani (ComicBook, LibertyCity, Begeek ; Vice : Tyrone) ; Rockstar peut le corriger (toutes). Écarté : montants exacts gagnés (une seule source chacun), plafond (désaccord : Vice parle d'une valeur qui retombe, ComicBook de plus d'un million), lieu exact du repère (désaccord). Couverture : braqueur masqué recadré de la moitié GTA 6 de banque/IMG_4708 (comparaison de u/No_Tomatillo1695, crédit à faire par Romain), déjà en couverture le 8/12 et le 16/12, aucune capture d'échelle ou de sac dans banque/.",
+ "titre": "GTA 6 glitch argent : ton sac de butin double à chaque échelle, en solo",
+ "description": "Secret GTA 6 n°16 : le glitch argent de l'échelle. Ton sac de butin double de valeur à chaque montée, en solo, avec Jason ou Lucia. Il marche encore après la mise à jour du 8 décembre, mais Rockstar peut le corriger à tout moment. Il faut de la drogue, des bijoux et des billets marqués dans le même sac, puis revendre chez Tyrone ou Yasmani. Ton plus gros sac, c'est combien ? Le secret n°17 arrive demain à 10 h : abonne-toi pour ne pas le rater.",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "SECRET N°16 · GLITCH ARGENT",
+   "badge": "Secret n°16",
+   "title_lines": [
+    "Ton butin <g>x2</g>",
+    "à chaque échelle"
+   ],
+   "title_size": 112,
+   "image": "img/braqueur.jpg",
+   "image_top": 540,
+   "image_height": 600,
+   "photo_tag": "Secret n°16 · PS5 et Xbox",
+   "ring": {
+    "x": 640,
+    "y": 250,
+    "r": 200,
+    "label": "Butin x2"
+   },
+   "rewards": [
+    "+ Argent x2",
+    "+ En solo"
+   ],
+   "pill": "LA MANIP EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°16",
+   "sub": "PS5 et Xbox",
+   "chip": "À enregistrer",
+   "title": "Glitch de l'<g>échelle</g>",
+   "title_size": 118,
+   "memo": {
+    "points": [
+     "Sac rempli : <b>drogue</b>, <b>bijoux</b>, <b>billets marqués</b>",
+     "Devant une <b>échelle</b>, lâche le sac (<b>inventaire</b>)",
+     "<b>Ramasse-le</b> et <b>grimpe</b> tout de suite",
+     "Valeur <b>x2</b> : revends chez <b>Tyrone</b> ou <b>Yasmani</b>"
+    ],
+    "warn": {
+     "title": "Fais-le vite",
+     "text": "Rockstar peut le corriger à tout moment."
+    }
+   },
+   "pill": "ABONNE-TOI · LE BUTIN EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 1/3",
+   "title": "Remplis ton <g>sac</g>",
+   "points": [
+    {
+     "icon": "cash",
+     "text": "Il faut les <b>3 types</b> de butin dans le <b>même sac</b> : drogue, bijoux, billets marqués."
+    },
+    {
+     "icon": "pin",
+     "text": "Vide un <b>repère de gang</b> ou une planque criminelle de Leonida."
+    },
+    {
+     "icon": "star",
+     "text": "Sème la police avant la suite : les 5 réflexes sont dans le <b>secret n°6</b>, sur mon profil."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 2/3",
+   "title": "Le geste <g>exact</g>",
+   "points": [
+    {
+     "icon": "map",
+     "text": "Va à une <b>échelle</b> : n'importe laquelle, par exemple la tour près de <b>Crosstown</b>."
+    },
+    {
+     "icon": "key",
+     "text": "De profil, ouvre l'<b>inventaire</b>, <b>lâche</b> le sac, puis <b>ramasse-le</b>."
+    },
+    {
+     "icon": "flame",
+     "text": "<b>Grimpe tout de suite</b>, avant la fin de l'animation : la valeur <b>double</b>."
+    }
+   ],
+   "warn": {
+    "title": "Raté ?",
+    "text": "Le timing est serré : recommence, ça peut prendre plusieurs essais."
+   },
+   "next": "COMBIEN ÇA RAPPORTE EN SLIDE 5 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Mission",
+   "step": "Étape 3/3",
+   "title": "Encaisse <g>vite</g>",
+   "k_width": 260,
+   "row_size": 35,
+   "rows": [
+    {
+     "k": "1 montée",
+     "v": "Valeur du sac <b>x2</b>"
+    },
+    {
+     "k": "3 montées",
+     "v": "Valeur du sac <b>x8</b>"
+    },
+    {
+     "k": "Revente",
+     "v": "Chez <b>Tyrone</b> ou <b>Yasmani</b>"
+    },
+    {
+     "k": "Avant",
+     "v": "<b>Sauvegarde manuelle</b> sur un autre emplacement"
+    },
+    {
+     "k": "Plafond",
+     "v": "Pas clair selon les joueurs : <b>revends souvent</b>"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ton plus gros <g>sac</g> ?",
+   "comment": "Ton plus gros sac, c'est combien ? Écris le montant",
+   "share": "Envoie-le à ton pote qui est toujours fauché dans GTA 6",
+   "rdv": "Le secret n°17 demain à 10 h"
+  }
+ ]
+}

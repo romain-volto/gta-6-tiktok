@@ -41,7 +41,7 @@ Types de slides (champ "type") :
 - "rows"  : liste. Champs : tag, title, rows [{k, v}] (ex. code et effet), next (facultatif), row_size (38), row_pad (22), k_width (120), top (540).
 - "cta"   : fin. Champs : title (question qui divise), comment, share, rdv (facultatif : le rendez-vous de la suite,
             ex. « Partie 2 demain à 18 h », affiché sous « Abonne-toi » ; c'est la raison de s'abonner).
-- "meme"  : mème 100 % maison (sans capture). Champs : setup (bulle blanche en haut, ex. « POV : … »), variant :
+- "meme"  : mème 100 % maison (sans capture). Champs : setup (bulle blanche en haut, ex. « POV : … »), setup_top (250 px par défaut ; 340 pour qu'elle reste dans la case du profil), variant :
             "echec" (gros MISSION ÉCHOUÉE + reason), "notifs" (notifs [{app, text}] façon téléphone),
             "stars" (étoiles de recherche : stars 1-5, label, reason), "wheel" (wheel comme dans hook),
             "objectif" (liste d'objectifs de mission : label, objectifs [texte], faits = nb cochés, note en dégradé
@@ -568,7 +568,7 @@ def body(s, base, n, total):
                     f'{icon("pin", 52)}<div style="font:900 38px/1.25 Inter;color:{A}">{s["rdv"]}</div></div>')
         out += '</div></div>'
     elif t == "meme":
-        out += f'<div class="content fitbox" style="top:250px;text-align:center"><span class="bub">{s.get("setup", "")}</span></div>'
+        out += f'<div class="content fitbox" style="top:{s.get("setup_top", 250)}px;text-align:center"><span class="bub">{s.get("setup", "")}</span></div>'
         v = s.get("variant", "echec")
         if v == "echec":
             out += ('<div class="content" style="top:820px;text-align:center">'

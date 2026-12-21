@@ -1,0 +1,30 @@
+{
+ "sujet": "Mème maison du 21/12 à 12 h (hud.py, notifs), relié au Secret n°16 de 10 h (glitch de l'échelle) : la famille qui ne comprend pas ce que tu fais. Choisi à la place du mème Père Noël (moto en rendu gris) car, sur la grille du profil, celui-ci ressemblait trop au mème du van de la veille. Aucune image de banque/ utilisée.",
+ "titre": "GTA 6 mème : ma famille et le glitch de l'échelle",
+ "slides": [
+  {
+   "type": "meme",
+   "variant": "notifs",
+   "setup": "Moi qui monte et descends la même échelle dans GTA&nbsp;6 depuis 2&nbsp;h",
+   "notifs": [
+    {
+     "app": "Maman",
+     "icon": "phone",
+     "text": "Il répare un toit dans son jeu ?"
+    },
+    {
+     "app": "Papa",
+     "icon": "phone",
+     "text": "Laisse-le, il dit qu'il devient riche"
+    },
+    {
+     "app": "GTA 6",
+     "icon": "cash",
+     "text": "Sac de butin : valeur doublée"
+    }
+   ],
+   "setup_top": 340
+  }
+ ],
+ "description": "GTA 6 mème : quand ta famille te voit monter et descendre la même échelle depuis 2 heures. Eux pensent que tu répares un toit, toi tu fais doubler ton sac de butin à chaque montée. Ta mère t'a déjà demandé ce que tu fabriquais ? Le glitch de l'échelle est dans le secret n°16 sorti ce matin à 10 h, et le secret n°17 arrive demain à 10 h : abonne-toi pour ne pas le rater."
+}

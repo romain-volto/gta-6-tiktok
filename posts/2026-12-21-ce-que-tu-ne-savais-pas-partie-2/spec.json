@@ -1,0 +1,156 @@
+{
+ "sujet": "Lundi 21/12 à 20 h, jour de vidéo (vidéos toujours en pause) : carrousel de secours au format 3 (la veille : format 2, te laisse faire ça partie 3). « Ce que tu ne savais pas sur GTA 6 », partie 2 (partie 1 le 7/12, 1 656 vues). Sources lues le 21/12 : grotte Stranger Things de Manifest Canyon : Etalongame (13/12), Journal du Geek (14/12, maj 18/12), Gfinity (17/12), Dexerto.fr (18/12) ; monument aux chevaux de Manifest Canyon (manette qui vibre et bipe, 4 statues à scanner avec WAiNK, code 7304, pièce cachée au lac Tallaloko) : Vice City Times (maj 12/12), ilovevice.city (maj 11/12), gta-6-france.fr (bips, maj 18/12) ; crabe géant du labo de Gullet Marsh (courant à remettre, journal sur l'ordinateur, coffre 0072 et ponton 0212) : ilovevice.city, gta-6-france.fr, progressbar.gg ; bloc façon Mario dans le comté de Lummox (casquettes pour Jason et Lucia) : theloadout (26/11), progressbar.gg, ilovevice.city ; chez Jason au chapitre 1, magazine Body Copy avec Fabien LaRouche (GTA 5) et livre clin d'œil à GTA 4, qui disparaissent à la fin du chapitre 1 : progressbar.gg, ilovevice.city ; jouet d'Arthur Morgan sur un chihuahua au mini-golf : theloadout, ilovevice.city. Écarté : nombre exact de traits au mur (42, une seule source), champignons à 1 800 $, contenu du coffre du monument (67 200 $, une seule source), Undead Nightmare (une seule source d'origine, KeenGamer), Christine (une seule source), piège façon Saw, pentagramme, clones (sujets violents, prudence après la suppression du 14/12). Rien de déjà posté (Ce que tu ne savais pas du 7/12, Te laisse faire ça 1 à 3, 1 mois de GTA 6, Secret n°9). Couverture : carte officielle de Leonida (banque/IMG_4757) recadrée sur Manifest Canyon et Port Gellhorn (déjà utilisée le 3/12 et le 18/12, autres recadrages) : aucune capture de la grotte dans banque/.",
+ "titre": "GTA 6 easter egg : la grotte Stranger Things cachée et 5 secrets que tu ne savais pas",
+ "description": "Ce que tu ne savais pas sur GTA 6, partie 2 : une grotte façon Stranger Things est cachée à Manifest Canyon, au nord-est de Port Gellhorn, avec un vélo abandonné et une lumière bleue sous le sol. Aussi : le monument qui fait biper ta manette (code 7304), le crabe géant de Gullet Marsh, un bloc façon Mario et deux clins d'œil à GTA 4 et GTA 5 chez Jason. Lequel tu avais trouvé ? Le secret n°17 arrive demain à 10 h : abonne-toi pour ne pas le rater.",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "CE QUE TU NE SAVAIS PAS · EASTER EGGS",
+   "badge": "Partie 2",
+   "title_lines": [
+    "Une grotte <g>Stranger</g>",
+    "<g>Things</g> dans GTA 6"
+   ],
+   "title_size": 108,
+   "image": "img/carte-manifest.jpg",
+   "image_top": 540,
+   "image_height": 600,
+   "photo_tag": "Partie 2 · Nord-est de Port Gellhorn",
+   "ring": {
+    "x": 420,
+    "y": 215,
+    "r": 115,
+    "label": "2 secrets ici"
+   },
+   "rewards": [
+    "+ 6 secrets cachés",
+    "+ 1 code : 7304"
+   ],
+   "pill": "LES 6 SECRETS EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Easter eggs",
+   "sub": "Partie 2",
+   "chip": "Tu connaissais ?",
+   "title": "6 secrets <g>cachés</g>",
+   "title_size": 120,
+   "memo": {
+    "points": [
+     "La <b>grotte Stranger Things</b>",
+     "Le <b>monument</b> qui fait biper ta manette",
+     "Le <b>crabe géant</b> de Gullet Marsh",
+     "Un <b>bloc façon Mario</b>",
+     "2 clins d'œil à <b>GTA 4</b> et <b>GTA 5</b>"
+    ],
+    "warn": {
+     "title": "Chez Jason : vite",
+     "text": "Ils disparaissent à la fin du chapitre 1."
+    }
+   },
+   "pill": "ABONNE-TOI · LA GROTTE EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Secret 1",
+   "step": "Manifest Canyon",
+   "title": "La grotte <g>cachée</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Au nord-est de <b>Port Gellhorn</b>, près du <b>tunnel</b> du train : une <b>fente</b> dans la roche."
+    },
+    {
+     "icon": "eye",
+     "text": "Dedans : un <b>vélo</b>, des <b>traits</b> au mur pour compter les jours, une <b>lumière bleue</b> sous le sol."
+    },
+    {
+     "icon": "star",
+     "text": "Prends la carte <b>Chrissie</b> violette, près de la caisse grise."
+    }
+   ],
+   "warn": {
+    "title": "Pas confirmé",
+    "text": "La cachette de Max dans Stranger Things 5, selon les joueurs."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Secret 2",
+   "step": "Manifest Canyon",
+   "title": "Le monument qui <g>bipe</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "Approche du <b>monument aux chevaux</b> : ta manette <b>vibre</b> et fait des <b>bips</b>."
+    },
+    {
+     "icon": "phone",
+     "text": "Scanne les <b>4 statues</b> avec <b>WAiNK</b> : elles donnent le code <b>7304</b>."
+    },
+    {
+     "icon": "lock",
+     "text": "Il ouvre une <b>pièce cachée</b> au bord du lac <b>Tallaloko</b>."
+    }
+   ],
+   "next": "LE CRABE GÉANT EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Secret 3",
+   "step": "Gullet Marsh",
+   "title": "Le crabe <g>géant</g>",
+   "points": [
+    {
+     "icon": "map",
+     "text": "Un <b>labo de recherche</b> abandonné dans le marais de <b>Gullet Marsh</b>."
+    },
+    {
+     "icon": "key",
+     "text": "Remets le <b>courant</b> au boîtier dehors, puis lis le <b>journal</b> sur l'ordinateur."
+    },
+    {
+     "icon": "eye",
+     "text": "Les chercheurs ont créé un <b>crabe géant</b>… et il est toujours là."
+    }
+   ],
+   "warn": {
+    "title": "Le butin",
+    "text": "Un coffre (0072) et un ponton (0212) : codes dans le secret n°2."
+   }
+  },
+  {
+   "type": "rows",
+   "tag": "Secrets 4 à 6",
+   "step": "Clins d'œil",
+   "title": "Les clins <g>d'œil</g>",
+   "k_width": 250,
+   "row_size": 33,
+   "rows": [
+    {
+     "k": "Bloc Mario",
+     "v": "Comté de Lummox, dur à voir de jour : des <b>casquettes</b> pour Jason et Lucia"
+    },
+    {
+     "k": "Chez Jason",
+     "v": "Magazine <b>Body Copy</b> avec Fabien LaRouche, le prof de yoga de <b>GTA 5</b>"
+    },
+    {
+     "k": "Chez Jason",
+     "v": "Un livre qui fait un clin d'œil à <b>GTA 4</b>"
+    },
+    {
+     "k": "Mini-golf",
+     "v": "Un jouet d'<b>Arthur Morgan</b> sur un chihuahua"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Lequel tu avais <g>trouvé</g> ?",
+   "comment": "Ajoute celui que j'ai oublié en commentaire",
+   "share": "Envoie-le à ton pote fan de Stranger Things",
+   "rdv": "Un secret GTA 6 chaque jour à 10 h"
+  }
+ ]
+}
