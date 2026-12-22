@@ -1,0 +1,135 @@
+{
+ "sujet": "Mardi 22/12 à 20 h, format 3 (« Ce que tu ne savais pas ») sous un autre angle que la partie 2 de la veille : Noël dans GTA 6, à 2 jours du réveillon. Sources lues le 22/12 : techloy (21/12), gamertagmythras (18/12), 6cheats (12/12), gamebrief (16/12, cite gta.wiki), jokingjoystick (19/12), gamerheadlines (21/12). Dans au moins 2 sources : aucun événement de Noël ni neige annoncés par Rockstar pour GTA 6 (les 6) ; maison de Noël sur Sunset Drive, rive nord de Key Lento, environ 800 m (un demi-mile) au sud-ouest de la première maison de Jason, juste après la tour Badger R&D (techloy, mythras, 6cheats, gamebrief) ; maison sur pilotis rayée rouge et blanc, Père Noël et rennes sur le toit, sucres d'orge et bonshommes de neige (techloy, mythras, 6cheats) ; guirlandes allumées seulement la nuit (techloy, mythras, 6cheats, gamebrief) ; décorée toute l'année (techloy, mythras, 6cheats) ; bateau Nagasaki Rudolph Tao vert au nez rouge, sur remorque, attelage nécessaire (mythras, 6cheats ; gamebrief cite le Rudolph Tao) ; caniche de Noël à caresser (techloy, mythras, 6cheats, gamebrief) ; effets de neige inutilisés dans les fichiers, les vidéos de neige viennent de jeux modifiés (gamerheadlines, mythras, 6cheats) ; neige de GTA Online (GTA 5) du 17/12 au 6/1 (mythras, jokingjoystick). Écarté : rumeur d'un événement neige le 22/12 pour GTA+ (aucune source Rockstar selon jokingjoystick et gamerheadlines : on n'en parle pas, pour ne pas se tromper si quelque chose sort dans la journée), maison d'Halloween de Capri, pub de Thanksgiving à la radio, monter sur le toit (sources en désaccord), « Happy Holidays » sur le bateau, absence de traceur (une seule source). La neige dans les fichiers était déjà dans « Te laisse faire ça » partie 2 du 18/12 : rappelée en une ligne seulement. Couverture : Jason torse nu (banque/IMG_4638, déjà utilisée pour le mème du 12/12), clin d'œil au Noël sans neige de Leonida (aucune capture de la maison dans banque/). La carte recadrée sur Key Lento (img/key-lento.jpg) n'est pas utilisée : sur la grille, elle tombait juste au-dessus de la carte du 21/12 au soir.",
+ "titre": "GTA 6 Noël : la maison de Noël cachée à Key Lento et la vérité sur la neige",
+ "description": "GTA 6 Noël : une maison de Noël est cachée à Key Lento, sur Sunset Drive, à 800 m de l'ancienne maison de Jason, avec le Père Noël sur le toit, un bateau Rudolph au nez rouge et un caniche de Noël. Elle reste décorée toute l'année. Et la neige ? Rockstar n'a rien annoncé pour GTA 6. Tu veux de la neige à Leonida, oui ou non ? Le secret n°18 arrive demain à 10 h : abonne-toi pour ne pas le rater.",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "CE QUE TU NE SAVAIS PAS · NOËL",
+   "badge": "Spécial Noël",
+   "title_lines": [
+    "Noël est caché",
+    "dans <g>GTA 6</g>"
+   ],
+   "title_size": 112,
+   "image": "img/jason.jpg",
+   "image_top": 540,
+   "image_height": 600,
+   "photo_tag": "Spécial Noël",
+   "ring": {
+    "x": 525,
+    "y": 170,
+    "r": 140,
+    "label": "Pas de neige ?"
+   },
+   "rewards": [
+    "+ Bateau Rudolph",
+    "+ Caniche de Noël"
+   ],
+   "pill": "OÙ LA TROUVER EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Spécial Noël",
+   "sub": "Key Lento",
+   "chip": "Tu connaissais ?",
+   "title": "Noël à <g>Leonida</g>",
+   "title_size": 118,
+   "memo": {
+    "points": [
+     "La <b>maison de Noël</b> de Key Lento, <b>toute l'année</b>",
+     "Le bateau <b>Rudolph</b> au nez rouge",
+     "Le <b>caniche de Noël</b> à caresser",
+     "Et la <b>neige</b> ? La réponse en <b>slide 5</b>"
+    ],
+    "warn": {
+     "title": "Pas d'événement de Noël",
+     "text": "Rockstar n'a rien annoncé pour GTA 6 au 21 décembre."
+    }
+   },
+   "pill": "ABONNE-TOI · LA MAISON EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Spécial Noël",
+   "step": "1/3",
+   "title": "La maison de <g>Noël</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "<b>Sunset Drive</b>, rive nord de <b>Key Lento</b>, juste après la tour <b>Badger R&amp;D</b>."
+    },
+    {
+     "icon": "map",
+     "text": "À environ <b>800 m</b> au sud-ouest de l'ancienne <b>maison de Jason</b>."
+    },
+    {
+     "icon": "star",
+     "text": "Maison sur pilotis rayée rouge et blanc : <b>Père Noël</b> et rennes sur le toit, <b>bonshommes de neige</b> au jardin."
+    }
+   ],
+   "warn": {
+    "title": "Viens la nuit",
+    "text": "Les guirlandes ne s'allument qu'après le coucher du soleil."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Spécial Noël",
+   "step": "2/3",
+   "title": "Rudolph et le <g>caniche</g>",
+   "points": [
+    {
+     "icon": "flame",
+     "text": "Devant la maison : le <b>Nagasaki Rudolph Tao</b>, un bateau vert au <b>nez rouge</b>."
+    },
+    {
+     "icon": "car",
+     "text": "Il est sur une <b>remorque</b> : viens avec un véhicule qui a un <b>attelage</b>."
+    },
+    {
+     "icon": "fox",
+     "text": "Le <b>caniche de Noël</b> traîne autour de la maison : <b>caresse-le</b>."
+    }
+   ],
+   "next": "ET LA NEIGE ? SLIDE 5 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Spécial Noël",
+   "step": "3/3",
+   "title": "Et la <g>neige</g> ?",
+   "k_width": 270,
+   "row_size": 35,
+   "rows": [
+    {
+     "k": "GTA 6",
+     "v": "<b>Aucun événement</b> de Noël annoncé par Rockstar (au 21/12)"
+    },
+    {
+     "k": "Fichiers",
+     "v": "Des effets de neige <b>inutilisés</b>, désactivés dans le jeu"
+    },
+    {
+     "k": "Vidéos",
+     "v": "La neige vue sur TikTok vient de <b>jeux modifiés</b>"
+    },
+    {
+     "k": "GTA Online",
+     "v": "La neige est dans <b>GTA 5 Online</b>, jusqu'au 6 janvier"
+    },
+    {
+     "k": "La maison",
+     "v": "Elle reste décorée <b>même en été</b>"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "De la <g>neige</g> à Leonida ?",
+   "comment": "Tu veux de la neige dans GTA 6 ? Réponds oui ou non",
+   "share": "Envoie-le à ton pote qui passe le réveillon sur GTA 6",
+   "rdv": "Le secret n°18 demain à 10 h"
+  }
+ ]
+}

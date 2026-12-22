@@ -1,0 +1,131 @@
+{
+ "sujet": "Secret GTA 6 n°17 (mardi 22/12 à 10 h, promis par les 3 posts du 21/12) : le mystère de Nancy, la cabane de l'antenne de Manifest Canyon et la Canis Crawler gratuite (code 6156). Découverte relancée le 21/12 (PlayStation LifeStyle et ComingSoon, même article, clip de xGarbett sur X). Guides lus le 22/12 : gta6.house (7/12, rédigé par IA), gta6ledger (vérifié le 4/12, 2 pages), ezg.com (10/12), holdtoreset (29/11, maj 9/12), duuro.net (16/12), PlayStation LifeStyle (21/12). Dans au moins 2 sources : cabane à côté de l'antenne relais en haut de Manifest Canyon (toutes), au sud de Grayson (gta6ledger, holdtoreset, duuro), Kelly County (holdtoreset, duuro, PSL) ; au 1er passage, une voix au haut-parleur demande de partir et la porte reste fermée (gta6.house, ezg, holdtoreset, duuro) ; un appel d'une inconnue qui connaît le passé du personnage (gta6.house, ezg, PSL) ; dormir dans une planque au moins 2 jours de jeu (gta6ledger, ezg, holdtoreset, duuro ; 3 conseillés par duuro, 4 par gta6.house) ; code 6156 sur l'ordinateur (toutes) ; garage au bord de l'eau au nord-est de Grayson, vers Moreau (gta6ledger, ezg, holdtoreset, duuro), garage vert (gta6.house, ezg) ; clavier puis interrupteur pour la grande porte (ezg, duuro) ; Canis Crawler '82 blanche personnalisée (gta6ledger, ezg, holdtoreset, PSL) ; gratuite (ezg, holdtoreset) ; immatriculation 2 350 $ (ezg via Rare Thief, holdtoreset, duuro) ; Jason ou Lucia (gta6.house, holdtoreset, duuro) ; dès le chapitre 1 (holdtoreset, duuro : « selon les joueurs ») ; sans la cabane, le garage serait vide (ezg, duuro). Écarté : ce qui arrive à Nancy dans sa maison (sujet violent, prudence après la suppression du 14/12), espions, vente des données et montants, code 7522, argent de la maison, fusil (une seule source), absence de traceur (une seule source), modèle réel. Couverture : carte officielle de Leonida (banque/IMG_4757) recadrée sur Lummox County, Grayson et Manifest Canyon (aucune capture de l'antenne ni de la Crawler dans banque/ ; Jason, IMG_4638, laissé à la couverture du soir pour que les deux cartes ne se touchent pas sur la grille).",
+ "titre": "GTA 6 secret : le mystère de Nancy et la voiture gratuite du code 6156",
+ "description": "Secret GTA 6 n°17 : le mystère de Nancy à Manifest Canyon. Une inconnue connaît le passé de Jason, et au bout de l'enquête, une Canis Crawler blanche gratuite t'attend dans un garage au nord-est de Grayson, avec le code 6156. Ça marche avec Jason ou Lucia. Tu étais déjà passé devant cette antenne sans rien voir ? Le secret n°18 arrive demain à 10 h : abonne-toi pour ne pas le rater.",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "SECRET N°17 · GTA 6",
+   "badge": "Secret n°17",
+   "title_lines": [
+    "L'antenne qui",
+    "connaît <g>Jason</g>"
+   ],
+   "title_size": 112,
+   "image": "img/carte-grayson.jpg",
+   "image_top": 540,
+   "image_height": 600,
+   "photo_tag": "Secret n°17 · Manifest Canyon",
+   "ring": {
+    "x": 315,
+    "y": 470,
+    "r": 105,
+    "label": "L'antenne"
+   },
+   "rewards": [
+    "+ Voiture gratuite",
+    "+ Code 6156"
+   ],
+   "pill": "LE CODE EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°17",
+   "sub": "Jason ou Lucia",
+   "chip": "À enregistrer",
+   "title": "Le mystère de <g>Nancy</g>",
+   "title_size": 112,
+   "memo": {
+    "points": [
+     "Va à la <b>cabane de l'antenne</b> de <b>Manifest Canyon</b>",
+     "Une voix te dit de partir : <b>repars</b>",
+     "<b>Dors 2 à 3 jours</b> de jeu, reviens : lis l'<b>ordinateur</b>",
+     "Code <b>6156</b> au garage du <b>nord-est de Grayson</b>"
+    ],
+    "warn": {
+     "title": "Ne saute pas la cabane",
+     "text": "Sans l'ordinateur, le garage serait vide (selon les joueurs)."
+    }
+   },
+   "pill": "ABONNE-TOI · LA CABANE EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 1/3",
+   "title": "La cabane de l'<g>antenne</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Monte à l'<b>antenne relais</b> en haut de <b>Manifest Canyon</b>, au sud de <b>Grayson</b>."
+    },
+    {
+     "icon": "phone",
+     "text": "Une voix au haut-parleur te demande de partir. Puis une <b>inconnue</b> t'appelle : elle connaît <b>ton passé</b>."
+    },
+    {
+     "icon": "lock",
+     "text": "La porte reste <b>fermée</b> : pas la peine d'insister, <b>repars</b>."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 2/3",
+   "title": "Reviens <g>plus tard</g>",
+   "points": [
+    {
+     "icon": "moon",
+     "text": "<b>Dors</b> dans une planque : <b>2 jours</b> de jeu minimum, <b>3</b> pour être sûr."
+    },
+    {
+     "icon": "eye",
+     "text": "Retourne à la cabane : la porte est <b>ouverte</b>. Lis l'<b>ordinateur</b>, partie <b>garage</b>."
+    },
+    {
+     "icon": "key",
+     "text": "Note le code : <b>6156</b>."
+    }
+   ],
+   "next": "LA VOITURE EN SLIDE 5 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Mission",
+   "step": "Étape 3/3",
+   "title": "Le garage de <g>Nancy</g>",
+   "k_width": 250,
+   "row_size": 35,
+   "rows": [
+    {
+     "k": "Où",
+     "v": "Garage <b>vert</b> au bord de l'eau, <b>nord-est de Grayson</b>, vers Moreau"
+    },
+    {
+     "k": "Code",
+     "v": "<b>6156</b> sur le clavier, puis l'<b>interrupteur</b> de la grande porte"
+    },
+    {
+     "k": "Voiture",
+     "v": "<b>Canis Crawler '82</b> blanche, la voiture de Nancy"
+    },
+    {
+     "k": "Prix",
+     "v": "<b>Gratuite</b>, immatriculation <b>2 350 $</b>"
+    },
+    {
+     "k": "Qui",
+     "v": "<b>Jason ou Lucia</b>, dès le chapitre 1 selon les joueurs"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tu l'avais <g>trouvée</g> ?",
+   "comment": "Tu étais passé devant cette antenne ? Réponds oui ou non",
+   "share": "Envoie-le à ton pote qui cherche une voiture gratuite dans GTA 6",
+   "rdv": "Le secret n°18 demain à 10 h"
+  }
+ ]
+}

@@ -65,3 +65,6 @@ IMG_4820-rendu-youga-verte.jpeg : posts/2026-12-20-meme-van-bouchons (mème de 1
 IMG_5029.jpeg : réutilisée pour posts/2026-12-20-te-laisse-faire-ca-partie-3 (couverture du soir : écran Jason & Lucia, mots JASON et LUCIA du bord effacés au recadrage ; capture de Romain, pas de crédit)
 IMG_4708.png : réutilisée pour posts/2026-12-21-secret-16-glitch-echelle (couverture du Secret n°16, même recadrage que le 8/12 ; crédit u/No_Tomatillo1695 à faire par Romain)
 IMG_4757-carte-leonida.png : réutilisée pour posts/2026-12-21-ce-que-tu-ne-savais-pas-partie-2 (couverture du soir : carte recadrée sur Manifest Canyon et Port Gellhorn, cercle « 2 secrets ici »)
+IMG_4757-carte-leonida.png : réutilisée pour posts/2026-12-22-secret-17-nancy-crawler (couverture du Secret n°17 : carte recadrée sur Lummox County, Grayson et Manifest Canyon, cercle « L'antenne »)
+IMG_4638.png : réutilisée pour posts/2026-12-22-noel-dans-gta-6 (couverture du soir du 22/12 : Jason torse nu, « Pas de neige ? »)
+IMG_4823-rendu-moto-cross-47.jpeg : posts/2026-12-22-meme-pere-noel-moto (mème de 12 h du 22/12 « Ce que j'avais demandé au Père Noël en 2004 » / « (je l'ai eue en 2026, dans GTA 6) », rendu de Romain, pas de crédit)
