@@ -73,7 +73,10 @@ Règles qui valent pour tous les sujets :
 | Lun. 21/12 | 20 h | Ce que tu ne savais pas sur GTA 6, partie 2 (grotte Stranger Things, monument 7304, crabe géant, bloc Mario, clins d'œil chez Jason) | programmé le 21/12, id Metricool 477950253 |
 | Mar. 22/12 | 10 h | Secret n°17 : le mystère de Nancy et la Canis Crawler (code 6156) | programmé, id Metricool 479849364 |
 | Mar. 22/12 | 20 h | Noël dans GTA 6 : la maison de Noël de Key Lento et la neige | programmé, id Metricool 479849495 |
-| Mer. 23/12 | 10 h | Secret n°18 (promis par les 3 posts du 22/12) | idée, pistes dans historique.md |
+| Mer. 23/12 | 10 h | Secret n°18 : la Vamos de Moses, code 2727 | programmé le 23/12, id Metricool 481792936 |
+| Mer. 23/12 | 12 h | Mème « mon yacht » du réveillon | programmé le 23/12, id Metricool 481792952 |
+| Mer. 23/12 | 20 h | Le 3e héros coupé de GTA 6 (format 4) | programmé le 23/12, id Metricool 481792967 |
+| Jeu. 24/12 | 10 h | Secret n°19 (promis par les 3 posts du 23/12) | idée, pistes dans historique.md |
 
 ## GTA 6 Online (environ un sujet par semaine, dans cet ordre, validé par Romain le 2/12)
 
@@ -104,7 +107,7 @@ Argent :
 
 Voitures secrètes (chacune à recouper dans 2 sources) :
 - ~~La Charger de Dom (DriveShaft Gauntlet), abri derrière une maison en bois à Grayson, Lummox County.~~ : fait le 16/12 (Secret n°12)
-- La Declasse '74 Vamos de Moses : vérifiée le 22/12 (5 guides) : garage de Grayson, code 2727, job de Moses au chapitre 2, revente environ 4 100 $ ; le lien avec Dom n'est pas confirmé. Piste du Secret n°18.
+- ~~La Declasse '74 Vamos de Moses (garage de Grayson, code 2727)~~ : fait le 23/12 (Secret n°18). Suite possible : l'Emperor Sultan offerte par Moses après ses 7 livraisons (une seule source le 23/12, à recouper).
 - ~~Le mystère de Nancy et sa Canis Crawler (antenne de Manifest Canyon, code 6156)~~ : fait le 22/12 (Secret n°17).
 - ~~La Penumbra de Paul Walker, garage de Vespucci Island.~~ : fait le 15/12 (Secret n°11)
 - ~~La Pegassi Infernus '96, niveau 7 du parking du commissariat de Crosstown.~~ : fait le 18/12 (Secret n°14)
@@ -139,7 +142,7 @@ Fin du jeu (aucun spoiler sur les fins) :
 ## Mèmes de 12 h
 
 - Style validé par Romain : Lucia ou Jason en image, une situation de la vraie vie, une chute courte entre parenthèses. Priorité aux mèmes déjà viraux de la banque.
-- Publié le 22/12 à 12 h : posts/2026-12-22-meme-pere-noel-moto (bandeau secret n°17). Prêts et non publiés : posts/2026-12-22-meme-reveillon-inconnu (Noël, avant le 24/12), posts/2026-12-22-meme-sapin-maman (Noël, avant le 24/12), posts/2026-12-19-meme-permis-conduite-auto, posts/2026-12-18-meme-reveillon-infernus (Noël, version Infernus : à poster avant le 24/12), posts/2026-11-28-meme-pnj-quete, posts/2026-12-17-meme-rydeme-premium, posts/2026-12-16-meme-garage-papa, posts/2026-12-16-meme-reveillon (Noël : à poster avant le 24/12), posts/2026-12-15-meme-fast-furious-2001 (même image que la couverture du Secret n°11 : pas le même jour), posts/2026-12-15-meme-garage-plein, posts/2026-12-14-meme-copine-relation (notifs, la copine et Lucia qui font la tête), posts/2026-12-02-meme-chambre-jour-13 (même image que le mème du 13/12 : à ne plus proposer), posts/2026-12-02-meme-arret-maladie-lucia, posts/2026-12-12-meme-salle-de-sport, posts/2026-12-12-meme-ovni-3h, posts/2026-12-13-meme-profil-gentil, posts/2026-12-13-meme-pieton-psycho.
+- Publié le 23/12 à 12 h : posts/2026-12-23-meme-yacht-reveillon (bandeau secret n°18). Rechanges du 23/12 : posts/2026-12-23-meme-reveillon-moses (Noël, à poster le 24/12 au plus tard), posts/2026-12-23-meme-code-grand-pere. Publié le 22/12 à 12 h : posts/2026-12-22-meme-pere-noel-moto (bandeau secret n°17). Prêts et non publiés : posts/2026-12-22-meme-reveillon-inconnu (Noël, avant le 24/12), posts/2026-12-22-meme-sapin-maman (Noël, avant le 24/12), posts/2026-12-19-meme-permis-conduite-auto, posts/2026-12-18-meme-reveillon-infernus (Noël, version Infernus : à poster avant le 24/12), posts/2026-11-28-meme-pnj-quete, posts/2026-12-17-meme-rydeme-premium, posts/2026-12-16-meme-garage-papa, posts/2026-12-16-meme-reveillon (Noël : à poster avant le 24/12), posts/2026-12-15-meme-fast-furious-2001 (même image que la couverture du Secret n°11 : pas le même jour), posts/2026-12-15-meme-garage-plein, posts/2026-12-14-meme-copine-relation (notifs, la copine et Lucia qui font la tête), posts/2026-12-02-meme-chambre-jour-13 (même image que le mème du 13/12 : à ne plus proposer), posts/2026-12-02-meme-arret-maladie-lucia, posts/2026-12-12-meme-salle-de-sport, posts/2026-12-12-meme-ovni-3h, posts/2026-12-13-meme-profil-gentil, posts/2026-12-13-meme-pieton-psycho.
 - Banque utilisable : IMG_4767 (« Types de maux de tête », Race and Chase 7), IMG_4770 (crampes). IMG_4778 seulement si Romain le valide.
 - ~~File d'attente des mèmes du lot du 2/12~~ : les 4 sont programmés (7, 8, 9 et 15/12 à 12 h). Le 10/12 : mème copine / Lucia (IMG_4807). Le 11/12 : mème « Selon ton premier GTA » (décalé du 3/12). Prochains 12 h libres : samedi 12/12 à lundi 14/12.
 - Quand possible, un mème sur GTA 6 Online (l'attente), sans refaire « Moi qui appelle Rockstar » (posté le 2/12).
