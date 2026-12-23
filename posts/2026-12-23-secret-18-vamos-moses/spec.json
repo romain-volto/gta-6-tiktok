@@ -1,0 +1,85 @@
+{
+ "sujet": "Secret GTA 6 n°18 (mercredi 23/12 à 10 h, promis par les 3 posts du 22/12) : la Declasse '74 Vamos rouge du job de Moses, le garage de Grayson et le code 2727. Guides lus le 23/12 : VGC (21/11, maj 23/11), allthings.how (maj 8/12), Vice (21/11), GamesRadar (maj 27/11), GTA Xtreme (25/11), Vulkk (25/11). Dans au moins 2 sources : code 2727 (toutes) ; Vamos '74 rouge (toutes) ; Grayson (allthings, Vice, GamesRadar, GTA Xtreme), sud-ouest du Lummox County (allthings, GamesRadar) ; job de Moses « Steal Vehicles » (VGC, allthings), chapitre 2 (allthings, Vice) ; terrain rempli de vieux panneaux de signalisation (allthings, GamesRadar) ; caravane / maison et garage séparé à porte blanche (allthings, GTA Xtreme) ; code écrit sur des plaques au mur de la maison ou de la caravane (Vice, GTA Xtreme, GamesRadar, allthings, VGC) ; clavier de la petite porte, puis bouton du rideau (allthings, GTA Xtreme) ; Slim Jim (allthings, GTA Xtreme, Vulkk) ou vitre cassée (allthings) ; habitants sur place dont un qui dort (allthings, GTA Xtreme, Vulkk) ; livraison chez Moses, Watkins Auto Parts à Port Gellhorn (allthings, GTA Xtreme) ; environ 4 100 $ (allthings 4 130, GTA Xtreme et Vulkk environ 4 200) et moins si elle est abîmée (GTA Xtreme, Vulkk) ; la voiture part chez Moses (allthings, GTA Xtreme). Écarté (une seule source) : Lucia seule, bonus de 500 $, Emperor Sultan offerte après les 7 livraisons, code noté ou pas dans le menu, code identique pour tous, nombre d'habitants, direction exacte depuis Grayson, prérequis Daily Driver et Slam Dunk ; le lien avec Dom Toretto (titre d'une page Dexerto seulement). Couverture : carte officielle de Leonida (banque/IMG_4757) recadrée sur Grayson et Port Gellhorn (aucune capture de la Vamos dans banque/), titre « 2727 » pour se distinguer de la carte du Secret n°17.",
+ "titre": "GTA 6 code 2727 : le garage de la Vamos de Moses à Grayson, environ 4 100 $",
+ "description": "Secret GTA 6 n°18 : le code 2727 du garage de Grayson. Moses te demande la Declasse '74 Vamos rouge, et le code est écrit sur les plaques accrochées au mur de la maison d'à côté. Livre-la sans une égratignure à Port Gellhorn : environ 4 100 $. Tu avais cherché ce code longtemps ? Le secret n°19 arrive demain à 10 h : abonne-toi pour ne pas le rater.",
+ "hashtags": "#gta6 #gtavi #gaming #gta6secret #gta6astuce #gta6argent #gta6voiture #gta6code #gta6mission #gta6fr #gamingfr",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "SECRET N°18 · GTA 6",
+   "badge": "Secret n°18",
+   "title_lines": ["Le code <g>2727</g>", "est sur le mur"],
+   "title_size": 112,
+   "image": "img/carte-port-gellhorn.jpg",
+   "image_top": 520,
+   "image_height": 692,
+   "photo_tag": "Secret n°18 · Grayson",
+   "ring": {"x": 285, "y": 225, "r": 95, "label": "Le garage"},
+   "rewards": ["+ Environ 4 100 $", "+ Job de Moses"],
+   "pill": "OÙ LE TROUVER EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°18",
+   "sub": "Chapitre 2 · job de Moses",
+   "chip": "À enregistrer",
+   "title": "La Vamos de <g>Moses</g>",
+   "title_size": 112,
+   "memo": {
+    "points": [
+     "Moses veut la <b>Declasse '74 Vamos</b> rouge",
+     "Va à <b>Grayson</b> : caravane, maison et <b>garage</b>",
+     "Le code <b>2727</b> est sur les <b>plaques au mur</b>",
+     "Livre-la à <b>Port Gellhorn</b> : environ <b>4 100 $</b>"
+    ],
+    "warn": {"title": "Pas une égratignure", "text": "Chaque dégât fait baisser ce que Moses te paie."}
+   },
+   "pill": "ABONNE-TOI · LE GARAGE EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 1/3",
+   "title": "Trouve le <g>garage</g>",
+   "points": [
+    {"icon": "map", "text": "Le job est sur la carte de pause : <b>Steal Vehicles for Moses</b>, au <b>chapitre 2</b>."},
+    {"icon": "pin", "text": "Direction <b>Grayson</b>, dans le sud-ouest du <b>Lummox County</b> : un terrain plein de <b>vieux panneaux</b> de signalisation."},
+    {"icon": "eye", "text": "Une <b>caravane</b>, une maison et un <b>garage à part</b>, avec une porte blanche."}
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 2/3",
+   "title": "Le code <g>2727</g>",
+   "points": [
+    {"icon": "eye", "text": "Entre à côté du garage : <b>2727</b> est écrit sur les <b>plaques</b> accrochées au mur."},
+    {"icon": "key", "text": "Tape <b>2727</b> sur le clavier de la <b>petite porte</b>, puis le bouton du <b>rideau</b>."}
+   ],
+   "warn": {"title": "Ne réveille personne", "text": "Des habitants sont sur place, dont un qui dort : passe en discrétion."},
+   "next": "LA LIVRAISON EN SLIDE 5 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Mission",
+   "step": "Étape 3/3",
+   "title": "Livre-la à <g>Moses</g>",
+   "k_width": 250,
+   "row_size": 35,
+   "rows": [
+    {"k": "Voiture", "v": "<b>Declasse '74 Vamos</b> rouge"},
+    {"k": "Entrer", "v": "<b>Slim Jim</b> ou vitre cassée, puis démarre-la"},
+    {"k": "Où", "v": "<b>Watkins Auto Parts</b>, à <b>Port Gellhorn</b>"},
+    {"k": "Gain", "v": "Environ <b>4 100 $</b>, moins si elle est <b>abîmée</b>"},
+    {"k": "Garder", "v": "Non : elle part chez <b>Moses</b>"}
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tu l'avais <g>trouvé</g>, ce code ?",
+   "comment": "Tu l'as cherché combien de temps ? Réponds en minutes",
+   "share": "Envoie-le à ton pote bloqué devant le garage de Grayson",
+   "rdv": "Le secret n°19 demain à 10 h"
+  }
+ ]
+}

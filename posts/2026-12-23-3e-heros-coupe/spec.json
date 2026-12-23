@@ -1,0 +1,121 @@
+{
+ "sujet": "Carrousel de secours du soir (mercredi 23/12, jour de vidéo, vidéos toujours en pause), format 4 (personnage qui fait débat, pas le format 3 de la veille) : le 3e héros coupé de GTA 6. Pages lues le 23/12 : Slant Magazine (interview de Rob Nelson, 2/12), Dexerto.fr (3/12), Leonida Hub (3/12), VGTimes (3/12), GameSpark (7/12), Tom's Guide (13/11). Dans au moins 2 sources : Rob Nelson, codirecteur de Rockstar North (GameSpark, Leonida, VGTimes ; Dexerto : « responsable du développement »), dans l'interview de Slant du 2/12 : l'équipe a d'abord pensé à trois protagonistes aux vies liées mais séparées, puis à un seul, puis au couple, le déclic (Slant, Dexerto, Leonida, VGTimes, GameSpark) ; le 1/12, un utilisateur de GTAForums (HeySlickThatsMe selon Dexerto et VGTimes) a montré des textures « player_three » (Dexerto, Leonida, VGTimes) : deux visages du même homme à deux âges, une barbe, une chemise hawaïenne bleue, un débardeur, un pantalon de costume bleu marine, une chemise blanche (Dexerto, Leonida, VGTimes) ; la chemise reprend le patron de celle de Michael dans GTA 5, signe d'un tout début de projet selon lui (Dexerto, Leonida, VGTimes) ; rien de confirmé par Rockstar pour ces fichiers (Leonida, VGTimes ; Dexerto : identité et rôle inconnus) ; les 3 oiseaux des visuels officiels (1er trailer, vinyle, une de magazine), lus par des joueurs comme un 3e héros, sans réponse de Rockstar (Tom's Guide, Leonida). Écarté (une seule source ou non vérifié) : les 4 personnages envisagés, Tommy Vercetti, Raul Bautista, document interne de 2022, la phrase de Stephen Donkin. Aucun spoiler. Couverture : banque/IMG_5029.jpeg (écran Jason & Lucia de Romain, recadré sans les mots JASON et LUCIA, pas de crédit).",
+ "titre": "GTA 6 : Rockstar a d'abord pensé à 3 héros, et les fichiers player_three",
+ "description": "GTA 6 aurait pu avoir 3 héros : Rob Nelson, codirecteur de Rockstar North, raconte que l'équipe a d'abord pensé à trois protagonistes, puis à un seul, avant le déclic du couple Jason et Lucia. Depuis, un joueur a trouvé des fichiers « player_three », jamais confirmés par Rockstar. Toi, tu aurais voulu un 3e perso ? Le secret n°19 arrive demain à 10 h : abonne-toi pour ne pas le rater.",
+ "hashtags": "#gta6 #gtavi #gaming #gta6news #gta6theorie #gta6jason #gta6lucia #rockstargames #gta6secret #gta6fr #gamingfr",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "GTA 6 · LE HÉROS COUPÉ",
+   "title_lines": [
+    "Rockstar pensait à",
+    "<g>3 héros</g> pour GTA 6"
+   ],
+   "title_size": 100,
+   "image": "img/duo.jpg",
+   "image_top": 520,
+   "image_height": 700,
+   "photo_tag": "Rockstar l'a raconté le 2/12",
+   "ring": {
+    "x": 150,
+    "y": 330,
+    "r": 110,
+    "label": "Le 3e ?"
+   },
+   "rewards": [
+    "+ Les fichiers cachés",
+    "+ La théorie"
+   ],
+   "pill": "CE QU'A DIT ROCKSTAR EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Débat",
+   "sub": "Sans spoiler",
+   "chip": "Ce qu'on sait",
+   "title": "Le héros <g>coupé</g>",
+   "title_size": 118,
+   "memo": {
+    "points": [
+     "Rockstar a d'abord pensé à <b>3 héros</b>",
+     "Puis à <b>un seul</b>, avant le déclic : <b>un couple</b>",
+     "Le 1/12, un joueur trouve des fichiers <b>player_three</b>",
+     "Rockstar n'a <b>rien confirmé</b> pour ces fichiers"
+    ],
+    "warn": {
+     "title": "Pas de 3e perso caché",
+     "text": "Le jeu est sorti avec Jason et Lucia, rien d'autre n'est annoncé."
+    }
+   },
+   "pill": "ABONNE-TOI · L'INTERVIEW EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Rockstar",
+   "step": "1/3",
+   "title": "Ce qu'a dit <g>Rockstar</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "<b>Rob Nelson</b>, codirecteur de <b>Rockstar North</b>, au magazine <b>Slant</b> le 2/12."
+    },
+    {
+     "icon": "star",
+     "text": "Au début : <b>trois protagonistes</b>, aux vies liées mais séparées. Puis l'idée de revenir à <b>un seul</b>."
+    },
+    {
+     "icon": "flame",
+     "text": "Et enfin : « Et si c'était <b>un couple</b> ? ». Le déclic, et une <b>histoire d'amour</b> dans un GTA."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Les fichiers",
+   "step": "2/3",
+   "title": "Le dossier <g>player_three</g>",
+   "points": [
+    {
+     "icon": "phone",
+     "text": "Le <b>1/12</b>, un joueur de <b>GTAForums</b> montre des textures nommées <b>player_three</b>."
+    },
+    {
+     "icon": "eye",
+     "text": "<b>2 visages</b> du même homme à deux âges, une <b>barbe</b>, une <b>chemise hawaïenne bleue</b>, un pantalon de costume."
+    }
+   ],
+   "warn": {
+    "title": "Pas confirmé",
+    "text": "La chemise reprend le patron de celle de Michael (GTA 5) : un tout début de projet, selon lui."
+   },
+   "next": "LA THÉORIE DES JOUEURS EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Selon les joueurs",
+   "step": "3/3",
+   "title": "Les <g>3 oiseaux</g>",
+   "points": [
+    {
+     "icon": "star",
+     "text": "Sur les visuels officiels (<b>1er trailer</b>, vinyle, une de magazine), il y a souvent <b>3 oiseaux</b>."
+    },
+    {
+     "icon": "eye",
+     "text": "Pour certains joueurs, c'est un clin d'œil à un <b>3e héros</b>."
+    },
+    {
+     "icon": "lock",
+     "text": "Pour d'autres, juste le décor de <b>Vice City</b>. Rockstar n'a <b>rien dit</b>."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "2 héros ou <g>3</g> ?",
+   "comment": "Il fallait un 3e héros dans GTA 6 ? Réponds 2 ou 3",
+   "share": "Envoie-le à ton pote qui regrette Michael, Franklin et Trevor",
+   "rdv": "Un secret GTA 6 chaque jour à 10 h"
+  }
+ ]
+}
