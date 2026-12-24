@@ -1,0 +1,136 @@
+{
+ "sujet": "Secret GTA 6 n°19 (jeudi 24/12 à 10 h, promis par les 3 posts du 23/12) : la Sultan offerte par Moses après ses 7 voitures (suite du n°18). Guides lus le 24/12 : vulkk (30/11), showgamer (25/11), tech4gamers (maj 29/11), theclick.gg « Collect Moses Gift » (maj 7/12), theclick.gg « Moses vehicle drop-offs » (maj 7/12), gta6zero (27/11), GTA Xtreme (21/11). Dans au moins 2 sources : 7 voitures au total, la Canis Crawler de Daily Driver comprise (vulkk, showgamer, theclick x2, GTA Xtreme ; gta6zero compte les 6 jobs qui suivent) ; chapitre 2 (toutes) ; jobs « Steal Vehicles for Moses » (theclick, tech4gamers, gta6zero) ; mission de récompense « Collect Moses' Gift » (tech4gamers, theclick) ; Yosemite 1500 sur une dépanneuse, Bastion Street, Port Gellhorn (showgamer, theclick x2, gta6zero) ; Karin Futo aux docks de Draper Island (showgamer, theclick, GTA Xtreme, gta6zero) ; Annis Hellion, Orchard Avenue, Port Gellhorn (showgamer, theclick x2, GTA Xtreme, gta6zero) ; BF Bandito dans Buckskin Swamp, Kelly County (showgamer, theclick, GTA Xtreme, gta6zero ; vulkk : Buckskin Swamp) ; Declasse Vamos à Grayson, code 2727 (showgamer, theclick x2, gta6zero ; secret n°18) ; Western Nightblade orange chez les Final Chapter à Ambrosia (showgamer, theclick x2, GTA Xtreme, gta6zero) ; 18 610 $ pour les 6 jobs (showgamer, theclick, gta6zero) ; bonus si la voiture est en bon état (vulkk, theclick, gta6zero) ; Sultan dans le petit garage à côté de l'atelier de Moses, Watkins Auto Parts à Port Gellhorn (showgamer, tech4gamers, theclick x2, gta6zero ; vulkk : l'autre garage à côté) ; gratuite (showgamer, theclick) ; 1 600 $ pour l'enregistrer (vulkk, showgamer, theclick, GTA Xtreme) ; à garder ou à vendre (showgamer, tech4gamers, theclick, gta6zero) ; Jason ou Lucia (showgamer, tech4gamers, theclick x2, gta6zero). Écarté (une seule source ou désaccord) : montant de chaque voiture (désaccords Yosemite et Nightblade ; la Vamos du n°18 reste à environ 4 100 $ / 4 200 $), version Street Racer, prix de revente 3 800 $, la ranger avant la fin du chapitre 2, voitures avec traceur refusées, stats. Couverture : carte officielle de Leonida (banque/IMG_4757) recadrée de près sur Port Gellhorn et Draper Island, passée en rose et violet pour ne pas ressembler à la carte verte du n°18 sur la grille, aucune capture de la Sultan dans banque/.",
+ "titre": "GTA 6 Sultan gratuite : les 7 voitures de Moses et son cadeau à Port Gellhorn",
+ "description": "Secret GTA 6 n°19 : la Sultan gratuite de Moses. Livre-lui ses 7 voitures volées au chapitre 2, de la Crawler jusqu'à la Vamos du code 2727, et il te laisse une Emperor Sultan dans le petit garage à côté de son atelier de Port Gellhorn. Tu la gardes ou tu la revends ? Le secret n°20 arrive demain à 10 h : abonne-toi pour ne pas le rater.",
+ "hashtags": "#gta6 #gtavi #gaming #gta6secret #gta6astuce #gta6voiture #gta6gratuit #gta6argent #gta6mission #gta6fr #gamingfr",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "SECRET N°19 · GTA 6",
+   "badge": "Secret n°19",
+   "title_lines": [
+    "Moses t'offre",
+    "une <g>Sultan</g>"
+   ],
+   "title_size": 116,
+   "image": "img/carte-port-gellhorn-large.jpg",
+   "image_top": 520,
+   "image_height": 698,
+   "photo_tag": "Secret n°19 · Port Gellhorn",
+   "ring": {
+    "x": 645,
+    "y": 455,
+    "r": 130,
+    "label": "Le cadeau"
+   },
+   "rewards": [
+    "+ Sultan gratuite",
+    "+ 18 610 $"
+   ],
+   "pill": "LES 7 VOITURES EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°19",
+   "sub": "Chapitre 2 · Port Gellhorn",
+   "chip": "À enregistrer",
+   "title": "Le cadeau de <g>Moses</g>",
+   "title_size": 112,
+   "memo": {
+    "points": [
+     "Livre à Moses ses <b>7 voitures</b> au <b>chapitre 2</b>",
+     "La 1re, la <b>Crawler</b>, c'est la mission <b>Daily Driver</b>",
+     "Puis <b>6 jobs</b> Steal Vehicles for Moses, un par un",
+     "Ta <b>Sultan</b> t'attend dans le <b>petit garage</b> à côté"
+    ],
+    "warn": {
+     "title": "Gratuite, mais...",
+     "text": "L'enregistrer comme voiture perso coûte 1 600 $."
+    }
+   },
+   "pill": "ABONNE-TOI · LA LISTE EN SLIDE 3 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Mission",
+   "step": "Voitures 1/2",
+   "title": "Les <g>6 jobs</g>",
+   "k_width": 300,
+   "row_size": 35,
+   "rows": [
+    {
+     "k": "Yosemite 1500",
+     "v": "Sur une <b>dépanneuse</b>, Bastion Street, <b>Port Gellhorn</b>"
+    },
+    {
+     "k": "Karin Futo",
+     "v": "Aux <b>docks</b> de <b>Draper Island</b>"
+    },
+    {
+     "k": "Annis Hellion",
+     "v": "Orchard Avenue, <b>Port Gellhorn</b>"
+    }
+   ],
+   "next": "LES 3 DERNIÈRES EN SLIDE 4 →"
+  },
+  {
+   "type": "rows",
+   "tag": "Mission",
+   "step": "Voitures 2/2",
+   "title": "Les 3 <g>dernières</g>",
+   "k_width": 300,
+   "row_size": 35,
+   "rows": [
+    {
+     "k": "BF Bandito",
+     "v": "<b>Buckskin Swamp</b>, Kelly County"
+    },
+    {
+     "k": "Vamos '74",
+     "v": "<b>Grayson</b>, code <b>2727</b> : le secret n°18"
+    },
+    {
+     "k": "Nightblade",
+     "v": "Moto <b>orange</b>, chez les <b>Final Chapter</b> à Ambrosia"
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "tag": "Récompense",
+   "step": "Collect Moses' Gift",
+   "title": "Ce que tu <g>gagnes</g>",
+   "k_width": 250,
+   "row_size": 35,
+   "rows": [
+    {
+     "k": "Argent",
+     "v": "<b>18 610 $</b> pour les 6 jobs, selon les guides"
+    },
+    {
+     "k": "Bonus",
+     "v": "Un peu plus si la voiture arrive <b>intacte</b>"
+    },
+    {
+     "k": "Sultan",
+     "v": "<b>Emperor Sultan</b>, gratuite, chez <b>Watkins Auto Parts</b>"
+    },
+    {
+     "k": "Garder",
+     "v": "<b>1 600 $</b> d'enregistrement, ou tu la <b>vends</b>"
+    },
+    {
+     "k": "Qui",
+     "v": "<b>Jason</b> ou <b>Lucia</b>, au choix"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tu la <g>gardes</g> ou tu la vends ?",
+   "comment": "Garder ou vendre la Sultan ? Réponds G ou V",
+   "share": "Envoie-le à ton pote qui livre encore des voitures à Moses",
+   "rdv": "Le secret n°20 demain à 10 h"
+  }
+ ]
+}

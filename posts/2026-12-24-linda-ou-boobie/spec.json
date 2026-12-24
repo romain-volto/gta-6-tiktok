@@ -1,0 +1,121 @@
+{
+ "sujet": "Format 4 du jeudi 24/12 à 20 h (personnage qui fait débat ; autre angle que le 3e héros coupé du 23/12 et que la théorie de Boobie Ike du 17/12) : Linda du Starlet Motel, plus détestée que Boobie Ike ? Pages lues le 24/12 : Notebookcheck (17/12, et sa version française notebookcheck.biz), gsmgotech (17/12), gta6bible (fiche de Linda). Dans au moins 2 sources : Linda travaille au Starlet Motel (Notebookcheck, gsmgotech, gta6bible) où Jason et Lucia logent au chapitre 2 (Notebookcheck, gsmgotech, gta6bible) ; elle leur réclame le loyer encore et encore, d'un ton sec, presque méprisant (Notebookcheck : « rude, almost condescending », gsmgotech : « dismissive attitude and repeated demands for rent ») ; selon des joueurs, elle les balance à des gangsters qui débarquent ensuite au motel (Notebookcheck, gsmgotech) ; les joueurs sont partagés, rien de confirmé (gsmgotech, Notebookcheck : le commentaire le plus aimé la défend, certains pensent qu'on l'a forcée) ; débat sur Reddit r/GTA6 (Notebookcheck, gsmgotech) ; Boobie Ike, l'autre candidat (Notebookcheck, gsmgotech), reproches : envahissant, manque de respect envers Lucia (Notebookcheck, gsmgotech). Écarté : le joueur qui a tout payé d'avance (un seul article), la note de 900 $ et le collier en caution (gta6bible seul), la doubleuse, le lieu exact du motel (Port Gellhorn ou Kelly County selon les sources), ce que Boobie exige (drogue, rien de sexuel). Spoilers légers du chapitre 2, rien sur la fin. Couverture : banque/IMG_4700.png, moitié GTA 6 (Lucia au bord d'une piscine, image du trailer, comparaison de u/No_Tomatillo1695 : crédit à faire par Romain), recadrée sans l'étiquette GTA 6.",
+ "titre": "GTA 6 personnage le plus détesté : Linda du Starlet Motel ou Boobie Ike ?",
+ "description": "GTA 6 personnage le plus détesté : sur Reddit, des joueurs trouvent Linda, du Starlet Motel, encore pire que Boobie Ike. Son ton avec Jason et Lucia, le loyer réclamé sans arrêt, et des gangsters qui débarquent au motel juste après. Trahison ou pas, les joueurs sont partagés. Et toi, c'est Linda ou Boobie ? Le secret n°20 arrive demain à 10 h : abonne-toi pour ne pas le rater.",
+ "hashtags": "#gta6 #gtavi #gaming #gta6lucia #gta6jason #gta6theorie #gta6debat #gta6histoire #gta6personnage #gta6fr #gamingfr",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "GTA 6 · LE PIRE PERSO",
+   "title_lines": [
+    "Linda du motel,",
+    "pire que <g>Boobie</g> ?"
+   ],
+   "title_size": 104,
+   "image": "img/lucia-piscine.jpg",
+   "image_top": 520,
+   "image_height": 630,
+   "photo_tag": "Selon les joueurs · chapitre 2",
+   "ring": {
+    "x": 530,
+    "y": 340,
+    "r": 150,
+    "label": "Lucia, sa cliente"
+   },
+   "rewards": [
+    "+ Le débat Reddit",
+    "+ Linda ou Boobie"
+   ],
+   "pill": "QUI EST LINDA EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Débat",
+   "sub": "Spoilers légers · chapitre 2",
+   "chip": "Ce qu'on sait",
+   "title": "Le cas <g>Linda</g>",
+   "title_size": 124,
+   "memo": {
+    "points": [
+     "<b>Linda</b> est au <b>Starlet Motel</b>, où Jason et Lucia logent au <b>chapitre 2</b>",
+     "Elle leur réclame le <b>loyer</b>, encore et encore, de haut",
+     "Selon des joueurs, elle les <b>balance</b> à des gangsters",
+     "Sur Reddit, certains la trouvent <b>pire que Boobie Ike</b>"
+    ],
+    "warn": {
+     "title": "Rien de confirmé",
+     "text": "Trahison voulue ou pas : les joueurs sont partagés."
+    }
+   },
+   "pill": "ABONNE-TOI · LE PROCÈS EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Le procès",
+   "step": "1/3",
+   "title": "Contre <g>Linda</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "Le ton : <b>sec, presque méprisant</b>, à chaque rappel du loyer."
+    },
+    {
+     "icon": "cash",
+     "text": "Le loyer, toujours le loyer : elle ne <b>lâche rien</b> à Jason et Lucia."
+    },
+    {
+     "icon": "flame",
+     "text": "Des <b>gangsters</b> débarquent au motel, et pour beaucoup de joueurs, c'est <b>elle</b> qui les a prévenus."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Le procès",
+   "step": "2/3",
+   "title": "Pour <g>Linda</g>",
+   "points": [
+    {
+     "icon": "key",
+     "text": "Pour d'autres, elle fait juste son <b>boulot</b> : un motel, ça se <b>paie</b>."
+    },
+    {
+     "icon": "lock",
+     "text": "Certains pensent que les gangsters l'ont <b>forcée</b> à parler."
+    }
+   ],
+   "warn": {
+    "title": "Le jeu ne tranche pas",
+    "text": "Rien ne dit clairement qu'elle les a trahis."
+   },
+   "next": "ET BOOBIE ? EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "L'autre candidat",
+   "step": "3/3",
+   "title": "Et <g>Boobie</g> ?",
+   "points": [
+    {
+     "icon": "star",
+     "text": "<b>Boobie Ike</b> reste le choix n°1 de beaucoup de joueurs."
+    },
+    {
+     "icon": "eye",
+     "text": "On lui reproche d'être <b>envahissant</b> et de <b>manquer de respect</b> à Lucia."
+    },
+    {
+     "icon": "phone",
+     "text": "Sa théorie de l'<b>histoire coupée</b> est déjà sur mon profil."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Linda ou <g>Boobie</g> ?",
+   "comment": "Le pire perso de GTA 6 ? Réponds Linda ou Boobie",
+   "share": "Envoie-le à ton pote qui a toujours payé son loyer à l'heure",
+   "rdv": "Le secret n°20 demain à 10 h"
+  }
+ ]
+}
