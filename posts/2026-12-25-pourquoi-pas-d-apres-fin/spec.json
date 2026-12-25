@@ -1,0 +1,133 @@
+{
+ "sujet": "Carrousel de secours du vendredi 25/12 à 20 h (jour de vidéo, vidéos toujours en pause ; veille : format 4, donc format 8 avis des joueurs) : pourquoi GTA 6 n'a pas d'après-fin, l'explication de Rob Nelson (codirecteur de Rockstar North) à VGC. Pages lues le 25/12 : VGC (22/12, interview spoiler partie 2), Beebom (23/12), GamerFuzion (22/12), AllThingsHow (maj 22/12), Express Tribune (23/12). Dans au moins 2 sources : après le générique, retour juste avant la finale, monde toujours ouvert, activités, finale à rejouer, autres fins (VGC, GamerFuzion, Beebom, Tribune) ; GTA 4 : « I felt quite empty », « It felt like this purgatory » (VGC, Tribune, GamerFuzion) ; plusieurs fins = trop d'états du jeu à gérer (VGC, Beebom, GamerFuzion, Tribune, AllThingsHow) ; « Why would they still be criminals? … we needed an ending » (VGC, Tribune) ; aucun DLC d'histoire annoncé (Tribune, AllThingsHow, GamerFuzion). Conseil de sauvegarde manuelle avant la finale (Beebom, déjà donné sur le compte). AUCUN spoiler des fins (VGC, Beebom et Tribune les détaillent : rien repris, ni la planque de fin, ni le reste). Écarté : « producteur » (AllThingsHow seul), « triste » et « endless summer » (une seule source), 100 % de complétion, relation figée (Beebom seul). Couverture : moitié GTA 6 de banque/IMG_4710 (rue de Vice City, comparaison de u/No_Tomatillo1695, sans l'étiquette GTA 6 ni l'interface Reddit ; crédit à faire par Romain).",
+ "titre": "GTA 6 fin sans spoiler : pourquoi pas d'après-fin, Rockstar explique",
+ "description": "GTA 6 fin sans spoiler : pourquoi le jeu te renvoie juste avant la finale après le générique. Rob Nelson, codirecteur de Rockstar North, l'a expliqué à VGC : GTA 4 lui avait laissé un vide, plusieurs fins impossibles à faire tenir dans un seul monde, et une histoire qui devait vraiment finir. Aucune fin révélée ici. Et toi, tu aurais voulu continuer après la fin ? Le secret n°21 arrive demain à 10 h : abonne-toi pour ne pas le rater.",
+ "hashtags": "#gta6 #gtavi #gaming #gta6fin #gta6rockstar #gta6avis #gta6histoire #gta6jason #gta6lucia #rockstargames #gta6fr #gamingfr",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "ROCKSTAR EXPLIQUE",
+   "title_lines": [
+    "Pas d'après-fin",
+    "dans <g>GTA 6</g> ?"
+   ],
+   "title_size": 108,
+   "image": "img/rue-vice-city.jpg",
+   "image_top": 520,
+   "image_height": 700,
+   "photo_tag": "Sans spoiler · Rockstar North",
+   "ring": {
+    "x": 730,
+    "y": 600,
+    "r": 115,
+    "label": "Ta partie"
+   },
+   "rewards": [
+    "+ Les 3 raisons",
+    "+ Zéro spoiler"
+   ],
+   "pill": "LES 3 RAISONS EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Avis",
+   "sub": "Sans spoiler sur les fins",
+   "chip": "Ce qu'il a dit",
+   "title": "Les 3 <g>raisons</g>",
+   "title_size": 124,
+   "memo": {
+    "points": [
+     "Après le générique, retour <b>juste avant la finale</b>",
+     "Raison 1 : après <b>GTA 4</b>, il s'était senti <b>« vide »</b>",
+     "Raison 2 : trop de <b>fins</b> pour un seul monde",
+     "Raison 3 : leur histoire devait <b>vraiment finir</b>"
+    ],
+    "warn": {
+     "title": "Aucun spoiler",
+     "text": "Rien sur les fins elles-mêmes, promis."
+    }
+   },
+   "pill": "ABONNE-TOI · SES MOTS EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Rockstar",
+   "step": "1/4",
+   "title": "Qui <g>parle</g> ?",
+   "points": [
+    {
+     "icon": "star",
+     "text": "<b>Rob Nelson</b>, codirecteur de <b>Rockstar North</b>, le studio de GTA 6."
+    },
+    {
+     "icon": "phone",
+     "text": "Il l'a expliqué au site <b>VGC</b>, dans une interview publiée le <b>22 décembre</b>."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Raison 1",
+   "step": "2/4",
+   "title": "La faute à <g>GTA 4</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "Quand il a fini GTA 4, il est revenu dans le monde avec les mêmes persos et s'est senti <b>« assez vide »</b>."
+    },
+    {
+     "icon": "lock",
+     "text": "Il parle même d'un <b>« purgatoire »</b>."
+    }
+   ],
+   "next": "LES 2 AUTRES EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Raisons 2 et 3",
+   "step": "3/4",
+   "title": "Il fallait une <g>fin</g>",
+   "points": [
+    {
+     "icon": "map",
+     "text": "Plusieurs fins possibles : un monde après la fin aurait demandé <b>trop de versions</b> du jeu."
+    },
+    {
+     "icon": "flame",
+     "text": "Et pour lui, Jason et Lucia n'avaient plus de raison d'être <b>encore des criminels</b> : « il nous fallait une fin »."
+    }
+   ],
+   "warn": {
+    "title": "Pas de suite annoncée",
+    "text": "Aucun DLC d'histoire annoncé par Rockstar."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Après le générique",
+   "step": "4/4",
+   "title": "Ce qui te <g>reste</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Le monde reste <b>ouvert</b> : activités et objets à finir."
+    },
+    {
+     "icon": "trophy",
+     "text": "Tu peux <b>rejouer la finale</b> et essayer une <b>autre fin</b>."
+    },
+    {
+     "icon": "key",
+     "text": "Conseil : une <b>sauvegarde manuelle</b> avant la finale."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tu voulais <g>continuer</g> ?",
+   "comment": "Tu aurais voulu continuer après la fin ? Réponds oui ou non",
+   "share": "Envoie-le à ton pote qui tourne en rond depuis le générique",
+   "rdv": "Un secret GTA 6 chaque jour à 10 h"
+  }
+ ]
+}

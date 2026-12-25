@@ -1,0 +1,31 @@
+{
+ "sujet": "Mème maison de rechange du 25/12 (hud.py, notifs), relié au Secret n°20 (Dubsta de Noël). Aucune image de banque/ utilisée.",
+ "titre": "GTA 6 mème : le matin de Noël et le Dubsta de Willie",
+ "description": "GTA 6 mème de Noël : le 25 décembre à 7 h, les cadeaux attendent sous le sapin, et toi tu es déjà chez One-Eyed Willie's. Tu ouvres tes cadeaux ou tu joues d'abord ? Le Dubsta de Noël caché est dans le secret n°20 de ce matin, et le secret n°21 arrive demain à 10 h : abonne-toi pour ne pas le rater.",
+ "hashtags": "#gta6 #gtavi #gaming #gta6meme #memegta6 #gta6drole #noel #joyeuxnoel #gta6noel #gta6fr #gamingfr",
+ "slides": [
+  {
+   "type": "meme",
+   "variant": "notifs",
+   "setup": "Le 25 décembre à 7&nbsp;h, moi déjà sur GTA&nbsp;6",
+   "setup_top": 340,
+   "notifs": [
+    {
+     "app": "Maman",
+     "icon": "phone",
+     "text": "Tu descends ouvrir tes cadeaux ?"
+    },
+    {
+     "app": "Papa",
+     "icon": "phone",
+     "text": "Il a dit « 5 minutes » il y a 2 heures"
+    },
+    {
+     "app": "One-Eyed Willie's",
+     "icon": "car",
+     "text": "Ton Dubsta de Noël est prêt : 995 $"
+    }
+   ]
+  }
+ ]
+}

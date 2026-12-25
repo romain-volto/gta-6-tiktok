@@ -1,0 +1,127 @@
+{
+ "sujet": "Secret GTA 6 n°20 (vendredi 25/12 à 10 h, jour de Noël, promis par les 3 posts du 24/12) : le Dubsta de Noël et le poisson bonbon du lac Leonida. Pages lues le 25/12 : Power Up Gaming (22/12), GamesRadar (24/12), gta6.house guide Noël (24/12) et fiche Mystery Paint Job (13/12), Patchcrazy (12/12), Dexerto (liste des peintures mystère), Magic Game World (11/12). Dans au moins 2 sources : la Benefactor Dubsta a une peinture de Noël via la peinture mystère de One-Eyed Willie's (Power Up, GamesRadar, gta6.house) ; 995 $ (Power Up, gta6.house fiche, Magic, Dexerto) ; boutique en North Leonard County, au nord du lac Leonida, vers Millport (gta6.house fiche, Magic, Dexerto) ; édition Ultimate seulement (Power Up, Magic, Dexerto, gta6.house « reported ») ; voiture enregistrée comme véhicule perso (Power Up, Patchcrazy, gta6.house fiche) ; Dubsta dans une villa de Starfish Island, cloneur de clés (Power Up, Patchcrazy) ; chaque modèle a son dessin (GamesRadar, Magic, gta6.house fiche) ; leurre Candy Cane Lure dans le garage de la maison anti-sucre au sud-ouest d'Ambrosia, Candy Fish au lac Leonida en bateau, canne à pêche, choix du leurre gauche / droite, un des poissons les plus rares (GamesRadar, gta6.house). Écarté (une seule source ou désaccord) : couleurs exactes du dessin (rouge et blanc avec Père Noël selon Power Up, rouge et vert houx selon GamesRadar et gta6.house), dessin fixe ou au hasard (désaccord : d'où le conseil de sauvegarde), coût d'enregistrement 20 000 $, alerte police du cloneur, prix réduit 895 $, chapitre d'ouverture de la boutique, tenue rouge et cheveux rouges, événement de Noël du 25/12 (rumeur, rien de Rockstar). Couverture : carte officielle de Leonida (banque/IMG_4757) recadrée sur le lac Leonida, mer passée en rouge Noël pour ne pas ressembler aux cartes des n°18 et 19 ; aucune capture de la Dubsta dans banque/.",
+ "titre": "GTA 6 Noël : le Dubsta de Noël caché chez One-Eyed Willie's pour 995 $",
+ "description": "Secret GTA 6 n°20 : le Dubsta de Noël. Dans GTA 6, la peinture mystère de One-Eyed Willie's, au nord du lac Leonida, transforme la Benefactor Dubsta en 4x4 de Noël pour 995 $. Selon les guides, la boutique est réservée à l'édition Ultimate. Bonus pour tout le monde : le poisson bonbon du lac Leonida. Tu as l'édition Ultimate ou pas ? Le secret n°21 arrive demain à 10 h : abonne-toi pour ne pas le rater.",
+ "hashtags": "#gta6 #gtavi #gaming #gta6secret #gta6astuce #gta6noel #gta6voiture #gta6easteregg #gta6dubsta #noel #gta6fr #gamingfr",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "SECRET N°20 · GTA 6",
+   "badge": "Secret n°20",
+   "title_lines": [
+    "Le 4x4 de <g>Noël</g>",
+    "caché de GTA 6"
+   ],
+   "title_size": 112,
+   "image": "img/carte-lac-leonida-noel.jpg",
+   "image_top": 520,
+   "image_height": 700,
+   "photo_tag": "Secret n°20 · Lac Leonida",
+   "ring": {
+    "x": 495,
+    "y": 415,
+    "r": 125,
+    "label": "2 secrets de Noël"
+   },
+   "rewards": [
+    "+ Dubsta de Noël",
+    "+ Poisson bonbon"
+   ],
+   "pill": "995 $ · COMMENT L'AVOIR EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Secret n°20",
+   "sub": "Spécial Noël · Lac Leonida",
+   "chip": "À enregistrer",
+   "title": "Le Dubsta de <g>Noël</g>",
+   "title_size": 112,
+   "memo": {
+    "points": [
+     "Prends une <b>Benefactor Dubsta</b>, le G-Wagon du jeu",
+     "<b>Enregistre-la</b> comme voiture perso",
+     "Va chez <b>One-Eyed Willie's</b>, au nord du <b>lac Leonida</b>",
+     "<b>Peinture mystère</b> à <b>995 $</b> : déco de Noël"
+    ],
+    "warn": {
+     "title": "Édition Ultimate",
+     "text": "Selon les guides, Willie n'ouvre qu'avec l'édition Ultimate."
+    }
+   },
+   "pill": "ABONNE-TOI · LA DUBSTA EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 1/3",
+   "title": "Trouve la <g>Dubsta</g>",
+   "points": [
+    {
+     "icon": "car",
+     "text": "Selon 2 guides, une Dubsta est garée dans une <b>villa de Starfish Island</b>."
+    },
+    {
+     "icon": "key",
+     "text": "Ouvre-la avec le <b>cloneur de clés</b>."
+    },
+    {
+     "icon": "pin",
+     "text": "<b>Enregistre-la</b> comme voiture perso : sinon, pas de peinture mystère."
+    }
+   ],
+   "next": "LA BOUTIQUE EN SLIDE 4 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Mission",
+   "step": "Étape 2/3",
+   "title": "Chez <g>Willie</g>",
+   "points": [
+    {
+     "icon": "map",
+     "text": "<b>One-Eyed Willie's</b> : North Leonard County, juste au <b>nord du lac Leonida</b>, vers <b>Millport</b>."
+    },
+    {
+     "icon": "cash",
+     "text": "Menu <b>Willie's Creations</b>, <b>peinture mystère</b> : <b>995 $</b>."
+    },
+    {
+     "icon": "star",
+     "text": "Chaque modèle a <b>son propre dessin</b> : sur la Dubsta, c'est Noël."
+    }
+   ],
+   "warn": {
+    "title": "Sauvegarde avant",
+    "text": "Dessin fixe ou au hasard ? Les guides ne sont pas d'accord."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Bonus",
+   "step": "Étape 3/3",
+   "title": "Le poisson <g>bonbon</g>",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Garage de la <b>maison anti-sucre</b>, au sud-ouest d'<b>Ambrosia</b> : prends le leurre <b>Candy Cane</b>."
+    },
+    {
+     "icon": "map",
+     "text": "En <b>bateau</b> sur le <b>lac Leonida</b>, canne à pêche, choisis le leurre avec <b>gauche / droite</b>."
+    },
+    {
+     "icon": "trophy",
+     "text": "Tu remontes le <b>Candy Fish</b>, un des poissons <b>les plus rares</b> de Leonida."
+    }
+   ],
+   "next": "TA RÉPONSE EN SLIDE 6 →"
+  },
+  {
+   "type": "cta",
+   "title": "Tu as l'édition <g>Ultimate</g> ?",
+   "comment": "Édition Ultimate ou pas ? Réponds oui ou non",
+   "share": "Envoie-le à ton pote qui a eu GTA 6 à Noël",
+   "rdv": "Le secret n°21 demain à 10 h"
+  }
+ ]
+}
