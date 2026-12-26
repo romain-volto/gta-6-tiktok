@@ -1,0 +1,82 @@
+{
+ "sujet": "Samedi 26/12 à 20 h, format 2 (découverte inattendue, semaine type ; pas de photos du vrai Miami pour le format 6 ; veille : format 8) : GTA 6 te laisse faire ça ? Partie 4. Pages lues le 26/12 : (1) semer 5 étoiles sous l'eau : PlayStation LifeStyle / ComingSoon du 15/12 et VGTimes du 16/12 (vidéo d'un joueur sur X, Themalickwrld) : voiture dans l'eau, en sortir, nager sous l'eau le long d'un canal en remontant pour respirer, ressortir loin, changer de tenue ; marche jusqu'à 5 étoiles, pas à 6 ; requins et souffle limité. (2) arracher un distributeur : Everything Edinburgh (22/11) et AllThingsHow (18/12) : accessoire de remorquage (treuil / crochet) dans la rubrique Carrosserie du garage, reculer jusqu'à ce qu'il s'accroche, accélérer pour l'arracher, le traîner jusqu'à ce qu'il s'ouvre ; liste d'autres guides (Insider Gaming, Gfinity, xboxplay). (3) le message caché CONSUME : GameRant (23/12), VGTimes (23/12), CriticalHits (23/12) : 7 enseignes près de Panos Plaza à Vice City, la nuit, une lettre qui clignote sur chacune, C O N S U M E ; clin d'œil possible au film Invasion Los Angeles (They Live, 1988), non confirmé. Écartés : tir à une main (GameRant et GTA BOOM se contredisent sur la touche), prix du treuil, nombre d'étoiles et somme du distributeur, nombre de distributeurs (une seule source), maillot n°7 et lunettes. Couverture : banque/IMG_4709, moitié GTA 6 (bateaux à Vice City, comparaison de u/No_Tomatillo1695, étiquette GTA 6 retirée ; crédit à faire par Romain).",
+ "titre": "GTA 6 te laisse faire ça ? Sème 5 étoiles en plongeant et arrache un distributeur",
+ "description": "GTA 6 te laisse faire ça ? Partie 4. Selon les joueurs, tu peux semer 5 étoiles en plongeant dans un canal de Vice City, arracher un distributeur avec ton pick-up et lire un message caché dans les néons de Panos Plaza, la nuit. Tu as déjà testé lequel ? Le récap des secrets de la semaine arrive demain à 10 h : abonne-toi pour ne pas le rater.",
+ "hashtags": "#gta6 #gtavi #gaming #gta6secret #gta6astuce #gta6easteregg #gta6police #gta6vicecity #gta6drole #gta6fr #gamingfr",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "GTA 6 TE LAISSE FAIRE ÇA ?",
+   "badge": "Partie 4",
+   "title_lines": ["Sème 5 étoiles", "en <g>plongeant</g>"],
+   "title_size": 112,
+   "image": "img/eau-vice-city.jpg",
+   "image_top": 520,
+   "image_height": 700,
+   "photo_tag": "Selon les joueurs · Vice City",
+   "ring": {"x": 330, "y": 300, "r": 150, "label": "Plonge ici"},
+   "rewards": ["+ Distributeur arraché", "+ Message caché"],
+   "pill": "LES 3 EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Partie 4",
+   "sub": "Te laisse faire ça ?",
+   "chip": "À tester ce soir",
+   "title": "Te laisse faire <g>ça</g> ?",
+   "title_size": 120,
+   "memo": {
+    "points": [
+     "<b>Plonge</b> dans un canal pour semer <b>5 étoiles</b>",
+     "<b>Arrache un distributeur</b> avec ton pick-up",
+     "Lis le <b>message caché</b> des néons de Vice City, <b>la nuit</b>"
+    ],
+    "warn": {"title": "Selon les joueurs", "text": "Rockstar n'a rien expliqué : tout vient des joueurs."}
+   },
+   "pill": "ABONNE-TOI · LA PLONGÉE EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Découverte",
+   "step": "1/3",
+   "title": "Plonge, <g>sème</g>",
+   "points": [
+    {"icon": "car", "text": "Fonce dans l'eau avec ta voiture et <b>sors-en</b>."},
+    {"icon": "eye", "text": "Nage <b>sous l'eau</b> le long d'un canal, remonte juste pour respirer."},
+    {"icon": "star", "text": "Ressors loin et <b>change de tenue</b> : la police perd ta trace."}
+   ],
+   "warn": {"title": "Pas à 6 étoiles", "text": "Ça marche jusqu'à 5 étoiles. Et gare aux requins."}
+  },
+  {
+   "type": "steps",
+   "tag": "Découverte",
+   "step": "2/3",
+   "title": "Arrache le <g>distributeur</g>",
+   "points": [
+    {"icon": "car", "text": "Au garage, rubrique <b>Carrosserie</b> : pose un <b>treuil</b> de remorquage sur ton pick-up."},
+    {"icon": "pin", "text": "Recule doucement vers un distributeur <b>dehors</b> : le crochet <b>s'accroche</b>."},
+    {"icon": "cash", "text": "Accélère à fond : il s'arrache. <b>Traîne-le</b> jusqu'à ce qu'il s'ouvre."}
+   ],
+   "next": "LE MESSAGE CACHÉ EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Découverte",
+   "step": "3/3",
+   "title": "Le message <g>caché</g>",
+   "points": [
+    {"icon": "moon", "text": "Va à <b>Panos Plaza</b>, à Vice City, <b>la nuit</b>."},
+    {"icon": "eye", "text": "Sur <b>7 enseignes</b> au néon, une seule lettre clignote."},
+    {"icon": "star", "text": "Mises bout à bout : <b>CONSUME</b>, « consomme »."}
+   ],
+   "warn": {"title": "Clin d'œil ?", "text": "Peut-être au film Invasion Los Angeles (1988). Pas confirmé."}
+  },
+  {
+   "type": "cta",
+   "title": "Tu testes <g>lequel</g> ?",
+   "comment": "Plongée, distributeur ou néons ? Réponds 1, 2 ou 3",
+   "share": "Envoie-le à ton pote qui a toujours 5 étoiles",
+   "rdv": "Le récap des secrets demain à 10 h"
+  }
+ ]
+}
