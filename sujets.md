@@ -82,7 +82,10 @@ Règles qui valent pour tous les sujets :
 | Ven. 25/12 | 10 h | Secret n°20 : le Dubsta de Noël (peinture mystère de One-Eyed Willie's, 995 $) et le poisson bonbon | programmé le 25/12, id Metricool 485187788 |
 | Ven. 25/12 | 12 h | Mème « ma mamie et ma moto de Noël » | programmé le 25/12, id Metricool 485187996 |
 | Ven. 25/12 | 20 h | Pas d'après-fin dans GTA 6 : Rockstar explique, sans spoiler (format 8) | programmé le 25/12, id Metricool 485188015 |
-| Sam. 26/12 | 10 h | Secret n°21 (promis par les 3 posts du 25/12) | idée, pistes dans historique.md |
+| Sam. 26/12 | 10 h | Secret n°21 : les véhicules en or (Lambo Gold Rush Tempesta de Washington Beach + 5 autres) | programmé le 26/12, id Metricool 486386561 |
+| Sam. 26/12 | 12 h | Mème « mon oncle et GTA 7 » | programmé le 26/12, id Metricool 486386583 |
+| Sam. 26/12 | 20 h | GTA 6 te laisse faire ça ? Partie 4 (plongée anti-police, distributeur arraché, néons CONSUME) | programmé le 26/12, id Metricool 486386597 |
+| Dim. 27/12 | 10 h | Récap des secrets n°16 à 21 (promis par les 3 posts du 26/12) | idée, pistes dans historique.md |
 
 ## GTA 6 Online (environ un sujet par semaine, dans cet ordre, validé par Romain le 2/12)
 
@@ -117,7 +120,7 @@ Voitures secrètes (chacune à recouper dans 2 sources) :
 - ~~Le mystère de Nancy et sa Canis Crawler (antenne de Manifest Canyon, code 6156)~~ : fait le 22/12 (Secret n°17).
 - ~~La Penumbra de Paul Walker, garage de Vespucci Island.~~ : fait le 15/12 (Secret n°11)
 - ~~La Pegassi Infernus '96, niveau 7 du parking du commissariat de Crosstown.~~ : fait le 18/12 (Secret n°14)
-- La Tempesta dorée Gold Rush (Washington Beach / Ocean Beach, Key Cloner).
+- ~~La Tempesta dorée Gold Rush (Washington Beach / Ocean Beach, Key Cloner).~~ : fait le 26/12 (Secret n°21, avec les autres véhicules en or)
 - ~~La Big Cat Furia léopard de Starfish Island.~~ : fait le 15/12 (Secret n°11, avec le Lustrous Toros doré de Casanova Island)
 - ~~Voiture gratuite chez Moses~~ : fait le 24/12 (Secret n°19, la Sultan).
 
@@ -139,7 +142,7 @@ Fin du jeu (aucun spoiler sur les fins) :
 
 - Tout savoir sur Delores, le serpent de Jason (suite du mème record du compte).
 - ~~« Ce que GTA 6 fait mieux que tous les autres GTA » (suite de « Ce qui déçoit », 35 K vues), question finale « Déçu ou conquis ? ».~~ : fait le 9/12 à 20 h
-- ~~GTA 6 te laisse faire ça ? (découvertes inattendues)~~ : fait le 5/12 à 20 h ; partie 2 faite le 18/12 à 20 h (lisier, Platypus IV, tatoueur caché, neige) ; partie 3 le 20/12 à 20 h (bisou anti-police, tank des bunkers de Russo, bateau fantôme)
+- ~~GTA 6 te laisse faire ça ? (découvertes inattendues)~~ : fait le 5/12 à 20 h ; partie 2 faite le 18/12 à 20 h (lisier, Platypus IV, tatoueur caché, neige) ; partie 3 le 20/12 à 20 h (bisou anti-police, tank des bunkers de Russo, bateau fantôme) ; partie 4 le 26/12 à 20 h (plongée anti-police, distributeur arraché, néons CONSUME)
 - ~~Noël dans GTA 6 (maison de Noël de Key Lento, bateau Rudolph, caniche, la neige)~~ : fait le 22/12 à 20 h
 - ~~Ce que tu ne savais pas sur GTA 6 (détails cachés)~~ : fait le 7/12 à 20 h ; partie 2 le 21/12 à 20 h (grotte Stranger Things, monument 7304, crabe géant, bloc Mario, clins d'œil chez Jason, jouet d'Arthur Morgan)
 - Vice City contre le vrai Miami (seulement quand Romain aura mis des photos du vrai Miami dans la banque)
