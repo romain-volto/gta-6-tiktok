@@ -85,7 +85,10 @@ Règles qui valent pour tous les sujets :
 | Sam. 26/12 | 10 h | Secret n°21 : les véhicules en or (Lambo Gold Rush Tempesta de Washington Beach + 5 autres) | programmé le 26/12, id Metricool 486386561 |
 | Sam. 26/12 | 12 h | Mème « mon oncle et GTA 7 » | programmé le 26/12, id Metricool 486386583 |
 | Sam. 26/12 | 20 h | GTA 6 te laisse faire ça ? Partie 4 (plongée anti-police, distributeur arraché, néons CONSUME) | programmé le 26/12, id Metricool 486386597 |
-| Dim. 27/12 | 10 h | Récap des secrets n°16 à 21 (promis par les 3 posts du 26/12) | idée, pistes dans historique.md |
+| Dim. 27/12 | 10 h | Récap des secrets n°16 à 21, couverture « Butin x2 et Lambo en or » | programmé le 27/12, id Metricool 487755166 |
+| Dim. 27/12 | 12 h | Mème « mes résolutions 2026, bilan au 27 décembre » | programmé le 27/12, id Metricool 487755176 |
+| Dim. 27/12 | 20 h | GTA 6 Online : les rumeurs de Noël, vrai ou faux (5 chapitres, crossplay, SixM, option cachée) | programmé le 27/12, id Metricool 487755190 |
+| Lun. 28/12 | 10 h | Secret n°22 (promis par les 3 posts du 27/12) | idée, pistes dans historique.md |
 
 ## GTA 6 Online (environ un sujet par semaine, dans cet ordre, validé par Romain le 2/12)
 
@@ -96,7 +99,7 @@ Radar TikTok du 2/12 (« Données de création IA », recherche « Gta 6 online 
 1. Secret n°3 (4/12) : « GTA 6 Online : vrai ou rumeur ? » : fiche, une ligne par info, CONFIRMÉ ou RUMEUR (solo au lancement, GTA Online continue, 2027 selon Bloomberg et le PDG de Twitch, décembre selon le leaker TheGhostOfHope, 32 joueurs, code multijoueur dans les fichiers).
 2. Semaine du 7/12 : Secret « Ce que GTA+ te donne dans GTA 6 » : l'Annis Venturas BLVD Elegy 1990 et le garage de Crosstown dès le chapitre 3 (gardés même après l'abonnement), +10 % à la revente des véhicules, réductions en magasin, vélos et trottinettes RydeMe. Conseil : atteindre le chapitre 3 pendant le mois gratuit.
 3. Semaine du 14/12 : « Le secret à 32 joueurs pour lequel Rockstar a viré des devs » (documents du tribunal de Glasgow, syndicat IWGB). Préciser que rien ne confirme 32 joueurs au lancement.
-4. Semaine du 21/12 : « Ce que les fichiers du jeu disent déjà du mode en ligne » (« joinSession », « launchMultiplayerActivity », histoire et en ligne installables séparément).
+4. ~~Semaine du 21/12 : « Ce que les fichiers du jeu disent déjà du mode en ligne »~~ (fait en partie le 27/12 à 20 h : rumeurs de Noël vrai ou faux, crossplay et Gold Bars démentis par Tex2, marque SixM) ; (« joinSession », « launchMultiplayerActivity », histoire et en ligne installables séparément).
 5. Semaine du 28/12 : avis des joueurs « Qu'est-ce que tu veux dans GTA 6 Online ? » (question pour les commentaires, puis un post avec les meilleures réponses, sans pseudos sur les slides).
 
 ## Série « Secret GTA 6 n°X » (10 h)
