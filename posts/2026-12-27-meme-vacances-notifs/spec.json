@@ -1,0 +1,31 @@
+{
+ "sujet": "Mème maison de rechange du 27/12 (hud.py, notifs) : les vacances de Noël non-stop sur GTA 6, relié au Secret n°21 (Lambo en or de Washington Beach). Aucune image de banque/ utilisée.",
+ "titre": "GTA 6 mème : 4e jour de vacances non-stop sur GTA 6",
+ "description": "GTA 6 mème des vacances de Noël : 4e jour non-stop sur GTA 6, la famille s'inquiète et le boss rappelle la date de reprise. Tu reprends quand, toi ? La Lambo en or est dans le récap des secrets de ce matin 10 h, et le secret n°22 arrive demain à 10 h : abonne-toi pour ne pas le rater.",
+ "hashtags": "#gta6 #gtavi #gaming #gta6meme #memegta6 #gta6drole #vacances #noel #humour #gta6fr #gamingfr",
+ "slides": [
+  {
+   "type": "meme",
+   "variant": "notifs",
+   "setup": "Le 27 décembre, moi au 4e jour de vacances sur GTA&nbsp;6",
+   "setup_top": 340,
+   "notifs": [
+    {
+     "app": "Maman",
+     "icon": "phone",
+     "text": "Il reste de la dinde, tu descends ?"
+    },
+    {
+     "app": "Mon boss",
+     "icon": "phone",
+     "text": "Petit rappel : reprise le lundi 4 janvier"
+    },
+    {
+     "app": "GTA 6",
+     "icon": "car",
+     "text": "Lambo en or repérée à Washington Beach"
+    }
+   ]
+  }
+ ]
+}

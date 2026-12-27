@@ -1,0 +1,144 @@
+{
+ "sujet": "Carrousel de secours du dimanche 27/12 à 20 h (jour de vidéo, vidéos toujours en pause ; veille : format 2, donc format 3, variante vrai ou faux) : les rumeurs GTA 6 de Noël, vrai ou faux. Pages lues le 27/12 : 5 chapitres gratuits en janvier = aucune source, aucun DLC d'histoire annoncé, mises à jour du 30/11 et du 8/12 sans chapitre (jeuxvideo.com du 24/12, Nacionale du 22/12, Vice Central maj 25/12) ; crossplay PS5-Xbox, Gold Bars, 12 missions en coop d'un post Reddit du 20/12, démenti par le dataminer Tex2 (pas de fichiers de config, pas de cartes Requin ni de Gold Bars, noms des outils Xbox) (VICE du 20/12, SixShore du 22/12, WrestleSite du 24/12) ; marque SixM déposée par Take-Two au Royaume-Uni le 21/12 et aux États-Unis le 23/12, serveurs de jeu, mods, contenu des joueurs, ne cite pas GTA 6, rien de confirmé par Rockstar (VICE du 25/12, gta6.house du 25-26/12, Tech4Gamers et GamingBible du 26/12) ; option cachée Reduce Vignetting selon Tex2, pas encore dans les menus, Rockstar n'a rien dit (Xboxygen du 26/12, Game Rant relayé par OpenCritic du 26/12) ; aucune mise à jour depuis le 8/12 (Game Rant du 26/12, jeuxvideo.com) ; GTA 6 Online pas avant l'été 2027 selon les sources de Kotaku, aucune date de Rockstar (SixShore, Vice Central, jeuxvideo.com). Écartés : mise à jour du 4 janvier (simple pronostic de Game Rant), rachat de l'équipe NoPixel et feuille de route 2027-2028 (non vérifiés), caméo de Niko (spoiler du chapitre 5), aveu de « Roro » (une seule source). Couverture : moitié haute de banque/IMG_4983 (muscle car dans une rue, capture de Romain, pas de crédit).",
+ "titre": "GTA 6 Online rumeurs : 5 chapitres en janvier, crossplay, SixM, vrai ou faux",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "VRAI OU FAUX",
+   "title_lines": [
+    "GTA 6 : 5 chapitres",
+    "en janvier ? <g>Faux</g>"
+   ],
+   "title_size": 108,
+   "image": "img/rue-muscle-car.jpg",
+   "image_top": 520,
+   "image_height": 700,
+   "photo_tag": "Rumeurs de Noël · GTA 6 Online",
+   "ring": {
+    "x": 560,
+    "y": 420,
+    "r": 230,
+    "label": "Rumeur ?"
+   },
+   "rewards": [
+    "+ GTA 6 Online",
+    "+ Option cachée"
+   ],
+   "pill": "LES 5 VERDICTS EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Vrai ou faux",
+   "sub": "Les rumeurs de Noël",
+   "chip": "Le verdict",
+   "title": "Le <g>vrai</g> du faux",
+   "title_size": 124,
+   "memo": {
+    "points": [
+     "5 chapitres en janvier : <b>FAUX</b>, aucune source",
+     "Crossplay et Gold Bars : <b>FAUX</b> selon Tex2",
+     "Marque SixM : <b>VRAI</b>, Take-Two l'a déposée",
+     "Option anti-bords sombres : <b>dans les fichiers</b>",
+     "Online avant l'été 2027 : <b>peu probable</b>"
+    ],
+    "warn": {
+     "title": "Rockstar n'a rien annoncé",
+     "text": "Ni DLC, ni date pour GTA 6 Online."
+    }
+   },
+   "pill": "ABONNE-TOI · LES DÉTAILS EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Rumeur 1",
+   "step": "Verdict : FAUX",
+   "title": "5 chapitres <g>gratuits</g> ?",
+   "points": [
+    {
+     "icon": "phone",
+     "text": "Tout part d'un <b>post sur X</b> début décembre, <b>sans aucune source</b>."
+    },
+    {
+     "icon": "lock",
+     "text": "Rockstar et Take-Two n'ont annoncé <b>aucun DLC d'histoire</b>."
+    },
+    {
+     "icon": "star",
+     "text": "Les mises à jour du <b>30/11</b> et du <b>8/12</b> n'ont ajouté <b>aucun chapitre</b>."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Rumeur 2",
+   "step": "Verdict : FAUX selon un dataminer",
+   "title": "Crossplay et <g>Gold Bars</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "Un post Reddit du <b>20/12</b> promettait le jeu croisé <b>PS5-Xbox</b>, une monnaie <b>Gold Bars</b> et <b>12 missions</b> en coop."
+    },
+    {
+     "icon": "lock",
+     "text": "Le dataminer <b>Tex2</b> : pas de fichiers de config, <b>pas de cartes Requin</b>, pas de Gold Bars."
+    },
+    {
+     "icon": "key",
+     "text": "Les mots trouvés viennent des <b>outils de Xbox</b>, pas de GTA 6."
+    }
+   ],
+   "next": "LE VRAI EN SLIDE 5 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Info 3",
+   "step": "Verdict : VRAI",
+   "title": "La marque <g>SixM</g>",
+   "points": [
+    {
+     "icon": "trophy",
+     "text": "Take-Two a déposé « SixM » au <b>Royaume-Uni le 21/12</b> et aux <b>États-Unis le 23/12</b>."
+    },
+    {
+     "icon": "map",
+     "text": "Le dépôt parle de <b>serveurs de jeu</b>, de <b>mods</b> et de contenu créé par les joueurs."
+    },
+    {
+     "icon": "car",
+     "text": "Ça rappelle <b>FiveM</b>, les serveurs RP de GTA 5."
+    }
+   ],
+   "warn": {
+    "title": "Pas encore confirmé",
+    "text": "Le dépôt ne cite pas GTA 6. Rockstar n'a rien dit."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Infos 4 et 5",
+   "step": "À surveiller",
+   "title": "Option <g>cachée</g>",
+   "points": [
+    {
+     "icon": "eye",
+     "text": "Selon <b>Tex2</b>, une option <b>Reduce Vignetting</b> (moins de bords sombres à l'écran) est cachée dans les fichiers."
+    },
+    {
+     "icon": "lock",
+     "text": "Elle n'est pas encore dans les menus, et <b>aucune mise à jour</b> n'est sortie depuis le <b>8 décembre</b>."
+    },
+    {
+     "icon": "phone",
+     "text": "GTA 6 Online : <b>pas avant l'été 2027</b> selon les sources de Kotaku. <b>Aucune date</b> de Rockstar."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tu crois à<br><g>laquelle</g>&nbsp;?",
+   "comment": "VRAI ou FAUX : GTA 6 Online avant l'été 2027 ?",
+   "share": "Envoie-le à ton pote qui croit à toutes les rumeurs",
+   "rdv": "Un secret GTA 6 chaque jour à 10 h"
+  }
+ ]
+}

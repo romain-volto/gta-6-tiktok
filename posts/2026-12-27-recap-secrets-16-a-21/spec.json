@@ -1,0 +1,150 @@
+{
+ "sujet": "Récap du dimanche 27/12 (fiche mémo, sans numéro, promis par les 3 posts du 26/12) : les secrets GTA 6 n°16 à 21 de la semaine, repris des posts de 10 h déjà vérifiés (n°16 glitch de l'échelle, 21/12 ; n°17 mystère de Nancy et Canis Crawler, code 6156, 22/12 ; n°18 Vamos de Moses, code 2727, 23/12 ; n°19 Sultan offerte par Moses, 24/12 ; n°20 Dubsta de Noël, 25/12 ; n°21 véhicules en or, 26/12). Sources dans les spec.json de ces posts. Mise à jour revérifiée le 27/12 : aucune depuis celle du 8/12 (Game Rant du 26/12, jeuxvideo.com du 24/12). Couverture : braqueur masqué recadré du Secret n°16 (banque/IMG_4708, comparaison de u/No_Tomatillo1695, crédit à faire par Romain) ; slide 4 : carte de Grayson du Secret n°17 (IMG_4757).",
+ "titre": "GTA 6 secrets : le récap de la semaine, butin x2, Lambo en or et 2 voitures offertes",
+ "slides": [
+  {
+   "type": "cover",
+   "chip": "Récap des secrets",
+   "badge": "Secrets 16 à 21",
+   "title_lines": [
+    "Butin <g>x2</g> et",
+    "Lambo en or"
+   ],
+   "title_size": 112,
+   "image": "img/braqueur.jpg",
+   "image_top": 540,
+   "image_height": 600,
+   "photo_tag": "Récap · Secrets 16 à 21",
+   "ring": {
+    "x": 640,
+    "y": 250,
+    "r": 200,
+    "label": "Butin x2"
+   },
+   "rewards": [
+    "+ 2 voitures offertes",
+    "+ Code 2727"
+   ],
+   "pill": "LES 6 SECRETS EN SLIDE 2 →"
+  },
+  {
+   "type": "hook",
+   "label": "GTA VI · Récap de la semaine",
+   "sub": "Les secrets n°16 à 21",
+   "hud": {
+    "plus": "+ 6 SECRETS",
+    "stars": 5
+   },
+   "chip": "À enregistrer",
+   "title": "Les 6 <g>secrets</g>",
+   "title_size": 150,
+   "memo": {
+    "points": [
+     "Sac de butin <b>x2</b> : le glitch de l'<b>échelle</b>",
+     "Code <b>6156</b> : la Crawler de <b>Nancy</b>",
+     "Code <b>2727</b>, puis la <b>Sultan</b> de Moses",
+     "Dubsta de Noël : <b>995 $</b> chez Willie",
+     "Lambo en or : <b>Washington Beach</b>"
+    ],
+    "warn": {
+     "title": "Glitch de l'échelle",
+     "text": "Rockstar peut le corriger à tout moment."
+    }
+   },
+   "pill": "ABONNE-TOI · LE GLITCH EN SLIDE 3 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Secret n°16",
+   "step": "Glitch argent · En solo",
+   "title": "Butin <g>x2</g>",
+   "points": [
+    {
+     "icon": "cash",
+     "text": "Un sac avec <b>drogue</b>, <b>bijoux</b> et <b>billets marqués</b>."
+    },
+    {
+     "icon": "map",
+     "text": "Devant une <b>échelle</b>, lâche le sac depuis l'<b>inventaire</b>, ramasse-le et <b>grimpe tout de suite</b>."
+    },
+    {
+     "icon": "star",
+     "text": "Valeur <b>x2</b> à chaque montée. Revends chez <b>Tyrone</b> ou <b>Yasmani</b>."
+    }
+   ],
+   "warn": {
+    "title": "Sauvegarde avant",
+    "text": "Sur un autre emplacement, au cas où."
+   }
+  },
+  {
+   "type": "steps",
+   "tag": "Secret n°17",
+   "step": "Voiture offerte",
+   "title": "Le code <g>6156</g>",
+   "image": "img/carte-grayson.jpg",
+   "points": [
+    {
+     "icon": "pin",
+     "text": "Cabane de l'<b>antenne</b> de <b>Manifest Canyon</b> : repars, dors <b>2 à 3 jours</b>, reviens lire l'<b>ordinateur</b>."
+    },
+    {
+     "icon": "key",
+     "text": "Garage vert au <b>nord-est de Grayson</b> : la <b>Canis Crawler</b> de Nancy, gratuite."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "tag": "Secrets n°18-19",
+   "step": "Chapitre 2",
+   "title": "Le cadeau de <g>Moses</g>",
+   "points": [
+    {
+     "icon": "key",
+     "text": "La <b>Vamos</b> rouge : garage de <b>Grayson</b>, code <b>2727</b> sur les plaques au mur."
+    },
+    {
+     "icon": "cash",
+     "text": "Ses <b>6 jobs</b> de vol de voitures : <b>18 610 $</b> selon les guides."
+    },
+    {
+     "icon": "car",
+     "text": "Après ses <b>7 voitures</b>, une <b>Sultan</b> gratuite t'attend à côté de son garage de <b>Port Gellhorn</b>."
+    }
+   ],
+   "next": "LA LAMBO EN OR EN SLIDE 6 →"
+  },
+  {
+   "type": "steps",
+   "tag": "Secrets n°20-21",
+   "step": "Noël et or",
+   "title": "Voitures <g>de luxe</g>",
+   "points": [
+    {
+     "icon": "star",
+     "text": "<b>Dubsta de Noël</b> : peinture mystère à <b>995 $</b> chez <b>One-Eyed Willie's</b>, au nord du lac Leonida."
+    },
+    {
+     "icon": "trophy",
+     "text": "<b>Lambo en or</b> : aux <b>Crimson Palms</b>, au nord de <b>Washington Beach</b>, avec le cloneur de clés."
+    },
+    {
+     "icon": "car",
+     "text": "<b>5 autres véhicules en or</b>, dont l'Infernus et le Toros : tous dans le <b>secret n°21</b>."
+    }
+   ],
+   "warn": {
+    "title": "Traceur avancé",
+    "text": "Enlève-le avant d'enregistrer la Lambo."
+   }
+  },
+  {
+   "type": "cta",
+   "title": "Lequel tu<br><g>testes</g>&nbsp;?",
+   "comment": "Réponds avec son numéro : de 16 à 21.",
+   "share": "Envoie-le à ton pote qui n'a toujours pas de voiture gratuite",
+   "rdv": "Le secret n°22 demain à 10 h"
+  }
+ ]
+}
