@@ -1,5 +1,7 @@
 # Historique des sujets
 
+**ARRÊT DU 28/12 : Romain arrête le compte TikTok (« On stop l'autorisation TikTok, j'ai arrêté l'abonnement, je vais concentrer mes efforts sur le cerveau et le trading »). Tâche du matin désactivée le 28/12, plus aucun post programmé dans Metricool. Dernier post : rumeurs de Noël vrai ou faux, 27/12 à 20 h. Le « secret n°22 demain à 10 h » promis le 27/12 ne sortira pas.**
+
 Sujets déjà traités sur le compte. Ne pas les refaire tels quels (une suite ou un autre angle est possible).
 Ajouter une ligne à chaque post créé : date, heure, dossier, sujet, statut.
 
